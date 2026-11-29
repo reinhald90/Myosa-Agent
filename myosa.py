@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# MYOSACODE AGENT V1 The Beginning • V6.0.0
+# MYOSACODE AGENT V1 The Beginning • V6.1.0
 import os, sys, re, io, json, glob, time, base64, shlex, difflib, atexit, subprocess, select
 try:
     import readline
@@ -28,9 +28,9 @@ try:
 except Exception:
     HAS_PIL = False
 
-VERSION = "6.0.0"
+VERSION = "6.1.0"
 ERA = "V1 The Beginning"
-VERSION_LABEL = "V1 The Beginning • V6.0.0"
+VERSION_LABEL = "V1 The Beginning • V6.1.0"
 console = Console()
 CFG_DIR = os.path.expanduser("~/.myosa")
 CFG_FILE = os.path.join(CFG_DIR, "config.json")
@@ -9407,6 +9407,300 @@ def handle_cmd(q, msgs):
     r = _handle_v64(q, msgs)
     if cmd == "help":
         console.print("[bold #00e0ff]/gambar[/] [dim]AI melukis sendiri (SVG→PNG) · --ai untuk generator luar · /galeri untuk daftar hasil[/]")
+    return r
+
+
+# ---------- V6.1 ----------
+# JEMBATAN TELEGRAM (Agent2Shell): Myosa mengirim pesan/foto/berkas ke chat Telegram milikmu lewat Bot API, tanpa mengganggu bot yang sedang berjalan.
+# /telegram setup|uji|kirim|foto|notif|putus, alat telegram_kirim, notifikasi otomatis (tim selesai, gambar jadi),
+# dan antarmuka tanpa layar untuk bot lain: myosa.py --gambar "..." --chat ID   |   myosa.py --kirim "..." [--chat ID]
+import getpass as _gp
+TG_FILE = os.path.join(CFG_DIR, "telegram.json")
+_TG_HEADLESS = [False]
+_GM_LAST = [None]
+SENS["rahasia / kredensial"] = re.compile(SENS["rahasia / kredensial"].pattern[:-1] + r"|\.myosa/telegram)", re.I)
+_TG_TOK_RX = re.compile(r"\b\d{6,12}:[A-Za-z0-9_-]{30,}\b")
+
+_redact_v66 = redact
+def redact(s):
+    if isinstance(s, str):
+        s = _TG_TOK_RX.sub("[TOKEN-DISEMBUNYIKAN]", s)
+    return _redact_v66(s)
+
+
+def _tg_cfg():
+    c = {}
+    try:
+        c = json.load(open(TG_FILE, encoding="utf-8"))
+    except (OSError, ValueError):
+        pass
+    ids = c.get("chat_ids") or []
+    if os.environ.get("MYOSA_TG_CHAT"):
+        ids = re.findall(r"-?\d+", os.environ["MYOSA_TG_CHAT"])
+    try:
+        ids = [int(i) for i in ids]
+    except (TypeError, ValueError):
+        ids = []
+    return {"token": os.environ.get("MYOSA_TG_TOKEN") or c.get("token") or "", "chat_ids": ids, "notif": bool(c.get("notif"))}
+
+
+def _tg_simpan(c):
+    os.makedirs(CFG_DIR, exist_ok=True)
+    tmp = TG_FILE + ".tmp"
+    fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, "w", encoding="utf-8") as f:
+        json.dump({"token": c["token"], "chat_ids": c["chat_ids"], "notif": c["notif"]}, f)
+    os.replace(tmp, TG_FILE)
+
+
+def _tg_api(token, metode, f, berkas=None):
+    b = "----myosa%d" % random.randint(10**8, 10**9)
+    body = b""
+    for k, v in f.items():
+        body += ("--%s\r\nContent-Disposition: form-data; name=\"%s\"\r\n\r\n%s\r\n" % (b, k, v)).encode()
+    if berkas:
+        nm = re.sub(r"[^\w.\-]", "_", os.path.basename(berkas[1]))[:80] or "berkas"
+        body += ("--%s\r\nContent-Disposition: form-data; name=\"%s\"; filename=\"%s\"\r\nContent-Type: application/octet-stream\r\n\r\n" % (b, berkas[0], nm)).encode()
+        body += open(berkas[1], "rb").read() + b"\r\n"
+    body += ("--%s--\r\n" % b).encode()
+    rq = urllib.request.Request("https://api.telegram.org/bot%s/%s" % (token, metode), data=body, headers={"Content-Type": "multipart/form-data; boundary=" + b})
+    for tri in range(2):
+        try:
+            with urllib.request.urlopen(rq, timeout=40) as r:
+                d = json.loads(r.read().decode("utf-8", "replace"))
+        except urllib.error.HTTPError as e:
+            try:
+                d = json.loads(e.read().decode("utf-8", "replace"))
+            except Exception:
+                d = {"ok": False, "description": "HTTP %s" % e.code}
+        except Exception as e:
+            return False, "koneksi gagal (%s)" % type(e).__name__
+        if d.get("ok"):
+            return True, d.get("result")
+        ra = (d.get("parameters") or {}).get("retry_after")
+        if ra and tri == 0 and ra <= 20:
+            time.sleep(ra + 1)
+            continue
+        return False, redact(str(d.get("description") or "gagal"))[:160]
+    return False, "gagal"
+
+
+def _tg_berkas_ok(path):
+    p = os.path.realpath(os.path.expanduser(str(path or "")))
+    if not os.path.isfile(p):
+        return None, "berkas tidak ada: %s" % path
+    if SENS["rahasia / kredensial"].search(p):
+        return None, "berkas rahasia/kredensial tidak boleh dikirim"
+    okdir = [os.path.realpath(x) for x in (GAMBAR_DIR, TEAM_DIR, os.getcwd())]
+    if not any(p == d or p.startswith(d + os.sep) for d in okdir):
+        return None, "hanya berkas di folder kerja, ~/.myosa/gambar, atau ~/.myosa/team yang boleh dikirim"
+    if os.path.getsize(p) > 49_000_000:
+        return None, "berkas terlalu besar (>49 MB)"
+    return p, ""
+
+
+def _tg_kirim(teks="", berkas=None, chat=None):
+    c = _tg_cfg()
+    if not c["token"] or not c["chat_ids"]:
+        return False, "Telegram belum diatur. Jalankan /telegram setup"
+    if chat is not None and int(chat) not in c["chat_ids"]:
+        return False, "chat %s tidak ada di daftar yang diizinkan" % chat
+    tujuan = [int(chat)] if chat is not None else c["chat_ids"]
+    teks = redact(str(teks or "")).strip()
+    fp = None
+    if berkas:
+        fp, err = _tg_berkas_ok(berkas)
+        if not fp:
+            return False, err
+    n = 0
+    for cid in tujuan:
+        if fp:
+            foto = fp.lower().endswith((".png", ".jpg", ".jpeg")) and os.path.getsize(fp) <= 9_000_000
+            ok, r = _tg_api(c["token"], "sendPhoto" if foto else "sendDocument", {"chat_id": cid, "caption": teks[:1000]}, ("photo" if foto else "document", fp))
+        else:
+            if not teks:
+                return False, "tidak ada yang dikirim"
+            ok = True
+            for i in range(0, len(teks), 4000):
+                ok, r = _tg_api(c["token"], "sendMessage", {"chat_id": cid, "text": teks[i:i + 4000]})
+                if not ok:
+                    break
+        if not ok:
+            return False, "Telegram menolak: %s" % r
+        n += 1
+    return True, "terkirim ke %d chat" % n
+
+
+def t_telegram_kirim(a):
+    teks, f = str(a.get("teks") or ""), a.get("file")
+    if not teks.strip() and not f:
+        return "ERROR: isi teks atau file"
+    if not ask("Kirim ke Telegram-mu: %s%s ?" % (teks[:80].replace("\n", " "), (" + berkas " + str(f)) if f else "")):
+        return "DITOLAK: user tidak menyetujui"
+    return _tg_hasil(_tg_kirim(teks, f))
+
+
+def _tg_hasil(r):
+    return ("OK: " if r[0] else "ERROR: ") + r[1]
+
+
+def _tg_setup():
+    tk = _gp.getpass("Token bot Telegram (tidak ditampilkan): ").strip()
+    if not _TG_TOK_RX.fullmatch(tk):
+        console.print("[red]format token tidak dikenali[/] [dim](contoh: 123456789:AA... dari @BotFather)[/]")
+        return
+    ok, me = _tg_api(tk, "getMe", {})
+    if not ok:
+        console.print("[red]token ditolak:[/] %s" % escape(str(me)))
+        return
+    console.print("[green]bot ditemukan:[/] @%s" % escape(str((me or {}).get("username", "?"))))
+    ids = re.findall(r"-?\d+", console.input("Chat ID tujuan (angka; bisa lebih dari satu, pisahkan spasi): "))
+    if not ids:
+        console.print("[yellow]dibatalkan: chat ID kosong[/]")
+        return
+    c = {"token": tk, "chat_ids": [int(i) for i in ids], "notif": _tg_cfg()["notif"]}
+    _tg_simpan(c)
+    ok, r = _tg_kirim("✅ Myosa terhubung ke Telegram.")
+    console.print(("[green]✔ pesan uji terkirim[/]" if ok else "[yellow]tersimpan, tetapi pesan uji gagal: %s[/]\n[dim]buka bot-mu di Telegram dan tekan Start dulu, lalu /telegram uji[/]" % escape(r)))
+
+
+def _tg_cmd(arg):
+    p = arg.strip().split(None, 1)
+    sub, rest = (p[0].lower() if p else "status"), (p[1].strip() if len(p) > 1 else "")
+    c = _tg_cfg()
+    if sub == "setup":
+        _tg_setup()
+    elif sub == "uji":
+        ok, r = _tg_kirim("🔔 Uji dari Myosa · %s" % time.strftime("%H:%M:%S"))
+        console.print(("[green]✔ %s[/]" if ok else "[red]✖ %s[/]") % escape(r))
+    elif sub == "kirim" and rest:
+        ok, r = _tg_kirim(rest)
+        console.print(("[green]✔ %s[/]" if ok else "[red]✖ %s[/]") % escape(r))
+    elif sub == "foto" and rest:
+        ok, r = _tg_kirim("", rest)
+        console.print(("[green]✔ %s[/]" if ok else "[red]✖ %s[/]") % escape(r))
+    elif sub == "notif" and rest in ("on", "off"):
+        if not c["token"]:
+            console.print("[yellow]atur dulu: /telegram setup[/]")
+            return
+        c["notif"] = rest == "on"
+        _tg_simpan(c)
+        console.print("[green]notifikasi %s[/] [dim](tim selesai, gambar jadi)[/]" % ("AKTIF" if c["notif"] else "mati"))
+    elif sub == "putus":
+        try:
+            os.remove(TG_FILE)
+        except OSError:
+            pass
+        console.print("[green]koneksi Telegram dihapus[/] [dim](token tidak lagi disimpan)[/]")
+    elif sub == "status" or not rest:
+        console.print("[bold #00e0ff]Telegram[/]  token: %s · chat: %s · notifikasi: %s" % (
+            "[green]terpasang[/]" if c["token"] else "[yellow]belum[/]", ", ".join(map(str, c["chat_ids"])) or "-", "AKTIF" if c["notif"] else "mati"))
+        console.print("[dim]/telegram setup · uji · kirim <teks> · foto <path> · notif on|off · putus[/]")
+    else:
+        console.print("[dim]/telegram setup · uji · kirim <teks> · foto <path> · notif on|off · putus[/]")
+
+
+# ---------- notifikasi otomatis ----------
+_gambar_buat_v66 = gambar_buat
+def gambar_buat(*a, **k):
+    r = _gambar_buat_v66(*a, **k)
+    _GM_LAST[0] = r[2] if r[0] else None
+    try:
+        if r[0] and r[2] and not _TG_HEADLESS[0] and _tg_cfg()["notif"]:
+            _tg_kirim((a[0] if a else k.get("desk", ""))[:900], r[2])
+    except Exception:
+        pass
+    return r
+
+
+_tim_run_v66 = tim_run
+def tim_run(*a, **k):
+    tim, out = _tim_run_v66(*a, **k)
+    try:
+        if tim is not None and _tg_cfg()["notif"]:
+            s = _tk_stat(tim)
+            _tg_kirim("👥 Tim selesai: %d tugas selesai, %d gagal, bug terbuka %d, %d usulan file, %d panggilan API." % (s["selesai"], s["gagal"], len(tim.open_bugs()), len(tim.stage), tim.calls))
+    except Exception:
+        pass
+    return tim, out
+
+
+# ---------- antarmuka tanpa layar untuk bot lain ----------
+def _jembatan(a):
+    global console, ask
+    console = Console(quiet=True)
+    ask = lambda *_a, **_k: False
+    _TG_HEADLESS[0] = True
+    opt, kata, i = {"mode": "svg", "ukuran": "", "gaya": "", "chat": None}, [], 1
+    while i < len(a):
+        if a[i] in ("--ukuran", "--mode", "--gaya", "--chat") and i + 1 < len(a):
+            opt[a[i][2:]] = a[i + 1]
+            i += 2
+        else:
+            kata.append(a[i])
+            i += 1
+    teks, out = " ".join(kata).strip(), {"ok": False}
+    chat = None
+    if opt["chat"] is not None:
+        try:
+            chat = int(opt["chat"])
+        except ValueError:
+            chat = -1
+    try:
+        if a[0] == "--gambar":
+            ok, msg, p = gambar_buat(teks, opt["gaya"], opt["ukuran"], opt["mode"])
+            out = {"ok": ok, "pesan": msg.split(". Sebutkan")[0], "berkas": p}
+            if ok and p and chat is not None:
+                t_ok, t_msg = _tg_kirim(teks[:900], p, chat)
+                out.update(terkirim=t_ok, kirim_pesan=t_msg)
+        else:
+            t_ok, t_msg = _tg_kirim(teks, None, chat)
+            out = {"ok": t_ok, "pesan": t_msg}
+    except Exception as e:
+        out = {"ok": False, "pesan": "%s: %s" % (type(e).__name__, redact(str(e))[:160])}
+    print(json.dumps(out, ensure_ascii=False))
+    return 0 if out.get("ok") else 1
+
+
+_setup_readline_v66 = setup_readline
+def setup_readline():
+    if len(sys.argv) > 1 and sys.argv[1] in ("--gambar", "--kirim"):
+        sys.exit(_jembatan(sys.argv[1:]))
+    return _setup_readline_v66()
+
+
+# ---------- perintah, alat, prompt ----------
+TOOLS.append({"type": "function", "function": {
+    "name": "telegram_kirim",
+    "description": "Kirim pesan teks, foto, atau berkas ke chat Telegram milik user (hanya chat yang sudah diatur lewat /telegram setup). Berkas hanya dari folder kerja, ~/.myosa/gambar, atau ~/.myosa/team. Minta persetujuan user.",
+    "parameters": {"type": "object", "properties": {
+        "teks": {"type": "string", "description": "isi pesan, atau keterangan bila ada berkas"},
+        "file": {"type": "string", "description": "path berkas (opsional), mis. gambar hasil /gambar"}}}}})
+DISPATCH["telegram_kirim"] = t_telegram_kirim
+READ_TOOLS.add("telegram_kirim")
+
+_sp_v66 = system_prompt
+def system_prompt():
+    return _sp_v66() + ("\n## Jembatan Telegram (V6.1)\n- Kamu bisa mengirim teks, foto, atau berkas ke Telegram user dengan alat telegram_kirim (mis. hasil gambar atau ringkasan tugas). "
+                        "Jangan kirim data rahasia. Kalau Telegram belum diatur, minta user menjalankan /telegram setup.\n")
+
+
+CMDS.extend(["/telegram"])
+_handle_v66 = handle_cmd
+def handle_cmd(q, msgs):
+    cmd, _, arg = q[1:].partition(" ")
+    if cmd == "telegram":
+        _tg_cmd(arg)
+        return None
+    if cmd == "gambar" and re.search(r"(^|\s)--tg(\s|$)", arg):
+        _handle_v66("/gambar " + re.sub(r"(^|\s)--tg(?=\s|$)", " ", arg).strip(), msgs)
+        if _GM_LAST[0] and not _tg_cfg()["notif"]:
+            ok, r = _tg_kirim("", _GM_LAST[0])
+            console.print(("[green]✔ foto %s[/]" if ok else "[red]✖ %s[/]") % escape(r))
+        return None
+    r = _handle_v66(q, msgs)
+    if cmd == "help":
+        console.print("[bold #00e0ff]/telegram[/] [dim]jembatan ke Telegram: setup, kirim, foto, notif · /gambar --tg kirim hasil gambar ke Telegram[/]")
     return r
 
 
