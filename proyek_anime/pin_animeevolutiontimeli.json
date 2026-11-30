@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "kata_kunci": "anime evolution timeline",
+    "sumber": "https://www.pinterest.com/search/pins/?q=anime%20evolution%20timeline",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:36:16.791Z",
+    "filter_media": "foto",
+    "batas_limit": 8,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 8,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZsZHpNVlV4U25OV2FsWlhVbTFTTTFaWE1WZFdhelZXVm14a1dGSXhTbEZXYlhSV1pVVTFWMVZzV2xaaGVsWlBXVlJPVTJWV1pISlhhM1JYVm10V05sVldVbE5XVmxwelUydG9XbUpHY0ROWk1WcFRWbFpPY2s5WGVHbFhSa1YzVm10YVlWVXhaSEpOV0VwUFZsWmFWVll3Wkc5VlZsWnlWMjVPVDFKc1NubFhhMVozVkRGS2RWRnNXbFppUjJoMlZrUktWMk15UlhwaFJsWm9UV3hLVVZkV1dsWk9WbVJIV2tac2FGSnVRbkJXYlRWRFpXeFplRmR0ZEZWaVZscEhWR3hXVjFac1pFaGxSa0phWWtaV05GUlVSbXRqYkZaelYyczVVMkpyU2pSV2JGcHZZekZTZEZOc1drNVRSMUpXV1ZSS1UxUkdiSE5XV0dSc1ZteEtWbFpIZUVOVk1VcDBaRVJXVjFJemFIWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNjbFpZYUZOV2JIQldWVEp6TVdGSFNrWlhWRVpYVWpOU1ZGWnRNVkprTURWWFZteFdXRkl6YUZCV1YzUldaREpXVjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsVllrWnNNMWt3WXpWWFJsbDZVV3RrWVZKRlJqUlpNVnBoVjFkR1IxRnNUazVTUmxvMVZtcEdhMlF4VW5SV2JHUnBVbXhhVmxsc1VrZFZSbHB5VjJ0YWEwMVhVbGhXVjNSTFZERktWVkpyV2xoaE1sSjJWa2Q0WVZOR1VuRlViR2hvVFd4S1NGZHNWbFpsUms1SFZteHNhbEpVVmxoVVZXaERaVVpaZUdGSVpGZGlWbHBZV1d0YVYxWXhaRWhoUlRsV1lURndXRlJ0ZUZOa1YwNUlUbGQ0VTFaSGVFZFdha2wzWlVaUmVGZHJXbFJpYTFwV1ZteGFTMUV4Y0VWUlZFWnFWbXR3VmxVeWVIZGhWMHAwWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUZCU1JVVjRWRzF3U2sxRk1YRlZWRVpPVWtaV05sUlhjRUpsYXpWd1kwVm9WbFpZWkhoYWEyUmhZVEF4TmxkWWFFOVNNREUyVkcweFYyRnJNVmhYYlhCUFlXc3hNMVJWVWxwbFJUUjVWbTEwVGxZd05YRlViRkp5WlZVNVJWb3pjRTloYTJ3MlYyeFNUbVZHYkhSU1ZFNWhZVzE0YjFkV1VrNU5WbXcyWVROd1RsSkhUalJVYWtwVFlWWndSVnBIZUU1V1JscHpWMWN4UjA5R1VuSldiR2h0VVZRd09XWkVaM2RPVkZsNVRrUkpNRTVVUVRGTmVrbDNUWHBaY1ZJeFJrMUxibmQ0VDFkSmVVOUVSVE5OYW1zMVRWZFZORnBxYkdsTmJWRTBUVlJKZUZwdFZUTk5iVlYzV2xSRk1FOUhWVFJOYW1ob1RsUnJNazFYV1hwTlYxRXhUVEphYWsxNmJHMU9SMVYzV20xS2JVMTZaR2hQUkZVeVprVTFSbFl6ZHowPXxVSG81YUZOclkzaE5SazVXVTFVMVVsZFVNV1pOYWxabVRGUkdPRTlFUVRGT2Fra3dUV3BSTVUxRVZYcE5ha0Y2VG1sd1NGVlZkM0ZtUjBWNlRsUm9hRTFFUlRKUFZHdDVUMFJPYVU1NlRtaE9hbU4zVFZkS2FGcEhTbXROUkd4cFQwUk5lRTVFU1hwYVZGa3pXa1JGTlZwSFZYZE9SRnBwV2xSRk5GcEVTbXBQVkVFelRYcGFhVTV0UlhwWmJVNDRWR3RXV0daQlBUMD18Tm9uZXw4MDU2MjQyNDUwNTMyMDM2KkdRTCp8YmJkNDRkYzRjZDg4Zjc1YzY4OWM1NmY4NWMzNWI1OTQxN2RkMWE4Zjk1YzdhNGFiMzM0M2JlOWZhZmI5MTEzZnxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "anime evolution timeline",
+      "pin_id": "e1_AfqPShza71PgzMK-DevwXA3uvcJH4adEmeuWPWvb4aPrTvt9_M9EsA",
+      "judul": "Dragon Ball Z Goku Super Saiyan Evolution Timeline Ultra Instinct Wallpaper 4K",
+      "deskripsi": "Dragon Ball Z Goku wallpaper 4K Super Saiyan Evolution Timeline from Base Form to Super Saiyan 2, Super Saiyan 3, Super Saiyan God, Super Saiyan Blue and Ultra Instinct stacked vertically. This Goku wallpaper 4K shows golden aura, blue lightning, red god fire, silver Ultra Instinct glow, sunset mountains, ancient pillars and text Evolution Of A Warrior Train Surpass Transcend. Perfect Dragon Ball Z wallpaper 4K, Goku evolution wallpaper and Ultra Instinct timeline wallpaper.",
+      "alt_text": "the poster for goku's upcoming movie",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShza71PgzMK-DevwXA3uvcJH4adEmeuWPWvb4aPrTvt9_M9EsA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/78/25/af/7825af4b7f0ae2ad64003359eba750c2.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/78/25/af/7825af4b7f0ae2ad64003359eba750c2.webp",
+      "resolusi": {
+        "lebar": 1152,
+        "tinggi": 2048
+      },
+      "rasio": 0.5625,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "webp",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Wisprint",
+        "username": "Wisprint",
+        "url_profil": "https://www.pinterest.com/Wisprint/",
+        "avatar": "https://i.pinimg.com/75x75_RS/c1/17/8e/c1178e3b772664a70d8eb51dfa7748b9.jpg"
+      },
+      "board": {
+        "nama": "Dragon Ball Z Wallpapers",
+        "id": "1131811018795104146",
+        "url": "https://www.pinterest.com/Wisprint/dragon-ball-z-wallpapers/",
+        "jumlah_pin": 69
+      },
+      "domain_sumber": "wisprint.etsy.com",
+      "url_sumber_asli": "https://wisprint.etsy.com/",
+      "interaksi": {
+        "simpan": 7,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime evolution timeline",
+      "pin_id": "e1_AfqPShx8ONBaTjNB5r7K0fXtKkuDjVj9NL636IxlOgaXNjjLPb0m",
+      "judul": "",
+      "deskripsi": "Estimation of Future Anime Form",
+      "alt_text": "the evolution of cartoon characters from 1950 to present in an animated style with different facial expressions",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShx8ONBaTjNB5r7K0fXtKkuDjVj9NL636IxlOgaXNjjLPb0m/",
+      "url_thumbnail": "https://i.pinimg.com/236x/d3/54/9a/d3549a542f8b202ade4b00a5e3924244.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 167
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/d3/54/9a/d3549a542f8b202ade4b00a5e3924244.jpg",
+      "resolusi": {
+        "lebar": 559,
+        "tinggi": 396
+      },
+      "rasio": 1.4116,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Shingo",
+        "username": "shinqo",
+        "url_profil": "https://www.pinterest.com/shinqo/",
+        "avatar": "https://i.pinimg.com/75x75_RS/ac/f9/41/acf9417b23d7114a491c7c0154eb6227.jpg"
+      },
+      "board": {
+        "nama": "Joke, Parody, Collage",
+        "id": "417849740365926680",
+        "url": "https://www.pinterest.com/shinqo/joke-parody-collage/",
+        "jumlah_pin": 1814
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime evolution timeline",
+      "pin_id": "e1_AfqPShx6BtbuZyPsFw-k8N03tnhiqfT1LN0qj8f3_1Z3XM3XHlTJ",
+      "judul": "2000s",
+      "deskripsi": " ",
+      "alt_text": "Anime Art Style Evolution, Anime Style Over The Years, Anime Style Through The Years, Anime Aging Progression, 90s Anime Vs Modern Anime, Anime Puberty, Anime Style Meme, Anime Ages Meme, Anime Hairstyle Meme",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShx6BtbuZyPsFw-k8N03tnhiqfT1LN0qj8f3_1Z3XM3XHlTJ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/d2/1d/a9/d21da9611e3f4e89cea98f789203e1ce.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 307
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/d2/1d/a9/d21da9611e3f4e89cea98f789203e1ce.jpg",
+      "resolusi": {
+        "lebar": 602,
+        "tinggi": 784
+      },
+      "rasio": 0.7679,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Kamila/Karl",
+        "username": "Kamila_Karl83",
+        "url_profil": "https://www.pinterest.com/Kamila_Karl83/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b4/61/d0/b461d0db6d168020b2ad4a5a0d9e24f0.jpg"
+      },
+      "board": {
+        "nama": "Quick saves",
+        "id": "959689070534737150",
+        "url": "https://www.pinterest.com/Kamila_Karl83/_quick_saves/",
+        "jumlah_pin": 37147
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 736,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime evolution timeline",
+      "pin_id": "e1_AfqPShyCBjctmT1ic-tLsCvj-sFqgdneYmN_Tiv5f3DqMzo6gDnY",
+      "judul": "Evolution of anime...",
+      "deskripsi": " ",
+      "alt_text": "the evolution of anime from 1970 to 2013, part 1 / 3 - episode 2",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyCBjctmT1ic-tLsCvj-sFqgdneYmN_Tiv5f3DqMzo6gDnY/",
+      "url_thumbnail": "https://i.pinimg.com/236x/b7/64/8f/b7648ff0f7c7248fa73a3a0553943dc2.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 336
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/b7/64/8f/b7648ff0f7c7248fa73a3a0553943dc2.jpg",
+      "resolusi": {
+        "lebar": 720,
+        "tinggi": 1026
+      },
+      "rasio": 0.7018,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Helpy",
+        "username": "HelpyHelpsMe",
+        "url_profil": "https://www.pinterest.com/HelpyHelpsMe/",
+        "avatar": "https://i.pinimg.com/75x75_RS/42/41/e0/4241e0a62c0dc25cbaf1b18a2bdf645b.jpg"
+      },
+      "board": {
+        "nama": "Quick Saves",
+        "id": "885661151659622048",
+        "url": "https://www.pinterest.com/HelpyHelpsMe/_quick_saves/",
+        "jumlah_pin": 20220
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 425,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime evolution timeline",
+      "pin_id": "e1_AfqPShz7lb8dkFimufsEj5q6fNE_RXgkxO2mKMQGqrspwROi7KOA",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "Evolution Of Anime Style, Anime Style Through The Years, Whatsapp Wallpapers Hd, Good Anime Series, Anime Recommendations, Naruto Funny, Anime Mangas, Old Anime, Fanarts Anime",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz7lb8dkFimufsEj5q6fNE_RXgkxO2mKMQGqrspwROi7KOA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/4f/d0/73/4fd073947e1521fc833158d217ed5229.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 295
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/4f/d0/73/4fd073947e1521fc833158d217ed5229.jpg",
+      "resolusi": {
+        "lebar": 960,
+        "tinggi": 1200
+      },
+      "rasio": 0.8,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "***AnimeStuffDaily***",
+        "username": "animestuffdaily",
+        "url_profil": "https://www.pinterest.com/animestuffdaily/",
+        "avatar": "https://i.pinimg.com/75x75_RS/79/d8/5a/79d85a358b1e1f0b231bffe713e7bcee.jpg"
+      },
+      "board": {
+        "nama": "Anime",
+        "id": "934145216398411886",
+        "url": "https://www.pinterest.com/hnadi_2000/anime/",
+        "jumlah_pin": 316
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 9435,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime evolution timeline",
+      "pin_id": "e1_AfqPShyH6rqal6CdGqvgm2-ultWEuSlpHLxPE8Jnlrxq5xKp3A_e",
+      "judul": "",
+      "deskripsi": "F",
+      "alt_text": "the many faces of naruto and his characters in one image, with their name written",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyH6rqal6CdGqvgm2-ultWEuSlpHLxPE8Jnlrxq5xKp3A_e/",
+      "url_thumbnail": "https://i.pinimg.com/236x/a0/2b/81/a02b818fa9c92bc809c8f37b3525ba1e.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 474
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/a0/2b/81/a02b818fa9c92bc809c8f37b3525ba1e.jpg",
+      "resolusi": {
+        "lebar": 955,
+        "tinggi": 1920
+      },
+      "rasio": 0.4974,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "KagamiMaddy",
+        "username": "madelyna00",
+        "url_profil": "https://www.pinterest.com/madelyna00/",
+        "avatar": "https://i.pinimg.com/75x75_RS/78/01/e0/7801e08d9947aab0abaeb6ee14e4e415.jpg"
+      },
+      "board": {
+        "nama": "Naruto uzumaki",
+        "id": "260505228384897578",
+        "url": "https://www.pinterest.com/madelyna00/naruto-uzumaki/",
+        "jumlah_pin": 1373
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 1050,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime evolution timeline",
+      "pin_id": "e1_AfqPShwvHkBe6L5441lU0BCb6R173A4jid-pJpra6M9P8hivK-7b",
+      "judul": "",
+      "deskripsi": "history of anime",
+      "alt_text": "the evolution of anime character infos and their origins in english, spanish, and french",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwvHkBe6L5441lU0BCb6R173A4jid-pJpra6M9P8hivK-7b/",
+      "url_thumbnail": "https://i.pinimg.com/236x/e5/2f/4e/e52f4e5923da1c464b61b6a571c93e98.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 322
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/e5/2f/4e/e52f4e5923da1c464b61b6a571c93e98.png",
+      "resolusi": {
+        "lebar": 740,
+        "tinggi": 1011
+      },
+      "rasio": 0.7319,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Tashi",
+        "username": "TashiDMar",
+        "url_profil": "https://www.pinterest.com/TashiDMar/",
+        "avatar": "https://i.pinimg.com/75x75_RS/eb/5b/02/eb5b0279cf5b5c38d79bef20966dd74f.jpg"
+      },
+      "board": {
+        "nama": "Infographics",
+        "id": "459437668175058904",
+        "url": "https://www.pinterest.com/TashiDMar/infographics/",
+        "jumlah_pin": 54
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 527,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime evolution timeline",
+      "pin_id": "e1_AfqPShyWu_OHq_qNZYVatEqPF-Bt3d4tP1pinDOJr7cWt5gMeCLG",
+      "judul": "Así ha sido la evolución de los rostros en el anime en los últimos 50 años",
+      "deskripsi": "Así ha sido la evolución de los rostros en el anime en los últimos 50 años — Kudasai",
+      "alt_text": "an image of many different faces and eyes",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyWu_OHq_qNZYVatEqPF-Bt3d4tP1pinDOJr7cWt5gMeCLG/",
+      "url_thumbnail": "https://i.pinimg.com/236x/46/2e/d5/462ed5cbdbc46be27e1d8b5d31eec5ad.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 132
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/46/2e/d5/462ed5cbdbc46be27e1d8b5d31eec5ad.png",
+      "resolusi": {
+        "lebar": 1000,
+        "tinggi": 562
+      },
+      "rasio": 1.7794,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Yin",
+        "username": "Yinlu3012",
+        "url_profil": "https://www.pinterest.com/Yinlu3012/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Anime - Cómic",
+        "id": "372180425395232964",
+        "url": "https://www.pinterest.com/Yinlu3012/anime-c%C3%B3mic/",
+        "jumlah_pin": 4752
+      },
+      "domain_sumber": "somoskudasai.com",
+      "url_sumber_asli": "https://somoskudasai.com/noticias/cultura-otaku/asi-ha-sido-la-evolucion-de-los-rostros-en-el-anime-en-los-ultimos-50-anos/",
+      "interaksi": {
+        "simpan": 2,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

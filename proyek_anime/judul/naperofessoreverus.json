@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Snape Professor Severus",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Snape%20Professor%20Severus",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:02:24.979Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZtMXpOV0ZIUlhoV2FsWlhVbTFvTTFaSGMzaGphelZWVjIxR1RrMXVhRkJYYkdRd1VqQTFjMVZZWkZaaWEzQlBXVlJPVTJWV1pISlhhM1JYVm10V05sVldVbE5XVlRGWVZXeGtWV0V4VlRGVmJGcFBWMVp3Ums1WGVHaE5SbXcyVm1wR2IyUXhVWGxUYTFwUFZtMW9XVmxzYUZOaFJscHlWbTVLYkdKR1NubFdWM2gzWVRBeFdHVkdXbGhoYXpVelZrZDRZVk5IUmtsUmJGWlhWbXR3V0Zkc1dtRmpNVnBYVm01U2FWSlVWbFJWYkZKWFpVWmFTR1JHVG1wTmExcEhWR3hvUjFaR1drWmpSMFpYWVd0S2FGbHFSbXRXTVZaeVUyMTRVMVpGV2xwV2ExcHZaREZzV0ZOc1dtbFNSVFZXV1ZSR1MxVXhVbFpXVkZaWFZtdGFXbGxyVlRWVk1VcHpWbXBTVjFKc1duWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNjMVpVUm1wV2EzQldWVEp6TVdKSFJqWlJhbFpYVW5wV00xbHRNVmRXYXpGVlYyeEtXRk5GU2xKV1YzUnJaVzFXVjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsV1VteHdTRll5TURWV1ZURlhVMjFHWVZKRlJURldNRnBYVjFkT1JrNVhhR2xXVkZGM1ZtcEplR1F4VG5KTlZXUnFVbFphVjFsc1VrZGhSbFp5V2tSQ1QxSnNTbGxVVmxaaFlrWktkVkZzV2xaaVJrcE1Wa2N4UzFZeFpIUlBWbFpPVm10d1JGWkdXbUZqTVdSSFZteFdWR0pJUW5OWldIQlhaR3hhU0dWR1RsaGhla1o2V1d0b1UxWXlTbGxWYkVaV1lXdGFWMXBWV2xKbFJsWnlUMWRvVGxZelVURldiVEI0WXpGUmVGZFlhR2hOTWxKV1ZtcE9RMlZXVWxWUlZFSnNWbXhLV2xrd1drTldSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUZCV1JtdzBWRzF3VG1Wck5YRlplbEpPWVdzeE0xUlljRzVPVlRWd1kwVm9WbFpZWkhoYWEyUlNUVVU1VldGNlJrOWhiVTEzVjFjeFJrNUZPVlZUVkZaaFVrVkZkMVJYY0VkaGF6bFlVMjB4V2xaR1NuRlhWbEpyWVRBeE5sVnRNVTVOYkZWM1ZGVmtUbVZyTVZWaGVsSmFWa2Q0Y2xSV1VuTmlSVEZ4VkZSS1RtVnNjSEpYVm1SS1RWVTVWVkpVUms1aGEzQnhWMWh3VjA5R1VuSldiR2h0VVZRd09XWkVhekpOVkZsNlRYcFpNMDlFU1hwTlJFMDBUMVJaY1ZJeFJrMUxibmhxV21wT2FWcEVaR3hPUkZrMVRVUk5ORTlFV1hoYVJHY3dUVmRhYkU1WFNUVlBWRVpxVG0xV2FFNXRSbXRhVkd4b1RtcEJNMXBYUm1wT2JWRXlXbTFaZVUxcVZUTk5SMUp0V1hwc2FsbFVUVEpPYlZVMVprVTFSbFl6ZHowPXxVSG81YzJOVVNuTmpWRkpEVkhwT2NrMUVNV1pOYWxabVRGUkdPRTlVV1hoT2FrMTZUbXBqTkUxcVRYZE5lbWMxVG1sd1NGVlZkM0ZtUkZwcVRucG5OVTR5U20xWlYxa3hXV3ByTkU5RVRUVlBSRmswVFVSck1WbDZZekJhVkZwcldrUkJlRmxxU21oTlJHTXpUbXBCTUZwSFJYbGFhazV0VDFSS2FGbDZXbXRaYWxsNVRtcE5NMDVVU1RST2VtZzRWR3RXV0daQlBUMD18Tm9uZXw5NjE2MzM2NzgyMzAzODk2KkdRTCp8ODJkN2I4NDhiYjZhMGQwNjJhMWRkNWQ3YTUxMmE3NWZjYWJlZmU0ZjhmN2ZiNjgzM2E1YTcwYjIxNjI2MTUzY3xORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Snape Professor Severus",
+      "pin_id": "e1_AfqPShyX00Lo4ONnyCQ-Ca_xp0IrglZ8d_Pr2g2d9qam6pHJOG4b",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a man sitting in a chair next to a window",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyX00Lo4ONnyCQ-Ca_xp0IrglZ8d_Pr2g2d9qam6pHJOG4b/",
+      "url_thumbnail": "https://i.pinimg.com/236x/20/46/e8/2046e8554bbec431c475c0d4c17715de.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 329
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/20/46/e8/2046e8554bbec431c475c0d4c17715de.jpg",
+      "resolusi": {
+        "lebar": 745,
+        "tinggi": 1039
+      },
+      "rasio": 0.717,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Carol Mullaney",
+        "username": "carolm2476",
+        "url_profil": "https://www.pinterest.com/carolm2476/",
+        "avatar": "https://i.pinimg.com/75x75_RS/af/ab/8d/afab8d2e55a56de3d80febc575015027.jpg"
+      },
+      "board": {
+        "nama": "Behind Green Eyes",
+        "id": "420805227622212590",
+        "url": "https://www.pinterest.com/amandaeisenstei/behind-green-eyes/",
+        "jumlah_pin": 6356
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 5,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Snape Professor Severus",
+      "pin_id": "e1_AfqPShyEBrq_Z4U3GCyot_CHwDExm1TqbROMwvio998zWwPVLIVD",
+      "judul": "Alan Rickmen",
+      "deskripsi": "Alan Rickmen = Severus Snape",
+      "alt_text": "a man with long black hair wearing a dark outfit and looking off to the side",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyEBrq_Z4U3GCyot_CHwDExm1TqbROMwvio998zWwPVLIVD/",
+      "url_thumbnail": "https://i.pinimg.com/236x/c3/df/07/c3df079d62347ea3f943707ad19bc31d.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/c3/df/07/c3df079d62347ea3f943707ad19bc31d.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 736
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Василиса",
+        "username": "v4silisakor",
+        "url_profil": "https://www.pinterest.com/v4silisakor/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Быстрое сохранение",
+        "id": "996632661227349877",
+        "url": "https://www.pinterest.com/v4silisakor/_quick_saves/",
+        "jumlah_pin": 2496
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 1625,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Snape Professor Severus",
+      "pin_id": "e1_AfqPShzIas8Htu56HYUr-L9CoTAiyfN3afEerYtTozsId_fad50",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a man standing in front of a bookshelf holding a wine glass",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzIas8Htu56HYUr-L9CoTAiyfN3afEerYtTozsId_fad50/",
+      "url_thumbnail": "https://i.pinimg.com/236x/dc/16/78/dc16788cce9a1cc4c0c77be942368f37.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 416
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/dc/16/78/dc16788cce9a1cc4c0c77be942368f37.png",
+      "resolusi": {
+        "lebar": 1088,
+        "tinggi": 1920
+      },
+      "rasio": 0.5667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Дария Колошенко",
+        "username": "dawkazoo",
+        "url_profil": "https://www.pinterest.com/dawkazoo/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b5/16/5f/b5165f748bb9dbf18f33db2bd224222a.jpg"
+      },
+      "board": {
+        "nama": "Ваши пины",
+        "id": "47921252224375159",
+        "url": "https://www.pinterest.com/dawkazoo/_quick_creates/",
+        "jumlah_pin": 7
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 68,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Snape Professor Severus",
+      "pin_id": "e1_AfqPShzceGNUimtcRol7y_6bKKKeGx2TYZ2tn-u6slepVPOlTXLWAA",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a man with long hair standing in front of a mirror",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzceGNUimtcRol7y_6bKKKeGx2TYZ2tn-u6slepVPOlTXLWAA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/8d/b7/43/8db7432c8266ba125e8ca2a591dee969.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 314
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/8d/b7/43/8db7432c8266ba125e8ca2a591dee969.png",
+      "resolusi": {
+        "lebar": 1086,
+        "tinggi": 1448
+      },
+      "rasio": 0.75,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "𝓰𝓻𝓿𝓫𝓮𝓻🎭",
+        "username": "xyxkle",
+        "url_profil": "https://www.pinterest.com/xyxkle/",
+        "avatar": "https://i.pinimg.com/75x75_RS/4b/4f/ac/4b4fac30e331b780006e2880bce8048a.jpg"
+      },
+      "board": {
+        "nama": "Severus Snape",
+        "id": "1132373968748515434",
+        "url": "https://www.pinterest.com/xyxkle/severus-snape/",
+        "jumlah_pin": 4
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 50,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "kata_kunci": "world map history timeline",
+    "sumber": "https://www.pinterest.com/search/pins/?q=world%20map%20history%20timeline",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:03:30.971Z",
+    "filter_media": "foto",
+    "batas_limit": 8,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 8,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVlZNVlV4U1hwVWFrNVhVbTFvTTFsdE1WZFdhekZXVm14U1YxSnNjRkZXVjNSaFkyMVJlRlZzWkZaaE0wSnpWV3hvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVlRGWFUydGtWVlpzVlhoWk1WcHJWbFphY2s1WGFHaE5TRUkxVm10ak1XUXlUbkpPVlZwUVZteGFVMVpyV2t0VlZscHlWbTVPVDJKR1JqTldWM2hMWVRBeFJWWlVTbGRTYkVwTVZsVmFZVkp0UmpaUmJGWm9UVlZ3VUZaR1pEUmpNazVYVld4V1ZtRjZWazlaV0hCRFRsWmFSMXBJWkZoaVZrWTBXV3RvUjFkR1drWlhiVVpWVmpOU00xa3llRk5YUjA1SVpFZHNWMVpGV2tkV1ZtTjNaVVprYzFkWWFGZGhhelZaV1ZSR1MyTldjRVZTYms1UFlrVmFWbFZ0TVVkVk1VcHpZMGhvVjFKc1duWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpZYUZOV01Ga3lWVmR6TVdKSFNsaFZWRVpYVW14YVZGVXljekZXYXpWV1ZteG9WMUpWY0ZCV2JYUlhZekExUjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsYVZtdHNNMWxyVWxkV1ZscFhVMjVzVlZaV1ZqUlViVEZIVTBkU1JrNVhhR2hsYTBZelZtcEtNR0V4WkhSVldHUlFWbXhhYUZwWGVHRlZSbkJZWlVWMGFtSkhVbnBXVnpWTFZHc3hXVkZzYkZaTmFrWjZWMVphUzFOR1VsbGFSbFpYWWtWd1dWZFhlRlpOVmxwWFYyeFdVMkpWV2xSVVZWcDNaV3haZVUxWVpGcFdNRlkwV1RCYVYyRldTWHBWYlVaWFlXdGFlVlJXV210ak1YQkhZMGQwVGxKRlZYbFdhMXBUVXpGU2MxZHJXbFJpYTFwV1dXdGFTMU14VWxoak0yaFhWbXhLVmxWWE1VZGhWMHAwWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1JVVXhWR3RTVGs1Rk1YRlJXR3hRVmtaRmVWUnJVa1psVlRGVVkwVm9WbFpZWkhoYWExSlhZVlUxZEZkWVpGcGxhMVV4VkRCU1lXRXdNVlZhUjJoaFZqRmFkRmRXVWs1TlZteDBWVmhrVDJWdGMzbFVNR1JTWlZac05sRnRNVnBsYTFweFZGZHdjbVZzY0hGaGVrcFFVa2Q0Y2xkWWNFWk5helZZVWxob1lWWXdOWE5YYlhCcllsVXhObUV6YUZwaGEwVjVWREJTVjA5R1VuSldiR2h0VVZRd09XWkVSWGRQVkZGNlQwUkpkMDFxYXpCT2FsRjRUV3BGY1ZJeFJrMUxibmhzVGxSa2FrNVVhR2hOYlVVMVdWUm5NRnBxWXpKTlJFVXdXVlJGZWxsVWF6Tk5SMDVzVFZkWk5FMUVaR3ROUkdSc1QwUktiRTFYV1RWWmVscG9XbFJOZDA5RWFHbE5SRkV6V1RKRmVWcHFZM2RPUjA1b1prVTFSbFl6ZHowPXxVSG81VmxGc1JsQkxNRXBIWTFkb1dXTjZNV1pOYWxabVRGUkdPRTFVUVRWT1JFMDBUV3BCZVU5VVVUSk9SRVY1VFZOd1NGVlZkM0ZtUkU1cVRWZFZlazV0Um10T1IxazFUMWRPYUU5SFRtMU5SRVV4VGtSSmVrMTZSbTFOVkUwMVdYcFJNRmw2WjNwTlZGVXlUVEpaZUUxdFJtMVpWMUUxV2xkRk1rNTZaR2xhUkd0M1RXcG5NRTlVUW1oWmFsSTRWR3RXV0daQlBUMD18Tm9uZXwxMDk0MzgyMDI5NDY0MTIxKkdRTCp8MzgwNzMxNTgxMzFmZTUyMTJhODQzODY4MDExOWRkNzk0YzcyYWJlYTkwZThlOTU2NWFjOWNhZWUxNDdjYzBkZHxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "world map history timeline",
+      "pin_id": "e1_AfqPShwvKrDfhzS4uKZ-7A6AlwpYtmobK0R0VbBsT13dDzEpF4VZ",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "Big History Timeline Chart, World History Timeline Map, Detailed World History Timeline, Timeline World History, History Educational Chart, Modern World History Timeline, Histomap Of World History, Timeline Of World History Poster, World History Timeline Chart Pdf",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwvKrDfhzS4uKZ-7A6AlwpYtmobK0R0VbBsT13dDzEpF4VZ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/db/2d/5f/db2d5f60258504477ccf3fc6c76cfb4d.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/db/2d/5f/db2d5f60258504477ccf3fc6c76cfb4d.png",
+      "resolusi": {
+        "lebar": 600,
+        "tinggi": 900
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Talitha van Heerden",
+        "username": "talithavanheerd",
+        "url_profil": "https://www.pinterest.com/talithavanheerd/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Waterpaint",
+        "id": "309692980565795384",
+        "url": "https://www.pinterest.com/talithavanheerd/waterpaint/",
+        "jumlah_pin": 284
+      },
+      "domain_sumber": "usefulcharts.com",
+      "url_sumber_asli": "https://usefulcharts.com/cdn/shop/files/timeline-world-01_4edef023-c1fd-43c8-8c9a-68e74d12eff8.png?v=1712690465&width=600",
+      "interaksi": {
+        "simpan": 38,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world map history timeline",
+      "pin_id": "e1_AfqPShx3X8kiSkjKRtlmOiw0xJCTrIRaxXx7sYURENi9mIPvZ8CJ",
+      "judul": "World History Timeline - Vivid Maps",
+      "deskripsi": "World History Timeline - Vivid Maps",
+      "alt_text": "the big map of who lived when?, with words in black and white on it",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShx3X8kiSkjKRtlmOiw0xJCTrIRaxXx7sYURENi9mIPvZ8CJ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/9c/5d/ce/9c5dcebfda591f76f4eac8c6e8bca348.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 263
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/9c/5d/ce/9c5dcebfda591f76f4eac8c6e8bca348.jpg",
+      "resolusi": {
+        "lebar": 800,
+        "tinggi": 893
+      },
+      "rasio": 0.8959,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "lest mitsui",
+        "username": "lestmitsui",
+        "url_profil": "https://www.pinterest.com/lestmitsui/",
+        "avatar": "https://i.pinimg.com/75x75_RS/a4/90/1d/a4901d3f1bac0d4c4c796540c99617eb.jpg"
+      },
+      "board": {
+        "nama": "History",
+        "id": "803611195948179934",
+        "url": "https://www.pinterest.com/lestmitsui/history/",
+        "jumlah_pin": 2038
+      },
+      "domain_sumber": "vividmaps.com",
+      "url_sumber_asli": "https://vividmaps.com/world-history-timeline/",
+      "interaksi": {
+        "simpan": 10,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world map history timeline",
+      "pin_id": "e1_AfqPShzUe8jBaNpOnLATi-cn7sTnlsjY_rPNif7JxJjH6fiVpcQmqA",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "the time line of world history",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzUe8jBaNpOnLATi-cn7sTnlsjY_rPNif7JxJjH6fiVpcQmqA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/c0/ae/90/c0ae9016b554638de70bb78d52dfbefe.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/c0/ae/90/c0ae9016b554638de70bb78d52dfbefe.png",
+      "resolusi": {
+        "lebar": 1080,
+        "tinggi": 1620
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Dani Gimenez",
+        "username": "danidge25",
+        "url_profil": "https://www.pinterest.com/danidge25/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Estudios bíblicos",
+        "id": "1150529104744828016",
+        "url": "https://www.pinterest.com/danidge25/estudios-b%C3%ADblicos/",
+        "jumlah_pin": 2
+      },
+      "domain_sumber": "cdn.shopify.com",
+      "url_sumber_asli": "https://cdn.shopify.com/s/files/1/1835/6621/products/timeline-of-world-history-usefulcharts-2020_1080x.png?v=1589983080",
+      "interaksi": {
+        "simpan": 9,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world map history timeline",
+      "pin_id": "e1_AfqPShwdXhCgIV91jspOvDbkQLIZEm7Uqh5S_DbcIfAkaDwcS1U",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "the world history time line is shown in this graphic, it shows how many people are traveling",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwdXhCgIV91jspOvDbkQLIZEm7Uqh5S_DbcIfAkaDwcS1U/",
+      "url_thumbnail": "https://i.pinimg.com/236x/67/42/2a/67422abd0e6660ea03426b3370d2cb27.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 312
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/67/42/2a/67422abd0e6660ea03426b3370d2cb27.jpg",
+      "resolusi": {
+        "lebar": 1066,
+        "tinggi": 1410
+      },
+      "rasio": 0.756,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Aaron Peña",
+        "username": "aaronpenajr",
+        "url_profil": "https://www.pinterest.com/aaronpenajr/",
+        "avatar": "https://i.pinimg.com/75x75_RS/97/08/c2/9708c29d43dafdb90a33157ccba13c18.jpg"
+      },
+      "board": {
+        "nama": "History",
+        "id": "37436309341525405",
+        "url": "https://www.pinterest.com/aaronpenajr/history/",
+        "jumlah_pin": 381
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 2,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world map history timeline",
+      "pin_id": "e1_AfqPShxbeUMcXWjZZSJZOjT3XaIwNpgYvnzrjevyUgkddZtWblZh",
+      "judul": "world history",
+      "deskripsi": " ",
+      "alt_text": "the history of the world and its major cities, from ancient times to modern times",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxbeUMcXWjZZSJZOjT3XaIwNpgYvnzrjevyUgkddZtWblZh/",
+      "url_thumbnail": "https://i.pinimg.com/236x/e9/a7/f8/e9a7f8714395c08081e70b4881025482.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 316
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/e9/a7/f8/e9a7f8714395c08081e70b4881025482.jpg",
+      "resolusi": {
+        "lebar": 735,
+        "tinggi": 985
+      },
+      "rasio": 0.7462,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "आर्य",
+        "username": "tesla_not_edison",
+        "url_profil": "https://www.pinterest.com/tesla_not_edison/",
+        "avatar": "https://i.pinimg.com/75x75_RS/d4/16/52/d4165251c7af867ec212d0696b7a8136.jpg"
+      },
+      "board": {
+        "nama": "Pins by you",
+        "id": "998391879833225303",
+        "url": "https://www.pinterest.com/tesla_not_edison/_quick_creates/",
+        "jumlah_pin": 260
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 91,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world map history timeline",
+      "pin_id": "e1_AfqPShyl1QaNxzH8VEk0YIYJHOSjInem4uhLEC5MdWVtAxyPWGYH",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "the world map with countries and major cities",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyl1QaNxzH8VEk0YIYJHOSjInem4uhLEC5MdWVtAxyPWGYH/",
+      "url_thumbnail": "https://i.pinimg.com/236x/63/b8/2f/63b82f7250b4a78f0348cebfe5500459.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 141
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/63/b8/2f/63b82f7250b4a78f0348cebfe5500459.jpg",
+      "resolusi": {
+        "lebar": 2560,
+        "tinggi": 1531
+      },
+      "rasio": 1.6721,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Pat",
+        "username": "officemomhartde",
+        "url_profil": "https://www.pinterest.com/officemomhartde/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "History",
+        "id": "295267388009138192",
+        "url": "https://www.pinterest.com/officemomhartde/history/",
+        "jumlah_pin": 43
+      },
+      "domain_sumber": "vividmaps.com",
+      "url_sumber_asli": "https://www.vividmaps.com/wp-content/uploads/2018/04/History-Timeline.jpg",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world map history timeline",
+      "pin_id": "e1_AfqPShz99_-7HVgx1UC_BL3JfHoycGuBE4EJjaxu1H_Y4uT26uDy",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "the time line of world history",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz99_-7HVgx1UC_BL3JfHoycGuBE4EJjaxu1H_Y4uT26uDy/",
+      "url_thumbnail": "https://i.pinimg.com/236x/a6/10/c9/a610c9c3700c9e4bf9716cd3fda353c5.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/a6/10/c9/a610c9c3700c9e4bf9716cd3fda353c5.jpg",
+      "resolusi": {
+        "lebar": 1024,
+        "tinggi": 1536
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Ihor Mic",
+        "username": "ihormic",
+        "url_profil": "https://www.pinterest.com/ihormic/",
+        "avatar": "https://i.pinimg.com/75x75_RS/0e/14/a3/0e14a3cb1f9fec29b1b00f01b1c1e1f3.jpg"
+      },
+      "board": {
+        "nama": "Схемы&Карты",
+        "id": "395613217206386751",
+        "url": "https://www.pinterest.com/ihormic/%D1%81%D1%85%D0%B5%D0%BC%D1%8B%D0%BA%D0%B0%D1%80%D1%82%D1%8B/",
+        "jumlah_pin": 112
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 11,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world map history timeline",
+      "pin_id": "e1_AfqPShyjA6g_jsnAljrMrXlkrbJ-La4cLFJ7t4_mgSOH4OPDmtOQ",
+      "judul": "World History Timeline .",
+      "deskripsi": " ",
+      "alt_text": "the history of the world's most famous cities and their locations infographical poster",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyjA6g_jsnAljrMrXlkrbJ-La4cLFJ7t4_mgSOH4OPDmtOQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/06/32/4e/06324e77ae7af6899dc5a2ef8f3972ca.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 315
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/06/32/4e/06324e77ae7af6899dc5a2ef8f3972ca.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 984
+      },
+      "rasio": 0.748,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "ᗩαɾɡεαsα",
+        "username": "Aargeasa",
+        "url_profil": "https://www.pinterest.com/Aargeasa/",
+        "avatar": "https://i.pinimg.com/75x75_RS/f7/93/cc/f793cc6d892db6ce30d2494c342bb19d.jpg"
+      },
+      "board": {
+        "nama": "🄵🄰🄲🅃🅂 🗺️.",
+        "id": "709246710007152861",
+        "url": "https://www.pinterest.com/Aargeasa/facts/",
+        "jumlah_pin": 403
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 5,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

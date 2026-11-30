@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Neon Genesis Evangelion",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Neon%20Genesis%20Evangelion",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:02:13.936Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVlZOV0pIU2taV2FsSlhVbXh3VkZaWE1WZFdhelZWVjJ4U1YxSlVWbEZYVm1ONFpXMVJlRlZzYkdwU2VsWlFWV3hvVTJWV1pISlhhM1JYVm10V05sVldVbE5YUjBwWlVXdDBZVlpXY0ROV01GcHJaRVV4Vms1V1pFNVNia0kwVm1wR1lWVXlTbkpOVlZwUVZteGFhRlJVVGtOVU1WcHhVbTFHYWxKdFVsaFdWekYzVkd4S2RWRnFRbGRXZWtVd1ZrUkdTbVZHU2xsYVJsWlhWakZLVlZkV1VrZGtNVXBYVkd4V1ZHRjZiRzlaYTFaWFRteGFSMWRzVGxaaGVsWlhWREZhVjFsWFZuTlhhemxYWVRGd1IxcFdXbE5qTVZaeVRsZDRVMVpHV1hkV2EyTjRaREZSZVZadVVtRlNSbkJaVm01d1IxUXhjRVZSVkZaVFZtdGFXbGt3V25kaFIwcEhWbXBTVjAxdVVuWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpVUms5aVJscFdWVzF6TVZZeFNuSlhWRVpYVW5wV00xVXljM2RrTURWWlVtMW9iR0V3Y0ZCWGJHTjRZV3N4UjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsV1VtdHdTVmRZY0VOWFJscHpVMnhPVlZZelRqUlZiRnAzVG14T2MyTkhlR2hOTUVvMlZtcEpkMlZHYkZoVGJHUnFVMFpLVjFacldtRlVNV3hZWlVWYVRsSnNTakJaTUdoUFlVVXhSVlpVU2xkTmFrWjZWakl4UjJNeFRuVlViR2hZVTBWS1ZGZHNaSHBOVlRWelZXeFdVMkpGU2xSVmJYaGFUVVpaZVdWR1RtaGhla1o2V1d0b1IxVnRTbFZTYlVaYVZucEdUMVJWV2xOamJGWnlaRWRvYVZORlNscFdiR040WXpGa2RGWnVTbGRXUlVwV1ZGVmtVMVV4Y0ZkV1ZGWllVbXhhV2xkcldrTldSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1IwMTNWR3hTUmsxRk1YRlpNMnhQWld4ck1WUnJVazVPUlRsRVkwVm9WbFpZWkhoYWEyUmFaV3MwZVZOdGRFNU5iRVl6VjJ4U1NtVnNiRmhWYlRGUVVrVXdlVlF4VWxkaVJURklVbFJDVDJWclJYZFhWRXBHVFdzNVZWVlVSbHBXTUdzd1YyMXdTbVZyTlhGWFZFWk9Va1pLY0ZRd1VtOWlSVFZZVWxod1QxWXdXbkJYYkZKaFlWWndSVmRZWkZwbGExcHZWR3RrUjA5R1VuSldiR2h0VVZRd09XWkVSVE5PUkZWNFRrUkpNMDFxWXpKUFZGRjZUMFJuY1ZJeFJrMUxibmhyVG5wSmVWa3lUVEZaYWxWNlQwUkpNVTFYVVhsT2VrWnBUWHBKTWxwWFZteE9SMDAxVGtSWk5VNUVaRzFaVkVFeFRtMU5NazVxVm14TmFrRXlUMFJyTWxsNlZUTlplbFYzVFVSck5FOVhXbWxaTWsxM1prVTFSbFl6ZHowPXxVSG81V1ZOdE1IbGtSWFI0VldzeFJWTlVNV1pOYWxabVRGUkdPRTFVWXpCT1ZFVXdUV3BqZVU1NldUVk9SRTAwVDBOd1NGVlZkM0ZtUkZWNFdWUkJlRnBxVW1oT2VtTjNXVmRLYlUweVJYcFpWMUV5VFVSbk1GbFVZekpPYlVsM1dYcHNiRmt5UlRCTlZHTjNUWHBrYkZwSFVYaE5SMFY0VDFSak1rOUVUbXhhVkVac1RWUk9iVTVIVG0xT2VtdzRWR3RXV0daQlBUMD18Tm9uZXwxNzQ1MTQyNzI3Njk0Mzg4KkdRTCp8NTU2NTBiODAxYWNkNjI0OTQxNmU3ZDgyMjJkOWMzODkxM2QyODFiNTRhZjFkYzJjYTI5ZDIxNDc1YzIxMTE3NHxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Neon Genesis Evangelion",
+      "pin_id": "e1_AfqPShythxL-SI3x-3ILam01YcYRGVReyP9LsNv1xJYwqtUMajJe",
+      "judul": "evangelion",
+      "deskripsi": " ",
+      "alt_text": "the poster for neon genius evangelion",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShythxL-SI3x-3ILam01YcYRGVReyP9LsNv1xJYwqtUMajJe/",
+      "url_thumbnail": "https://i.pinimg.com/236x/32/82/ff/3282ff984239b9c21e8f2182a780677c.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/32/82/ff/3282ff984239b9c21e8f2182a780677c.jpg",
+      "resolusi": {
+        "lebar": 1080,
+        "tinggi": 1620
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "hachikat",
+        "username": "mayoihachikat",
+        "url_profil": "https://www.pinterest.com/mayoihachikat/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b1/83/3a/b1833aa1c41c2f1b047760c05f0f7332.jpg"
+      },
+      "board": {
+        "nama": "Neon Genesis Evangelion",
+        "id": "957226164489105382",
+        "url": "https://www.pinterest.com/mayoihachikat/neon-genesis-evangelion/",
+        "jumlah_pin": 93
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 2534,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Neon Genesis Evangelion",
+      "pin_id": "e1_AfqPShyoSjHhXb1zYDFmuqhOiW8WThIvmmU2jDK2PKr9f-hko1SR",
+      "judul": "*",
+      "deskripsi": " ",
+      "alt_text": "an anime scene with the moon in the sky and clouds all around it, as well as red crosses",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyoSjHhXb1zYDFmuqhOiW8WThIvmmU2jDK2PKr9f-hko1SR/",
+      "url_thumbnail": "https://i.pinimg.com/236x/6c/80/09/6c8009a597ec96ad49560945993387c1.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 132
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/6c/80/09/6c8009a597ec96ad49560945993387c1.jpg",
+      "resolusi": {
+        "lebar": 1920,
+        "tinggi": 1080
+      },
+      "rasio": 1.7778,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "DTK",
+        "username": "dtkkkkk",
+        "url_profil": "https://www.pinterest.com/dtkkkkk/",
+        "avatar": "https://i.pinimg.com/75x75_RS/2a/2e/27/2a2e27905de3ad33b43354e47ac7bb31.jpg"
+      },
+      "board": {
+        "nama": "dtk_",
+        "id": "778841397998829886",
+        "url": "https://www.pinterest.com/dtkkkkk/dtk_/",
+        "jumlah_pin": 176
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 1016,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Neon Genesis Evangelion",
+      "pin_id": "e1_AfqPShytnvE3bxtr_2NYX1bRgyseoddgSJ5ZSq2DS0hL6NbocEyI",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an anime character with blue hair standing in front of a red and black background,",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShytnvE3bxtr_2NYX1bRgyseoddgSJ5ZSq2DS0hL6NbocEyI/",
+      "url_thumbnail": "https://i.pinimg.com/236x/94/4e/f8/944ef8cb1b0ad5cccdd60043d6931679.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 525
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/94/4e/f8/944ef8cb1b0ad5cccdd60043d6931679.jpg",
+      "resolusi": {
+        "lebar": 1150,
+        "tinggi": 2560
+      },
+      "rasio": 0.4492,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "AI Is Slop! Isn't It?",
+        "username": "Paimin_Uwu",
+        "url_profil": "https://www.pinterest.com/Paimin_Uwu/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b2/b7/e1/b2b7e1c6dae9e03bac65c88afca2e3c5.jpg"
+      },
+      "board": {
+        "nama": "2026",
+        "id": "941604303282299028",
+        "url": "https://www.pinterest.com/raj30arpana/2026/",
+        "jumlah_pin": 16
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 28,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Neon Genesis Evangelion",
+      "pin_id": "e1_AfqPShzrGRq8GD68W-t11kl2ZAZgZm-X1JErpxCTwN1xImbL-vlK",
+      "judul": "ikari shinji",
+      "deskripsi": " ",
+      "alt_text": "a man sitting on top of a blue chair next to a purple and red globe",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzrGRq8GD68W-t11kl2ZAZgZm-X1JErpxCTwN1xImbL-vlK/",
+      "url_thumbnail": "https://i.pinimg.com/236x/f1/69/8b/f1698b95782b126fdd6c3ad4abb2ade1.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/f1/69/8b/f1698b95782b126fdd6c3ad4abb2ade1.jpg",
+      "resolusi": {
+        "lebar": 480,
+        "tinggi": 480
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "f3rn",
+        "username": "maxbrainstinger",
+        "url_profil": "https://www.pinterest.com/maxbrainstinger/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b7/b7/06/b7b7069dfcac14ac0123048ca9788df3.jpg"
+      },
+      "board": {
+        "nama": "Быстрое сохранение",
+        "id": "839851099200565027",
+        "url": "https://www.pinterest.com/maxbrainstinger/_quick_saves/",
+        "jumlah_pin": 245
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 1745,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

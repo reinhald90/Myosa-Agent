@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Severus Snape Harry Potter",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Severus%20Snape%20Harry%20Potter",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:02:23.097Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZsZHpOV0pIU2tkWFZFcFhVa1ZhVkZaWGMzaFdhelZXVm14YVdGSXhTbEZYYkdRMFVtMVdjMVZzYkdwU2JrSlBWRlZvVTJWV1pISlhhM1JYVm10V05sVldVbE5YUmxwelUyNVdZVlpzY0hwVWJURkdaVzFLUjJOSGFHbFNWbXQ0Vm1wS05GVXlTbkpOVm1ScVVteGFhRnBYZUV0VlZsWnhVbTFHYWxKc1NsZFhhMVV4WWtaYWRWRnFRbFpOYWtVd1ZsVmFZVkl4U25GVWJGWnBWMFZLVkZkc1pEUmpNRFZ6Vkc1U2FsSnVRbkJXYlRFelpXeGFSMWRzVGxoaGVrWllXV3RvUjFVeFdrZFRiRUpYWVRKU1VGUnJXbE5XTVZaeVkwVTVWMVpIZUVwV1YzaHZZekZTYzFOcldsUmlWR3hXV1cwMVEyTldVbFpXVkVaUFlrZFNWbFZ0TVVkaFIwcFlZVWhhVjAxV2NIWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNjbFpVUms5aVJuQmFXVEJhUTFZeFNuSldhbEpYVWpOU1ZGWlhNVkprTURWVlYyeGFWMUpVVmxCWGJHUTBZMjFXYzFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsVlRWWnNNMVl5TlVkV1YwcEhVMnRrVlZZelRYaFpNVnByVmxaV2NrOVdaRTVXVmxreVZtdGFhbVZHU25SV2JHUnFVbGRvVlZaclZuZFVNVlp5VjJ4YWEwMVdSalJXVjNNeFZHc3hXVkZzV2xoaE1sSXpWakl4UzFZeVNrVlViRlpwWW10S1RGWkdVa2RrTWxKSFZXeFdWV0pGU2xoVVZXUXpUVVphUjFkc1RtaE5hMXBYVkRGYVYxWXhXa1pYYlVaWFlXdEtlVnBFUm10ak1WWjFVMjE0VTJKclNrZFdha1pUVkRGU2MxZFlaR3BUUlZwV1ZGWmFTMU5HYkZkV1ZFWllVbXR3V2xsclZUVldSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUZCU1IwMTRWRmh3Y2sxRk5WVlZWRUpPVWtkTmQxUnVjRTVOYXpVMVkwVm9WbFpZWkhoYWExSnFUbFUxUlZremJFOVNSMDQwVkc1d1ZrNUZOSGxTV0doYVRXeHdjRmRzVW1GaVZUbFZWRlJDV2xaRmF6QlhhMUpHVGtVMWRGUnRjRkJTTVVZMFZEQmtWazFHY0ZWVldHaFBVakZzTTFScVNsZGlSVEZZVTFSQ1QxWXhXblJVYkZKU1pEQTFWVlJVUms5U1JURTFWR3hrUjA5R1VuSldiR2h0VVZRd09XWkVaek5PVkUwMVRrUlZNRTVFUVROT1JHTjZUbXBqY1ZJeFJrMUxibmh0V2xSbk1FMVVRbWhOTWxGNVdXcGpORTVVUW1sYVZGRXdXV3BqZUU5WFdUTmFhazVzVG0xRmVrMTZXWGRaVkVFeVRrZFNhMXBIUlhkTlYxcHNUMFJaTlZreVdtaE9NazE1V1dwck5FMVVXVFJPVkVKdFprVTFSbFl6ZHowPXxVSG81UWxGNlZsUmxWRm8wVGpCa2IxRlVNV1pOYWxabVRGUkdPRTlFWXpGTmVtc3dUbFJSTUUxRVl6Qk9lazB5VG5sd1NGVlZkM0ZtUjFreldrUkNhMDVYV1ROWmVrMHhUbXBaTTFwRVVteGFSR3MwV1dwQ2FVMXRXbWxPYlUweldYcEpNRTFxWnpWUFJHeHNUbXBWTTA1SFZtbFpha1p0VG5wcmQwNVhUbTFhVkZKc1dYcGthMDFVVlhwTlZGWTRWR3RXV0daQlBUMD18Tm9uZXw4NzUzOTQ1NDQwNzQ3MzY3KkdRTCp8MDBkNDViZGU5Y2MzMDU1Y2M1NDAzNGNkNjNlZWJiYWFkODJiZWE3YmZhNDMzZmY2ZDA4ZTk3ZWEyZGNmMzNiY3xORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Severus Snape Harry Potter",
+      "pin_id": "e1_AfqPShyEBrq_Z4U3GCyot_CHwDExm1TqbROMwvio998zWwPVLIVD",
+      "judul": "Alan Rickmen",
+      "deskripsi": "Alan Rickmen = Severus Snape",
+      "alt_text": "a man with long black hair wearing a dark outfit and looking off to the side",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyEBrq_Z4U3GCyot_CHwDExm1TqbROMwvio998zWwPVLIVD/",
+      "url_thumbnail": "https://i.pinimg.com/236x/c3/df/07/c3df079d62347ea3f943707ad19bc31d.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/c3/df/07/c3df079d62347ea3f943707ad19bc31d.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 736
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Василиса",
+        "username": "v4silisakor",
+        "url_profil": "https://www.pinterest.com/v4silisakor/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Быстрое сохранение",
+        "id": "996632661227349877",
+        "url": "https://www.pinterest.com/v4silisakor/_quick_saves/",
+        "jumlah_pin": 2496
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 1625,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Severus Snape Harry Potter",
+      "pin_id": "e1_AfqPShz5Eo7s9UMIUzMrccsJWWpY9dVvZC5GQlwUNjFuGZxqpoC2",
+      "judul": "Severous snape icon",
+      "deskripsi": " ",
+      "alt_text": "a man pointing at a rose with his finger",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz5Eo7s9UMIUzMrccsJWWpY9dVvZC5GQlwUNjFuGZxqpoC2/",
+      "url_thumbnail": "https://i.pinimg.com/236x/03/d3/38/03d338f4e36afe6963e9be3dd2e276e3.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 246
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/03/d3/38/03d338f4e36afe6963e9be3dd2e276e3.jpg",
+      "resolusi": {
+        "lebar": 490,
+        "tinggi": 511
+      },
+      "rasio": 0.9589,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Coc0gennn",
+        "username": "coquitoxss",
+        "url_profil": "https://www.pinterest.com/coquitoxss/",
+        "avatar": "https://i.pinimg.com/75x75_RS/ba/eb/36/baeb36c78e4a6f67be7c286dbe508926.jpg"
+      },
+      "board": {
+        "nama": "V ⊹ ₊ .    ‧₊˚.          · ˚⊹   ⋆   ╭",
+        "id": "865676428314333213",
+        "url": "https://www.pinterest.com/coquitoxss/v-%2B-%2B/",
+        "jumlah_pin": 29
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 1110,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Severus Snape Harry Potter",
+      "pin_id": "e1_AfqPShxJ6OU_3jI0ES9LDt-CefPcZQH-a1q6H2wr3wa11fwd5Vmh",
+      "judul": "Severus Snape",
+      "deskripsi": "Severus Snape - Harry Potter Wiki",
+      "alt_text": "a young boy dressed in harry potter robes and holding his hand on his hip while looking at the camera",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxJ6OU_3jI0ES9LDt-CefPcZQH-a1q6H2wr3wa11fwd5Vmh/",
+      "url_thumbnail": "https://i.pinimg.com/236x/ea/70/83/ea70831993b3ee868ddeaa5c3357fcdc.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 255
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/ea/70/83/ea70831993b3ee868ddeaa5c3357fcdc.png",
+      "resolusi": {
+        "lebar": 467,
+        "tinggi": 506
+      },
+      "rasio": 0.9229,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Nightingale",
+        "username": "Nightingale_415",
+        "url_profil": "https://www.pinterest.com/Nightingale_415/",
+        "avatar": "https://i.pinimg.com/75x75_RS/a6/ff/b6/a6ffb6f855c26aff89d1002679ac95e6.jpg"
+      },
+      "board": {
+        "nama": "SlytherinPride",
+        "id": "472948467057034265",
+        "url": "https://www.pinterest.com/Nightingale_415/slytherinpride/",
+        "jumlah_pin": 459
+      },
+      "domain_sumber": "harrypotter.wikia.com",
+      "url_sumber_asli": "http://harrypotter.wikia.com/wiki/Half_blood_prince",
+      "interaksi": {
+        "simpan": 78,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Severus Snape Harry Potter",
+      "pin_id": "e1_AfqPShyyIJzxhgYwkK0UOWYT0Jg5taZkaOcooNPCw_pVS6RjbqqHlQ",
+      "judul": "Así ha crecido el pequeño Severus Snape de Harry Potter",
+      "deskripsi": " ",
+      "alt_text": "a young man standing in front of a rock formation with his hair pulled back and wearing a black blazer",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyyIJzxhgYwkK0UOWYT0Jg5taZkaOcooNPCw_pVS6RjbqqHlQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/2b/ae/b2/2baeb23b99c4ed930f580bbe71a5ccf6.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 177
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/2b/ae/b2/2baeb23b99c4ed930f580bbe71a5ccf6.jpg",
+      "resolusi": {
+        "lebar": 680,
+        "tinggi": 510
+      },
+      "rasio": 1.3333,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Pinterest Preview actitudfem_com",
+        "username": "preview_actitudfem_com",
+        "url_profil": "https://www.pinterest.com/preview_actitudfem_com/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Inspo",
+        "id": "1131459175073689676",
+        "url": "https://www.pinterest.com/preview_actitudfem_com/_inspo/",
+        "jumlah_pin": 11290
+      },
+      "domain_sumber": "actitudfem.com",
+      "url_sumber_asli": "http://www.actitudfem.com/guia/cine-y-television/peliculas/asi-ha-crecido-el-pequeno-severus-snape-de-harry-potter",
+      "interaksi": {
+        "simpan": 1,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

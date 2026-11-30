@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Gatchaman anime",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Gatchaman%20anime",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:01:30.180Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVmFRMVV4U1hkTlZFNVhVbTFvTTFWWGMzaGphemxYVm14T1dGSXlhRkJYYkdRMFZtc3hSMVZzYkdwU1dFSlBWbXhvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVmxwWFUyeFNXbFpXVmpSV2JHUkxVMGRPUjJOSGFHbFdhM0EyVm1wSmQyVkdVblJXYkZwUFZsWmFWRmxzYUZOVlJteFlUVlJDVDFKc1JqUldWM2gzVkdzeFJWWnNXbFppUmtwTVZrY3hSMk5zV2xWU2JGWlhZa1Z3VkZkc1pEUmtNVXBYVTI1U2JGSnJTbFJWYkZwM1pVWmFSMVZyZEZkaGVrWjZXVEJXVjJGR1NqWlNiVVphWWtad1YxcEVSbE5qTVhCSFUyMTRVMkpZWTNsV1YzaFRWVEZzVjFOcldsaGlhMHBaVm1wT1ExVXhjRVZSVkVaWFZtdGFXbGxWVlRGaVIwVjRWMVJDVjAxV1NsQlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpVVmxOV2JYY3lWVmR6TVdKSFJYZFdhbFpYVWtWYVZGVnRNVmRTYXpGVlYyeGtWMUpyY0ZCWGJHUXdZMjFXUjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsWVlYcEdlbGt3YUZOV1YwcDFVV3RrVlZaRlJqTmFWbHBMWkVVeFYxRnNaRk5oTVZreFZtcEplR1F4VW5KTlZtUm9UVEo0VjFacldtRmhSbXhZWkVWa1QxSnNTbGRYYTFwcllWWmFkVkZ1YUZoaE1sSjJWakl4UzFZeFNsbGFSbFpPVWpGS1ZWZFdVa2RqTURWMFUydG9hRkp1UWxoVVZsWldaVVpaZUZremFGaGhla1o1VkZaYWIxWXlTbGxSYXpsWFlUSlNUMXBWV2xOamJIQkhVMnMxVjJKclNscFdiVEI0VFVaa2NrMVlUbE5oYXpWWldXdGtVMWRHYkhOV1dHaFlVbXh3V2xsVlpFZGhWMHAwWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1IyTjZWR3RTVG1Rd05YRmhNMmhPVmtVd2VGUXdVazVsVlRWVVkwVm9WbFpZWkhoYWExSlNaV3hzVlZkdGNFOVNSVVY1VkRCa1dtUXdNVmhVVkVaYVRXeEdORmRyVWtKbGJHdzJVVzFzVDJKVmNISlVWbVJhWkRBMVNGUlljRnBXUjJNeFYyeFNRbVZWTVVoVVdHaGFWakJWTUZSVlpFNU5SbXh4VlZSS1lWSkdhM2hVTUZKYVRsVTVTRkpZWkZwaGJFVjVWMnhrUzA5R1VuSldiR2h0VVZRd09XWkVSVFJPZWxGNlRVUlpOVTFVUlhwT1ZHZDZUV3BWY1ZJeFJrMUxibmhxVG5wU2FrMVVSbTFPUjBsM1dYcGFhRTVFUm10TlZHUnRUbTFOTWs5RVZYZE5WRkV5V2tkUk1sbHFTbWxOUjFGM1dXcE5OVTFFVVRST1ZFSnFUVlJCTWs1VVVtcE5WMFV3VDBSbk1FMVVTWGxPZWxWNVprVTFSbFl6ZHowPXxVSG81VWxSV1dtNWpWekZKVjBWS01GWlVNV1pOYWxabVRGUkdPRTFVWnpOT1JFMTNUbXByZUUxVVRURlBSRTE1VGxOd1NGVlZkM0ZtUjBVMFdtcEplazU2V1hkYVJGWnRUakpSTlZwRVJYZFpWMUV5VFZSRmVFNXRTWGxPVjFacVdYcEZkMDFxU1ROWmVsa3pUVlJhYUZwcVZtbE9hbU16VDFSVk5FNHlWWGhQUkdNeVdtcGFiRTlYVlhoWlZFWTRWR3RXV0daQlBUMD18Tm9uZXwxODc0MzA2OTExMzU4MzI1KkdRTCp8YTgyMTc4ZWE4ZmFiYzdiODExODZjYmMwYmZkZmExZDIyMWFjZDBmOTNiMmZlNWQyOTAzMGZjOTU4MjFkODQyNnxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Gatchaman anime",
+      "pin_id": "e1_AfqPShx-QHR8ahZ6o6oUwC9bVTI602OkCsoSVHoKaQ6r3UN9CE6O",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "the movie poster for space battleship",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShx-QHR8ahZ6o6oUwC9bVTI602OkCsoSVHoKaQ6r3UN9CE6O/",
+      "url_thumbnail": "https://i.pinimg.com/236x/92/cb/d0/92cbd00d94215fd49b4e4a253e10d5ac.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 333
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/92/cb/d0/92cbd00d94215fd49b4e4a253e10d5ac.jpg",
+      "resolusi": {
+        "lebar": 1450,
+        "tinggi": 2048
+      },
+      "rasio": 0.708,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Joel S.",
+        "username": "JChurch4782",
+        "url_profil": "https://www.pinterest.com/JChurch4782/",
+        "avatar": "https://i.pinimg.com/75x75_RS/9e/ce/34/9ece34802bdecf0d897ad33384479e32.jpg"
+      },
+      "board": {
+        "nama": "Anime",
+        "id": "668432838382791997",
+        "url": "https://www.pinterest.com/JChurch4782/anime/",
+        "jumlah_pin": 1841
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 216,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Gatchaman anime",
+      "pin_id": "e1_AfqPShy4RCAfgpb9R_HRKaWkJJCgbXzyXxZYsJeelYDUvTRq8sXEZA",
+      "judul": "Science Ninja Team Gatchaman",
+      "deskripsi": " ",
+      "alt_text": "an image of a group of superheros flying through the air with their arms around each other",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShy4RCAfgpb9R_HRKaWkJJCgbXzyXxZYsJeelYDUvTRq8sXEZA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/23/fe/c3/23fec32c519352c0d50c178a11ce26ee.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 355
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/23/fe/c3/23fec32c519352c0d50c178a11ce26ee.jpg",
+      "resolusi": {
+        "lebar": 1200,
+        "tinggi": 1810
+      },
+      "rasio": 0.663,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Pinterest Preview tvtropes_org",
+        "username": "preview_tvtropes_org",
+        "url_profil": "https://www.pinterest.com/preview_tvtropes_org/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Inspo",
+        "id": "931260097887804343",
+        "url": "https://www.pinterest.com/preview_tvtropes_org/_inspo/",
+        "jumlah_pin": 97770
+      },
+      "domain_sumber": "tvtropes.org",
+      "url_sumber_asli": "https://tvtropes.org/pmwiki/pmwiki.php/Anime/ScienceNinjaTeamGatchaman",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Gatchaman anime",
+      "pin_id": "e1_AfqPShx4b732Gr-H1b-SllLZOsBnfTNdxWwiC9ak8CQXakg2jwkl",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "some sci - fi characters are posing for a photo",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShx4b732Gr-H1b-SllLZOsBnfTNdxWwiC9ak8CQXakg2jwkl/",
+      "url_thumbnail": "https://i.pinimg.com/236x/d9/d0/71/d9d071efa55385ede07857158523d182.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/d9/d0/71/d9d071efa55385ede07857158523d182.jpg",
+      "resolusi": {
+        "lebar": 1153,
+        "tinggi": 2048
+      },
+      "rasio": 0.563,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Lamont Wilson",
+        "username": "morpherus",
+        "url_profil": "https://www.pinterest.com/morpherus/",
+        "avatar": "https://i.pinimg.com/75x75_RS/c8/c1/46/c8c146c91806a1ae25f7e5cb5388b276.jpg"
+      },
+      "board": {
+        "nama": "Comics Art",
+        "id": "558235385001189640",
+        "url": "https://www.pinterest.com/morpherus/comics-art/",
+        "jumlah_pin": 7845
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 153,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Gatchaman anime",
+      "pin_id": "e1_AfqPShz_ouNu1TDbf1NW1MDxWSQb9KLVYhHq6YS5bxyZ2EHLBocV",
+      "judul": "",
+      "deskripsi": "Battle Of The Planets",
+      "alt_text": "an anime character with red cape standing in front of a pink sky and blue background",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz_ouNu1TDbf1NW1MDxWSQb9KLVYhHq6YS5bxyZ2EHLBocV/",
+      "url_thumbnail": "https://i.pinimg.com/236x/c9/70/76/c97076bc64e52ef27df586c1d90311b0.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 353
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/c9/70/76/c97076bc64e52ef27df586c1d90311b0.jpg",
+      "resolusi": {
+        "lebar": 400,
+        "tinggi": 599
+      },
+      "rasio": 0.6678,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "keithgiles",
+        "username": "keithgiles",
+        "url_profil": "https://www.pinterest.com/keithgiles/",
+        "avatar": "https://i.pinimg.com/75x75_RS/85/03/b3/8503b3e60fa740e4a54c357604cf4123.jpg"
+      },
+      "board": {
+        "nama": "Random stuff",
+        "id": "414542409389577060",
+        "url": "https://www.pinterest.com/keithgiles/random-stuff/",
+        "jumlah_pin": 139
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 12,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

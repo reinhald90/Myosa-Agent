@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Space Battleship Yamato anime",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Space%20Battleship%20Yamato%20anime",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:01:25.219Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZtMXpNV0ZIU2tkWFZFWlhVbnBXTTFaWGN6RldhelZXVm0xb2JHRXpRbEZXVjNSclZEQTFWMVZzV2xaaVZGWlBWbXhvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVmxwelUydFNXbUV4VmpOYVZscFRWMWRLU0ZKc1pGTldWbXQ1Vm1wR2EyUXhTWGxUYTFwUVZteGFhRlJVVGtOVlZsWnlWbXRrVDFac1NubFdWM2hyWVVkS1NHUjZTbGhpYmtKVVYxWmtSMk14V2xsaVJtaHBWa1ZhU0ZaSGVGWk9Wa3BZVW1wYVZHRjZWbTlaVkVaV1pERmFSMWt6YUZaaVZscFlXVEJhYjFkR1drZFRhemxWVmpOU1dGUnNXbE5XYkZaMFRsZDRVMkpyU2twV2EyTjRUa1pTZEZKdVVscE5NbWhXV1d4b1EyTldVbFZTYm1SWFZtMTNNbFZ0TVVkaFZscHlWMVJDVjFKRlNuWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNjMVpZYUdwV2JIQmFXV3RWTldKSFNrWldXR2hYVWpOU1ZGa3ljM2hqYXpWV1ZteHdUazF1YUZCV1YzUnJZVzFXUjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsVlRWVnNNMWxZY0VkV1ZsbDZVVzVXWVZZemFETlpNVnB6VG14V2MyTkhiRmRpYTBveVZtdFNRMVV5Um5SVldHUlBWbXhhV0ZacldtRlZWbFp5V2tjNWFVMVdTbGRYYTFwTFZHeGFWVlpyYkZkaVJrcE1Wa1JHWVZKc1pIVlNiRlpvWVROQ1RWZFdaRFJqTWxKSFZXNVNhRkpVVmxoVmJUVkRaVVphU0UxSWFGcFdNRnBYVkZaU1lXRkdTWHBWYlVaaFZucEdVRlJVUmxOV1ZrNXlZMGQwVGxZemFGZFdiRnBUVXpGUmQwMVlTbWxTUmtwV1ZGWmFTMU5HYkZkV1dHaFRWbXh3VmxadGN6VmhWMHAwWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUZCV1JXdDRWRmR3YWsxRk9WVlZWRlpQWVd4RmVsUlhjRUpPUlRWVVkwVm9WbFpZWkhoYWExSkRZVVp3Y1ZsNlFtRldNVnB5Vkd4U1FrNUZOWEZoTTJ4YVlsVmFjMVJ0Y0dGaVZUVTJVVmhzWVZKR2JEVlVWM0JyWWxVMVJWRlVRbEJTTURWdlZGZHdSazFyTVZWaVJ6Rk9VakZyTVZRd1pGZGlSbXhZVkZSQ1lWSkhVbk5YVmxKWFlUQTVSVmRZWkU5bGF6RTFWRzF3VDA5R1VuSldiR2h0VVZRd09XWkVhM2xPVkVrelRrUnJNRTlVV1RCT2VrbDNUMFJWY1ZJeFJrMUxibmhwV1cxSk5VNTZZM2RhYWtaclRWUmthVTVVUm1oT2VrRTFUa2RaTVZsdFZYbGFSMDB5VG1wamVscFhUVE5PVjA1c1QxUkNhVTVFYUcxTlYwVTBXbGRSZWs0eVdtbE9la1pyV1ZkYWEwMVVaekpOTWxsNFprVTFSbFl6ZHowPXxVSG81VjJGSVp6RmhWbWhaWVZaV2VXUjZNV1pOYWxabVRGUkdPRTlVU1RGTmFtTXdUMVJSTlU1cVVUTk5ha0UwVGxOd1NGVlZkM0ZtUjFaclRYcFdiRTVVVlhkT1IwbDRUa2RGTVU1WFZtbE5lbVJvVDBSbk1VMXFWWGhPVkZFMVRsZFNhbHBFV21sYVZGWm9Xa1JrYVZsWFVYcE9NazB6VFhwT2FFMHlXbWhhVjBreFRtcFJkMXBIVm1wT1ZGSTRWR3RXV0daQlBUMD18Tm9uZXw5MjUyNzQ5NDk2NDcyMDg1KkdRTCp8YjJiMTg0OGE3NzJjNjE4ODhmMTk2M2FhMTcxODY0NzYwMjFlZTYyMDRlNjFmYzA4Y2I5NzFlNDA4ZTFjYmUwNHxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Space Battleship Yamato anime",
+      "pin_id": "e1_AfqPShz-BPmR6VRiMikL5uBwp0JIeOyFH9DH1dJJzR7LB9PJpWMMuQ",
+      "judul": "Star Blazers: Space Battleship Yamato 3199 Chapter 7 Release Date, Teaser Trailer, and Plot Rumors - Mystiqora",
+      "deskripsi": " ",
+      "alt_text": "two anime characters standing in front of a space ship with the earth in the background",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz-BPmR6VRiMikL5uBwp0JIeOyFH9DH1dJJzR7LB9PJpWMMuQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/cc/e6/26/cce62663f2cb81b63c0f219b17a6f6ac.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/cc/e6/26/cce62663f2cb81b63c0f219b17a6f6ac.jpg",
+      "resolusi": {
+        "lebar": 1024,
+        "tinggi": 1536
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Pinterest Preview mystiqora_com",
+        "username": "preview_mystiqora_com",
+        "url_profil": "https://www.pinterest.com/preview_mystiqora_com/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Inspo",
+        "id": "1093248946985972386",
+        "url": "https://www.pinterest.com/preview_mystiqora_com/_inspo/",
+        "jumlah_pin": 1892
+      },
+      "domain_sumber": "mystiqora.com",
+      "url_sumber_asli": "https://mystiqora.com/star-blazers-space-battleship-yamato-3199-chapter-7-release-date-teaser-trailer-and-plot-rumors/",
+      "interaksi": {
+        "simpan": 3,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Space Battleship Yamato anime",
+      "pin_id": "e1_AfqPShw6Mc4853ALM35ycTJcVoGCW-iXfbtwH2Ws9KFqoxTyPqbv",
+      "judul": "",
+      "deskripsi": "Space Battleship Yamato 2199 http://www.pixiv.net/member.php?id=2034628",
+      "alt_text": "an artist's rendering of a space ship floating in the ocean",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShw6Mc4853ALM35ycTJcVoGCW-iXfbtwH2Ws9KFqoxTyPqbv/",
+      "url_thumbnail": "https://i.pinimg.com/236x/9e/d8/24/9ed824e971244a833866413c691be191.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 324
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/9e/d8/24/9ed824e971244a833866413c691be191.jpg",
+      "resolusi": {
+        "lebar": 680,
+        "tinggi": 936
+      },
+      "rasio": 0.7265,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Chayut Ngodngamsakul",
+        "username": "chayut01",
+        "url_profil": "https://www.pinterest.com/chayut01/",
+        "avatar": "https://i.pinimg.com/75x75_RS/ac/0f/d6/ac0fd6f1358ae27dfa8c9d119ce6e92a.jpg"
+      },
+      "board": {
+        "nama": "robot / spaceship",
+        "id": "550987404350132379",
+        "url": "https://www.pinterest.com/chayut01/robot-spaceship/",
+        "jumlah_pin": 274
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 174,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Space Battleship Yamato anime",
+      "pin_id": "e1_AfqPShx2O7fX1PhMrAFRXNMOSilxsDZ9xCbFy5yCqdeVEVmhAacg",
+      "judul": "",
+      "deskripsi": "Space Battleship Yamato 2199",
+      "alt_text": "Space Battleship Yamato 2199 Uchuu Senkan Yamato 2199, Captain Harlock, Star Blazers, Space Battleship, Space Opera, Gundam, Manga Anime, Sci Fi, Dvd",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShx2O7fX1PhMrAFRXNMOSilxsDZ9xCbFy5yCqdeVEVmhAacg/",
+      "url_thumbnail": "https://i.pinimg.com/236x/dc/2c/27/dc2c276c3b74d4a1b9f6db0fa671e58f.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 314
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/dc/2c/27/dc2c276c3b74d4a1b9f6db0fa671e58f.jpg",
+      "resolusi": {
+        "lebar": 745,
+        "tinggi": 992
+      },
+      "rasio": 0.751,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "C h e r r y",
+        "username": "cherryononoki",
+        "url_profil": "https://www.pinterest.com/cherryononoki/",
+        "avatar": "https://i.pinimg.com/75x75_RS/17/16/e6/1716e68674112ee67e5eed7670799519.jpg"
+      },
+      "board": {
+        "nama": "Space Battleship Yamato",
+        "id": "706291222751347304",
+        "url": "https://www.pinterest.com/cherryononoki/space-battleship-yamato/",
+        "jumlah_pin": 4
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 18,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Space Battleship Yamato anime",
+      "pin_id": "e1_AfqPShx5gx21ueaoMkZPK6-HHgsncf4YS-SmLCfik0Oqa1BB_O21",
+      "judul": "",
+      "deskripsi": "Space Battleship Yamato 2010 poster - Google Search",
+      "alt_text": "the poster for space battleship yamato",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShx5gx21ueaoMkZPK6-HHgsncf4YS-SmLCfik0Oqa1BB_O21/",
+      "url_thumbnail": "https://i.pinimg.com/236x/ca/9b/04/ca9b04fa9f91c2a395062f172e216eba.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 353
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/ca/9b/04/ca9b04fa9f91c2a395062f172e216eba.png",
+      "resolusi": {
+        "lebar": 867,
+        "tinggi": 1300
+      },
+      "rasio": 0.6669,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "José Rodrigo Acosta Aguilar",
+        "username": "josrodrigoacost",
+        "url_profil": "https://www.pinterest.com/josrodrigoacost/",
+        "avatar": "https://i.pinimg.com/75x75_RS/21/4a/14/214a14723f1eafb9b0ae95da3130f557.jpg"
+      },
+      "board": {
+        "nama": "Afiches, portadas y anuncios",
+        "id": "852095260687056183",
+        "url": "https://www.pinterest.com/josrodrigoacost/afiches-portadas-y-anuncios/",
+        "jumlah_pin": 49974
+      },
+      "domain_sumber": "google.com",
+      "url_sumber_asli": "https://www.google.com/imgres?imgurl=https://cdng.europosters.eu/pod_public/1300/319475.jpg&tbnid=sY6lrF3b0uGaGM&vet=1&imgrefurl=https://www.europosters.eu/marketplace/space-battleship-yamato-2010-v216197&docid=OcgHzwFRMhoMTM&w=867&h=1300&source=sh/x/im/m4/1&kgs=29e58e2f7ecbe97d&shem=epsd1,esd2e,nisbtsa2,nisbtsal,rimspwouoe,sdpie",
+      "interaksi": {
+        "simpan": 1,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

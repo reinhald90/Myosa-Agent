@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "kata_kunci": "anime cel animation retro",
+    "sumber": "https://www.pinterest.com/search/pins/?q=anime%20cel%20animation%20retro",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:36:06.626Z",
+    "filter_media": "foto",
+    "batas_limit": 8,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 8,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZXMXpOV0ZIUlhkV2FsSlhVbTFTTTFreU1WZGphemxYVm14V1dGSXphRkJXYlhSV1pVVXdlRlZ1Vm1wU1ZYQnpWbXhvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVjBwSFUyNXNZVkpGV25wWk1WcFRaRWRPUjJOSGFHbFNXRUkyVm1wS05GVXlTbkpPVmxwUFZsZG9WbGxzWkRSVlZscHhVV3hrVDFKc1NubFdWM1JQWVZaYVZWSnNXbFppUjJoNlZqSjRZVk5HY0VWVmJGWk9VbXR3VVZkV1VrZGtNbEpIVm14c2FsSXdXbGhWYWtwdlpVWmFSMWRzVGxwV01IQklXVEJhYjFac1pFaFZiRUpXWVRKUmQxUnJXbXRYVjA1SFYyMTRhR1Z0ZUZwV2FrbDRaREZSZVZadVRtaE5NbmhaV1d4U1IxTkdiRmRXVkZaVFZtdHdNRnBGVlRGaVIwVjRZMGh3VjFKc2NIWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNWMVpVUm1wV2ExcFdWVzF6TVdGSFNsbFZWRXBYVWtWYVZGWkhNVmRXYXpGWFZteFdXRkl4U2xGWGJHUXdVakExVjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsV1VtdHdTRll5TlU5V1YwVjVWV3RrVldFeFZqUlZiRnBMVjFkR1IyTkdaRk5XTTA0elZtdGtORlV4VG5SV2JrcFFWbTFvVjFZd1pEUlZSbHB5V2taT2FsWnNTbHBaTUZwaFZHMUdObUpHV2xoWFNFSlVWMVprUjJNeFdsVlJiRlpYVm10d1NWZFdXbFpsUjA1WVUydG9hVkp1UW05WlZFSjNUVVpaZUZremFGVmlWbHBIVkRGYWIxWXhaRWhoUmtKYVZqTm9hRnBGV210WFJURldUbFUxVTJKclNrcFdhMk40WkRGU2MxTllaRTlYUmtwWlZtMTRTMUV4VWxWUlZGWlhWbXhhV2xrd1ZURlhSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU5V1Jtd3pWR3hTU2s1Vk1UWmhNM0JPWVd0V05sUlZVbXBrTURGd1kwVm9WbFpZWkhoYWExSmFaV3MxVlZkWVpHRldSMUp3VkZkd1EySlZNVlZVYlhST1ZrVlZlbFJ0TVZKbFZteFZXWHBDWVZaRmNIUlhWbVJHVGtVeGRGTnRNVTVTTVd0NlYydFNTazVWTVRaVFZFWlBZVzFOZUZkdGNFNWxSVFZ4V1ROa1VGSkhhSEpYYkdSU1pEQTFSVnA2VWs5bGJXTXdWMWR3WVU5R1VuSldiR2h0VVZRd09XWkVWVEpOUkZWNVQxUk5OVTE2U1hoTmVrRXpUVVJKY1ZJeFJrMUxibmh0V2tSbk5FMUhUVEpaTWxVMVRtcG5NVnBFUlRWT1IxazBUa1JPYkU1cVJYbE5WMVV6V2xkVmVGcEhVbXBQUkdodFdtcGpNMDlVWnpKTmVrVXpUbnBhYkZscVRUQk5SRUpyVFhwc2FFNUVTVEphYWswd1prVTFSbFl6ZHowPXxVSG81ZFZreVVsWmFSMXBUWlZjNU1rMUVNV1pOYWxabVRGUkdPRTVVV1hkT1ZFazFUWHByZWsxcVJYcE5SR04zVFdsd1NGVlZkM0ZtUjAweldWZFpNRTFxVlRKT2VrSnNUbXByTlU1NlJtdGFWR2hwVDFkRmVWcEVZekZhYWxGM1drUkthRTVFVFhkTlZGVXdUVmRKTWxsVVkzZE5hbXhyV1RKWmQwMVhXbTFQVkdjeVRtMUtiRmxYVVRKT2VsbzRWR3RXV0daQlBUMD18Tm9uZXw1NjA1MjkzOTMyMTMwNzAyKkdRTCp8N2ZkNzUyNmQ4NDJiODhlNjA0N2RmY2JmMzk1NWVmNmQ5ZmU0YTNkZmZkOTU1YWUwMzQ0NTJhZjZkNWQwOWE4YXxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "anime cel animation retro",
+      "pin_id": "e1_AfqPShz_i14U_ZmyQuZZD33l7gsWAtKvsZalCYTGGjIJMxY5P7Bt",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an anime character is talking on the phone",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz_i14U_ZmyQuZZD33l7gsWAtKvsZalCYTGGjIJMxY5P7Bt/",
+      "url_thumbnail": "https://i.pinimg.com/236x/ac/94/49/ac9449bf398d9b617203865be603d151.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 346
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/ac/94/49/ac9449bf398d9b617203865be603d151.png",
+      "resolusi": {
+        "lebar": 540,
+        "tinggi": 793
+      },
+      "rasio": 0.681,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "D.lcs",
+        "username": "pokemondodo",
+        "url_profil": "https://www.pinterest.com/pokemondodo/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Enregistrements rapides",
+        "id": "987062512019121968",
+        "url": "https://www.pinterest.com/pokemondodo/_quick_saves/",
+        "jumlah_pin": 318
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 9,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime cel animation retro",
+      "pin_id": "e1_AfqPShwaZPXjdpGKPDxRWlA7GLB-aNjpr5O9qYltvd-sMMIiXYdrbA",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an animated image of a woman holding a tennis racket in front of various objects",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwaZPXjdpGKPDxRWlA7GLB-aNjpr5O9qYltvd-sMMIiXYdrbA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/55/0d/b3/550db3dc2ee9d62dedcc65de52010b86.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 132
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/55/0d/b3/550db3dc2ee9d62dedcc65de52010b86.jpg",
+      "resolusi": {
+        "lebar": 1200,
+        "tinggi": 675
+      },
+      "rasio": 1.7778,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": ". A",
+        "username": "yauuuj",
+        "url_profil": "https://www.pinterest.com/yauuuj/",
+        "avatar": "https://i.pinimg.com/75x75_RS/67/88/75/6788758021814e553d5a44d6922e3d87.jpg"
+      },
+      "board": {
+        "nama": "あなたのピン",
+        "id": "1138636786979173062",
+        "url": "https://www.pinterest.com/yauuuj/_quick_creates/",
+        "jumlah_pin": 240
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 9,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime cel animation retro",
+      "pin_id": "e1_AfqPShws7Tjjsm_NPHuNN45pMxdVll5SzVgdhbY-Ii5tFXHmh9ob1w",
+      "judul": "(eng) My favorite of the week - (pt) meu favorito dessa semana.",
+      "deskripsi": " ",
+      "alt_text": "Iconic Images, Retro 90s Aesthetic Pfp, Retro Style Pfp, Retro 90s Pfp, 1980 Pfp, Retro Pfp Anime, Valorant 90s Anime, Retro 90s Anime Aesthetic Pfp, 90 Anime Retro Aesthetic Pfp",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShws7Tjjsm_NPHuNN45pMxdVll5SzVgdhbY-Ii5tFXHmh9ob1w/",
+      "url_thumbnail": "https://i.pinimg.com/236x/af/21/e6/af21e6573a488ba463c16c39cdd9f74d.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 226
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/af/21/e6/af21e6573a488ba463c16c39cdd9f74d.png",
+      "resolusi": {
+        "lebar": 1300,
+        "tinggi": 1250
+      },
+      "rasio": 1.04,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "VHSixx Ds",
+        "username": "sixx64M",
+        "url_profil": "https://www.pinterest.com/sixx64M/",
+        "avatar": "https://i.pinimg.com/75x75_RS/7d/c1/87/7dc187f3f5d86e4ba5beff84313d62b6.jpg"
+      },
+      "board": {
+        "nama": "Pins criados por você",
+        "id": "1064679236848951216",
+        "url": "https://www.pinterest.com/sixx64M/_quick_creates/",
+        "jumlah_pin": 9
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 501,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime cel animation retro",
+      "pin_id": "e1_AfqPShzq-bQE3UIWJ632QpnXzEHWnxlROTHP1KIspoNizwEIOElD",
+      "judul": "",
+      "deskripsi": "Through the television ♡",
+      "alt_text": "a tv screen with an anime character on it's face in front of the television",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzq-bQE3UIWJ632QpnXzEHWnxlROTHP1KIspoNizwEIOElD/",
+      "url_thumbnail": "https://i.pinimg.com/236x/19/37/93/193793c2ba429b9fa301bae572bd3072.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 313
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/19/37/93/193793c2ba429b9fa301bae572bd3072.jpg",
+      "resolusi": {
+        "lebar": 720,
+        "tinggi": 955
+      },
+      "rasio": 0.7539,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "yofokayu",
+        "username": "yofokayu",
+        "url_profil": "https://www.pinterest.com/yofokayu/",
+        "avatar": "https://i.pinimg.com/75x75_RS/d7/34/74/d73474825925ff0825dd5ed4f9abe214.jpg"
+      },
+      "board": {
+        "nama": "wallpaper",
+        "id": "593349388346282565",
+        "url": "https://www.pinterest.com/yofokayu/wallpaper/",
+        "jumlah_pin": 113
+      },
+      "domain_sumber": "instagram.com",
+      "url_sumber_asli": "https://www.instagram.com/p/DVwilSyEjuZ/?img_index=7",
+      "interaksi": {
+        "simpan": 2202,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime cel animation retro",
+      "pin_id": "e1_AfqPShyjCSM262IhSkkxJn8L0e2Wi6Ib_-Vya4lX56Yse4dJGR3Qug",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a woman with blue hair sitting on top of a couch in front of a lamp",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyjCSM262IhSkkxJn8L0e2Wi6Ib_-Vya4lX56Yse4dJGR3Qug/",
+      "url_thumbnail": "https://i.pinimg.com/236x/73/95/08/739508179c8c3062785c5b7a1e57ce76.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 314
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/73/95/08/739508179c8c3062785c5b7a1e57ce76.jpg",
+      "resolusi": {
+        "lebar": 1161,
+        "tinggi": 1549
+      },
+      "rasio": 0.7495,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "‏ ‏Circe",
+        "username": "crice2222",
+        "url_profil": "https://www.pinterest.com/crice2222/",
+        "avatar": "https://i.pinimg.com/75x75_RS/39/95/64/3995649873a0eb86213fe52b78f15b5d.jpg"
+      },
+      "board": {
+        "nama": "Works from insta",
+        "id": "1007258341599810279",
+        "url": "https://www.pinterest.com/crice2222/works-from-insta/",
+        "jumlah_pin": 3574
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 4,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime cel animation retro",
+      "pin_id": "e1_AfqPShxwI0UVOXTjQ19RfRNWv5CbnvVc_uX2PqR8q6lPCyHi9xzd",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an anime character with blonde hair and blue eyes",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxwI0UVOXTjQ19RfRNWv5CbnvVc_uX2PqR8q6lPCyHi9xzd/",
+      "url_thumbnail": "https://i.pinimg.com/236x/00/f0/66/00f0665f041dfcb63b24d184369492df.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 209
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/00/f0/66/00f0665f041dfcb63b24d184369492df.jpg",
+      "resolusi": {
+        "lebar": 1107,
+        "tinggi": 981
+      },
+      "rasio": 1.1284,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Japanese Gallery Anime",
+        "username": "JGcelga",
+        "url_profil": "https://www.pinterest.com/JGcelga/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b2/73/93/b2739367fca14c929c08d7a8b0eaad0c.jpg"
+      },
+      "board": {
+        "nama": "Anime Cels",
+        "id": "324892629307678156",
+        "url": "https://www.pinterest.com/JGcelga/anime-cels/",
+        "jumlah_pin": 29
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime cel animation retro",
+      "pin_id": "e1_AfqPShzsGcYH7p_3n_0N7MGILVwkxgiB7pmcL7yoIqgBVIXNX27iPw",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a woman with glasses is sitting at a table and making a funny face while looking off into the distance",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzsGcYH7p_3n_0N7MGILVwkxgiB7pmcL7yoIqgBVIXNX27iPw/",
+      "url_thumbnail": "https://i.pinimg.com/236x/7a/3d/e1/7a3de1f23078d121e3485f7849a7e401.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 202
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/7a/3d/e1/7a3de1f23078d121e3485f7849a7e401.jpg",
+      "resolusi": {
+        "lebar": 1200,
+        "tinggi": 1031
+      },
+      "rasio": 1.1639,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Bellerose Tokyo",
+        "username": "Yuki1Cross",
+        "url_profil": "https://www.pinterest.com/Yuki1Cross/",
+        "avatar": "https://i.pinimg.com/75x75_RS/fd/8a/bf/fd8abf30a560b030b7b3b69970e68ac3.jpg"
+      },
+      "board": {
+        "nama": "Sailor Moon",
+        "id": "1141521905491558381",
+        "url": "https://www.pinterest.com/Yuki1Cross/sailor-moon/",
+        "jumlah_pin": 968
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 5,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "anime cel animation retro",
+      "pin_id": "e1_AfqPShwzxaDXywcDoK7lC9qmrwFJQ3S1LCf_lXNnPb2CaGH-uw5X",
+      "judul": "Does anyone else miss Cel animation?",
+      "deskripsi": "Does anyone else miss Cel animation? - Forums - MyAnimeList.net",
+      "alt_text": "an anime character with blue hair looking at the camera",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwzxaDXywcDoK7lC9qmrwFJQ3S1LCf_lXNnPb2CaGH-uw5X/",
+      "url_thumbnail": "https://i.pinimg.com/236x/ae/bc/24/aebc24848ecf871b7f638a926b4f5e77.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 176
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/ae/bc/24/aebc24848ecf871b7f638a926b4f5e77.png",
+      "resolusi": {
+        "lebar": 498,
+        "tinggi": 372
+      },
+      "rasio": 1.3387,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Mono MonochromeAgent",
+        "username": "mmonochromeagent",
+        "url_profil": "https://www.pinterest.com/mmonochromeagent/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "80s anime aesthetic",
+        "id": "585256982765129231",
+        "url": "https://www.pinterest.com/mmonochromeagent/80s-anime-aesthetic/",
+        "jumlah_pin": 270
+      },
+      "domain_sumber": "myanimelist.net",
+      "url_sumber_asli": "https://myanimelist.net/forum/?topicid=1750400",
+      "interaksi": {
+        "simpan": 1,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

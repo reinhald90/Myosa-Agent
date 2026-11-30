@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Spirited Away",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Spirited%20Away",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:02:09.275Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZtMXpNVlV4U2xoak0yUlhVak5vVkZsdE1WZFdhemxXVm14U1dGSXphRkZYVm1Rd1VqQXdlRlZzV2xaaE1YQnlWRlZvVTJWV1pISlhhM1JYVm10V05sVldVbE5YUjBWNFUydDBWV0V4VlhoWk1WcDNVMGRXUms1WGFHaE5ibU41Vm10U1EyRXhXblJXYTJScFVteGFVMWxzWkRSWlZuQllZek5vVDFKdFVsaFhhMVUxWVVaS1ZWSnNiRmRXYldoMlZrZDRTMU5HYkRaU2JGWk9VakZLU1ZkV1VrSmxSazVIV2taV1VtRjZWbFJVVldRd1RURlplRmt6YUZWTmExcFhWRlphVjFZeVNsbFJiRUphVmpOb2VsUnNXbEprTVZaeVZHMW9WMkpZYUZwV2FrWlRWakZrYzFkcmFGWmlhM0JXVkZWYVMxRXhjRmRXV0doWFZteGFWbFV5Y3pGaVIwVjZVVzV3VjFKNlFYaFVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNjMVpZYUZOV2F6VldWbGR6TlZZeFNYbFZWRVpYVWtWS1ZGVXlNVmRXYXpWWlVteEtXRkl4U2xCV1YzUlhWakF3ZUZSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsVlRXeGFlVmxVVG5kV1ZscHpVMjFHVldKR1ZYaFdNRnBMWkVkT1IyTkhiRmRYUlVvMlZtdFNSMkV4YkZoU1dHUlBWMFZhVTFZd2FFTlVNVkpZWlVoS2JHSkdSak5XVnpBMVlVWktWV0pHV2xaV2JFcEVWa1JHWVZOR1ZuUlBWbFpPVWpGS1ZGZHNWbFpOVms1SFUyNVNhRkp1UWxoVVZWcDNUVVpaZVUxSWFGTmlWbHA1VkZab1IxWnRTbGxoUlRsaFZqTm9NMWt3V2xOa1JURlhXa2RvVjFaR1drcFdiRnBUVVRGa2NrMVlTbGRYUjFKV1dXMDFRMk5XVWxkV1ZFSnNWbXhhVmxWdGN6RlVhekI1WVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUZCV1JVWTFWREJTVms1Rk1YRmFNMnhPWVd4c00xUlZVa0psUlRGRVkwVm9WbFpZWkhoYWExSnJZa1UxVlZOdGFFNWlWa3B4VjJ0a1MyRkdjSEZXYlhoYVpXeFZlRmRzVWtKTmF6bFZWVzE0VGsxck5XOVhiRkpEWWtVNVNGUlVRazVsYXpFMVYyMXdjbVZyTVhSWGJXaFFVa1ZWTUZkWGNFcGxWbXhZVlZoa1QxSkZhekZVVmxKVFlsWnNjVnA2UWs1aGEwVjZWRmh3VDA5R1VuSldiR2h0VVZRd09XWkVhM2ROYW1jeFQwUkpORTFxU1RKTlJFRjNUVlJCY1ZJeFJrMUxibmhwVG0xUk1rNVhTbWxPUjFVMFRtcGFhazlVYkcxUFZHc3hXbFJKZUZwdFVUTmFWMUpyVFhwak5VMVVaM2hPUjBab1dWZFdiRTFVV21wT2VteHJXbXBrYkZwcWF6QlBSMVV6VDFScmVsbHFZM2RPYlUwelprVTFSbFl6ZHowPXxVSG80ZVZveU5IZGpTRlowVTBWck5GZFVNV1pOYWxabVRGUkdPRTlVUVhsUFJGVTBUV3BuZVUxcVdYZE5SRUY0VFVOd1NGVlZkM0ZtUjFsNlQxUnJNRTFFUW0xYWFsWm9UVlJTYlU5SFNtMWFWRUpxVFhwamVVNUVRbWhOUkVwcFRtcEJOVnBFUlhwT01sSnFUbTFXYlU1NlNURmFhbHBxVGxScmQwMTZaekJPUjFrMFRucFNhVmxVVVhkTk1rWTRWR3RXV0daQlBUMD18Tm9uZXw5MDI4NTgyODIyNjAwMDEwKkdRTCp8ZmM0MTUwZDZkMmFjYjdmNGNiZWUzZTQzNTYxYjdiNjczNTliNzVlM2QzMjM1OWI3Y2U2OGFjMzAwMWIzZWZmMHxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Spirited Away",
+      "pin_id": "e1_AfqPShxQrIU_05cqOw-nIn0Dvv3PozfPsI6yrAnX8AhGejYfXUuB1Q",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a woman kissing a large white animal in the night",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxQrIU_05cqOw-nIn0Dvv3PozfPsI6yrAnX8AhGejYfXUuB1Q/",
+      "url_thumbnail": "https://i.pinimg.com/236x/dc/c8/56/dcc856f72e90976a6cdc6c943541614b.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 151
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/dc/c8/56/dcc856f72e90976a6cdc6c943541614b.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 473
+      },
+      "rasio": 1.556,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "vikusik_armycoer",
+        "username": "vikusiiikkkkk",
+        "url_profil": "https://www.pinterest.com/vikusiiikkkkk/",
+        "avatar": "https://i.pinimg.com/75x75_RS/2b/b4/17/2bb417ce9d0cc31873158783995a873b.jpg"
+      },
+      "board": {
+        "nama": "🩵студия гибли🩵",
+        "id": "1026750483736375940",
+        "url": "https://www.pinterest.com/vikusiiikkkkk/%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8F-%D0%B3%D0%B8%D0%B1%D0%BB%D0%B8/",
+        "jumlah_pin": 223
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 18,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Spirited Away",
+      "pin_id": "e1_AfqPShzACOEN_QVpvpNYimxyw5TjCiKt7V2XYkytd9x4qWpBeHhXDA",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "spirited away movie poster with characters in the background",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzACOEN_QVpvpNYimxyw5TjCiKt7V2XYkytd9x4qWpBeHhXDA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/8a/dd/b1/8addb18f8acabffb8ef4b3a8d121fd47.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/8a/dd/b1/8addb18f8acabffb8ef4b3a8d121fd47.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 1104
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Karlos Reyes",
+        "username": "RyoujiKenjirou",
+        "url_profil": "https://www.pinterest.com/RyoujiKenjirou/",
+        "avatar": "https://i.pinimg.com/75x75_RS/58/ea/86/58ea86fd1660155e9773671634a3c79f.jpg"
+      },
+      "board": {
+        "nama": "GHIBLI",
+        "id": "1001558473320650520",
+        "url": "https://www.pinterest.com/RyoujiKenjirou/ghibli/",
+        "jumlah_pin": 110
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 162,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Spirited Away",
+      "pin_id": "e1_AfqPShwOJE4uV-BT_nPFGjH1s4eprCOjYCxJjKvnJeZ9hZEXlU7D",
+      "judul": "Why the train scene in Spirited Away is my favorite work by Miyazaki",
+      "deskripsi": "Why the train scene in Spirited Away is my favorite work by Miyazaki – blautoothdmand",
+      "alt_text": "a woman sitting on a red couch next to a man with a mask over his face",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwOJE4uV-BT_nPFGjH1s4eprCOjYCxJjKvnJeZ9hZEXlU7D/",
+      "url_thumbnail": "https://i.pinimg.com/236x/d8/24/b8/d824b8da929e1067b31d270417f55913.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 127
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/d8/24/b8/d824b8da929e1067b31d270417f55913.png",
+      "resolusi": {
+        "lebar": 1024,
+        "tinggi": 553
+      },
+      "rasio": 1.8517,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "3f",
+        "username": "3rdfoundation",
+        "url_profil": "https://www.pinterest.com/3rdfoundation/",
+        "avatar": "https://i.pinimg.com/75x75_RS/44/f2/bc/44f2bc9483e4774d8db136b467780671.jpg"
+      },
+      "board": {
+        "nama": "Ghibli",
+        "id": "493707246589629277",
+        "url": "https://www.pinterest.com/3rdfoundation/ghibli/",
+        "jumlah_pin": 239
+      },
+      "domain_sumber": "blautoothdmand.wordpress.com",
+      "url_sumber_asli": "https://blautoothdmand.wordpress.com/2017/10/17/why-the-train-scene-in-spirited-away-is-my-favorite-work-by-miyazaki/",
+      "interaksi": {
+        "simpan": 23,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Spirited Away",
+      "pin_id": "e1_AfqPShzYJjWNB-QvWKaWmXl9LztL9lRJ-XF8si-bUpDKolqRbph9",
+      "judul": "Spirited away",
+      "deskripsi": "Spirited away wallpaper",
+      "alt_text": "an image of a train going down the tracks with clouds in the sky behind it",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzYJjWNB-QvWKaWmXl9LztL9lRJ-XF8si-bUpDKolqRbph9/",
+      "url_thumbnail": "https://i.pinimg.com/236x/74/0c/f9/740cf994f8c9880b5591af93ad87c2a3.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/74/0c/f9/740cf994f8c9880b5591af93ad87c2a3.png",
+      "resolusi": {
+        "lebar": 720,
+        "tinggi": 1280
+      },
+      "rasio": 0.5625,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Gintoki Sakata",
+        "username": "OddJobs025",
+        "url_profil": "https://www.pinterest.com/OddJobs025/",
+        "avatar": "https://i.pinimg.com/75x75_RS/63/07/7d/63077d283499225ae7bf478fbe66bdd7.jpg"
+      },
+      "board": {
+        "nama": "Wew",
+        "id": "588071732533196636",
+        "url": "https://www.pinterest.com/OddJobs025/wew/",
+        "jumlah_pin": 20
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 423,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "kata_kunci": "ancient egypt pyramids history",
+    "sumber": "https://www.pinterest.com/search/pins/?q=ancient%20egypt%20pyramids%20history",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:03:19.533Z",
+    "filter_media": "foto",
+    "batas_limit": 8,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 8,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZrZHpOVlV4U25KWFZFWlhVbTFTTTFaSGMzaFdhekZYVm14T1YxSlZjRkZYVm1Rd1Vtc3hWMVZzYkdwU1ZGWlBWbXhvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVmxwelUydFNXbUV4VlhoVWJURkhVMGRPUms1WGFHbFdWRkYzVm1wSmVHUXhXWGxTV0dST1YwWktWVll3WkRSVlJscHlWMnhhYkZKc1NqRlpNRnBoVkRGS1ZWSnJiRmRXYldoNlZrUkdTbVZIU2tWVWJGWk9WakZLVVZkV1VrZGpNRFYwVTJ0b2FGSnJTbGhWYlhoYVRXeFplV1JIZEZWaGVrWklXV3RvUjFaR1pFaGxSMmhhVmpOU2VWcEVSbE5qYkhCSFYyczVWMkpyU1hkV2ExcFRWREZSZUZOcldsTldSVXBXVm0weFUxZEdiRmhsU0U1WFZteHdWbFZYZUhkV01ERlhWMVJHVjAxWFRYaFVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNWVkZVUmxOV2JGcGFXV3RWTVdGSFJqWlJhbEpYVW14d1ZGVnRjM2hTYXpWWlVteEtWMUpzY0ZCWGJHUjZaREpXUjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsVllsWmFNRnBWYUVOV1ZtUkpVV3RPVlZac2NETldNRnBMWkVkR1NGSnNUbE5oTTBJMlZtcEdiMlF4VlhsU2EyUnBVbTFvV0ZaclZrdFZWbHB4VVc1a2FtSkdTbGxaTUZwaFlrWktWVlpzV2xkaVIyaDZWbFZhU21WSFRrbFViRlpPVW10d1VWZFdVa2RrTVVwWFYyNVNhRkpVYkc5WlZFWjNaR3hhUjFwSVpGSmhlbFpYVkRGV1YxWXhaRWhsUjBaWFlXdEZlRmw2UmxOa1IwNUlUbFUxVjFaRlZYbFdhMk40WkRGV1IxZFlhR2xTUlRWWldXeG9RMk5zYkhKV1ZFSnNWbTFTTUZrd1ZURlVhekI1WVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU5bGJFVjNWRmR3U21Wck5WVlNXR2hQVWtac00xUXhVazVsYXpWVVkwVm9WbFpZWkhoYWEyUktUV3N4ZEZaVVJtRldNV3d6VjFkd2NtVkZNWFJYVkVaaFVqQnJNVmRYTVdGaE1EQjVWMjEwVUZaSGMzZFVWM0JoWVZVNVNGVlljRTVXUlZZMFYxZHdjMkZHY0ZWaFIzUk9aV3RzTkZkWWNGWk5SVFZZVlZoc1QxSXdjSEZVVnpGYVpERndTRlp0ZEdGU1JuQjBWRzV3UTA5R1VuSldiR2h0VVZRd09XWkVZekJPUkVsNVRYcFZlRTFVVVRKTlJHdDZUWHBWY1ZJeFJrMUxibmhxV2xSTk1rMXFUWGRaYWtrMVRXcEpkMDFFV21sT1IwazFXbXBzYVU5WFNtaFBSMDVvVFRKWmQxcEhSbWxaZWtFeVQxZE9hMDVIU1hkWmVrRXpXVlJzYVU1dFNUVlBWRVp0V1ZSS2FFMHlWbXhOYWtKclprVTFSbFl6ZHowPXxVSG81U2xWSGMzbFRhMUl4WVVkV2IwOUVNV1pOYWxabVRGUkdPRTU2VVRCTmFrbDZUbFJGZUU1RVdYZFBWRTE2VGxOd1NGVlZkM0ZtUkZKclRsUkpORTE2VW0xT1ZHTXpXbGRWZDA1VVNYZE5lbWhvVGtSU2FscFVVVEZPZWsxNlRtcGpOVTlFWTNoUFJHc3lXa1JzYTA5RVJUUlpWR3hvV20xSmVVMHlTVFZOUkZadFdsZEthMWxVYUd4WmVrNDRWR3RXV0daQlBUMD18Tm9uZXw3NDQyMjM1MTE0NjA5MzM1KkdRTCp8YzEyMjkzZTBiMzdhMmU0OWFmODFhNDcwNWRiOWY4M2U0Yjk4NjQ4Yjk1NDdkMDZmNTRhODJjNDg5ZDExNTE2N3xORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "ancient egypt pyramids history",
+      "pin_id": "e1_AfqPShzc7eqqAXRI__gtgqi2o48Zuc_FTmMtTkeXq7tYARSLzfjH",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "the pyramids are being built by men in white clothing and carrying large wooden boxes",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzc7eqqAXRI__gtgqi2o48Zuc_FTmMtTkeXq7tYARSLzfjH/",
+      "url_thumbnail": "https://i.pinimg.com/236x/dc/ce/81/dcce81ef0643be56cae4f5a71a2edf42.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/dc/ce/81/dcce81ef0643be56cae4f5a71a2edf42.jpg",
+      "resolusi": {
+        "lebar": 1440,
+        "tinggi": 1440
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "thanhquan_66",
+        "username": "nguyenthanhmessi66",
+        "url_profil": "https://www.pinterest.com/nguyenthanhmessi66/",
+        "avatar": "https://i.pinimg.com/75x75_RS/27/c7/37/27c737691f8ca70a1cecfdbba7157c86.jpg"
+      },
+      "board": {
+        "nama": "Ghim của bạn",
+        "id": "951737402442773635",
+        "url": "https://www.pinterest.com/nguyenthanhmessi66/_quick_creates/",
+        "jumlah_pin": 2213
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 1,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "ancient egypt pyramids history",
+      "pin_id": "e1_AfqPShww-X8UYSetKQfd3uaIiEGhCYQFzzp1cp55BOKTRLISOrb5",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "three camels are walking in front of the pyramid",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShww-X8UYSetKQfd3uaIiEGhCYQFzzp1cp55BOKTRLISOrb5/",
+      "url_thumbnail": "https://i.pinimg.com/236x/ab/ba/1a/abba1a71ae8929206d84d676ac29e511.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 337
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/ab/ba/1a/abba1a71ae8929206d84d676ac29e511.jpg",
+      "resolusi": {
+        "lebar": 1434,
+        "tinggi": 2048
+      },
+      "rasio": 0.7002,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Ladylike Magick",
+        "username": "LadylikeMagick",
+        "url_profil": "https://www.pinterest.com/LadylikeMagick/",
+        "avatar": "https://i.pinimg.com/75x75_RS/7e/ef/13/7eef138a26c2118f21b4b980dbb7984e.jpg"
+      },
+      "board": {
+        "nama": "Ancients & Aliens",
+        "id": "169096229698245958",
+        "url": "https://www.pinterest.com/LadylikeMagick/ancients-aliens/",
+        "jumlah_pin": 789
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 791,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "ancient egypt pyramids history",
+      "pin_id": "e1_AfqPShzEp2UTQP-h0JuF29gjaJ1qsRngahLqdZ3Ln260t0T9J9qS",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "three pyramids in the desert at sunset",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzEp2UTQP-h0JuF29gjaJ1qsRngahLqdZ3Ln260t0T9J9qS/",
+      "url_thumbnail": "https://i.pinimg.com/236x/77/dc/ef/77dcefa595d0e21eda510534be43eadb.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 294
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/77/dc/ef/77dcefa595d0e21eda510534be43eadb.jpg",
+      "resolusi": {
+        "lebar": 1122,
+        "tinggi": 1402
+      },
+      "rasio": 0.8003,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Guido Casorla",
+        "username": "guidocasorla",
+        "url_profil": "https://www.pinterest.com/guidocasorla/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Cairo",
+        "id": "858709922640842979",
+        "url": "https://www.pinterest.com/guidocasorla/cairo/",
+        "jumlah_pin": 331
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 8,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "ancient egypt pyramids history",
+      "pin_id": "e1_AfqPShxzKz-OlaPAuJwqGVAq1qWKlk5OejerFf4GA6RD28Pk7L-1",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an ancient egyptian city with pyramids and people",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxzKz-OlaPAuJwqGVAq1qWKlk5OejerFf4GA6RD28Pk7L-1/",
+      "url_thumbnail": "https://i.pinimg.com/236x/bc/76/15/bc76152df2ed564fa717ad41c4e0f84f.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 132
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/bc/76/15/bc76152df2ed564fa717ad41c4e0f84f.jpg",
+      "resolusi": {
+        "lebar": 1200,
+        "tinggi": 675
+      },
+      "rasio": 1.7778,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Dev-Novato",
+        "username": "dbaccesnull",
+        "url_profil": "https://www.pinterest.com/dbaccesnull/",
+        "avatar": "https://i.pinimg.com/75x75_RS/8d/00/92/8d00926c687d06adc9c671c151e1686c.jpg"
+      },
+      "board": {
+        "nama": "Pines creados por ti",
+        "id": "922393636121371566",
+        "url": "https://www.pinterest.com/dbaccesnull/_quick_creates/",
+        "jumlah_pin": 26
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "ancient egypt pyramids history",
+      "pin_id": "e1_AfqPShyBrxIWH5V9NgcDSHgApW-gg0AIlKGHyT_F-flFSd3owJqcDA",
+      "judul": "The Timeless Wonders of Egypt’s Pyramids",
+      "deskripsi": " ",
+      "alt_text": "the great pyramids of giza are shown in this photo",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyBrxIWH5V9NgcDSHgApW-gg0AIlKGHyT_F-flFSd3owJqcDA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/f3/04/f2/f304f229747a33ade4b259124a06418d.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/f3/04/f2/f304f229747a33ade4b259124a06418d.jpg",
+      "resolusi": {
+        "lebar": 1024,
+        "tinggi": 1024
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Pinterest Preview vocal_media",
+        "username": "preview_vocal_media",
+        "url_profil": "https://www.pinterest.com/preview_vocal_media/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Inspo",
+        "id": "1001558473321238310",
+        "url": "https://www.pinterest.com/preview_vocal_media/_inspo/",
+        "jumlah_pin": 593234
+      },
+      "domain_sumber": "vocal.media",
+      "url_sumber_asli": "https://vocal.media/history/the-timeless-wonders-of-egypt-s-pyramids",
+      "interaksi": {
+        "simpan": 59,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "ancient egypt pyramids history",
+      "pin_id": "e1_AfqPShzKYMnaGJ8xIySrspYS2JdtdnFPGnN5B19t_XwmC0B42eDI",
+      "judul": "The Eternal Giants of Egypt | A Monument to Eternity",
+      "deskripsi": "Standing beneath the Great Pyramids of Egypt, where towering stone blocks rise toward a dramatic golden sky. A breathtaking low-angle perspective captures the immense scale, ancient mystery and timeless grandeur of one of humanity's greatest architectural achievements.\n#AncientEgypt #PyramidsOfGiza #EgyptianHistory #AncientCivilizations #CinematicPhotography",
+      "alt_text": "Dramatic low-angle view of the Great Pyramid of Giza, with massive ancient stone blocks in the foreground and a second pyramid beneath a golden sunset sky.",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzKYMnaGJ8xIySrspYS2JdtdnFPGnN5B19t_XwmC0B42eDI/",
+      "url_thumbnail": "https://i.pinimg.com/236x/00/3b/bc/003bbc9479b792546c30c62709b6591c.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 314
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/00/3b/bc/003bbc9479b792546c30c62709b6591c.png",
+      "resolusi": {
+        "lebar": 1086,
+        "tinggi": 1448
+      },
+      "rasio": 0.75,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Favive",
+        "username": "Favive10",
+        "url_profil": "https://www.pinterest.com/Favive10/",
+        "avatar": "https://i.pinimg.com/75x75_RS/67/d6/ec/67d6ecdad3ae67fc582586ccc9c9a8b6.jpg"
+      },
+      "board": {
+        "nama": "Impossible Worlds | AI Alternate History.",
+        "id": "888757376404794465",
+        "url": "https://www.pinterest.com/Favive10/impossible-worlds-ai-alternate-history/",
+        "jumlah_pin": 14
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "ancient egypt pyramids history",
+      "pin_id": "e1_AfqPShyKd3Rpj5b6eAa9aiJ80Wfnts_1EwCXXvlPye3Eu4wCAPSFPQ",
+      "judul": "L'Antico Regno Egizio e le Prime Piramidi: da Djoser a Giza",
+      "deskripsi": "Scopri come l'Egitto passò dai mattoni di fango alla pietra millenaria. Dalla prima piramide a gradoni di Saqqara firmata da Imhotep agli esperimenti di Snefru fino alla meraviglia di Giza, un viaggio alle origini della storia.",
+      "alt_text": "an old painting of men working in the desert with pyramids and water behind them",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyKd3Rpj5b6eAa9aiJ80Wfnts_1EwCXXvlPye3Eu4wCAPSFPQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/30/f5/b5/30f5b5257340abb563f6cd8713246f99.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 351
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/30/f5/b5/30f5b5257340abb563f6cd8713246f99.jpg",
+      "resolusi": {
+        "lebar": 848,
+        "tinggi": 1264
+      },
+      "rasio": 0.6709,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Dalla Pietra alla Storia",
+        "username": "dallapietraallastoria",
+        "url_profil": "https://www.pinterest.com/dallapietraallastoria/",
+        "avatar": "https://i.pinimg.com/75x75_RS/cb/99/67/cb9967b2972be0da63fe1c978b076332.jpg"
+      },
+      "board": {
+        "nama": "Civiltà del mondo",
+        "id": "1111685557960538735",
+        "url": "https://www.pinterest.com/dallapietraallastoria/civilt%C3%A0-del-mondo/",
+        "jumlah_pin": 8
+      },
+      "domain_sumber": "dallapietraallastoria.it",
+      "url_sumber_asli": "https://www.dallapietraallastoria.it/antico-regno-prime-piramidi/",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "ancient egypt pyramids history",
+      "pin_id": "e1_AfqPShzAzvgmqbnd8fBkroPB0cs-44F9LBzRJP2sxI52MrLmps99",
+      "judul": "Ancient Egyptian Social Pyramid | History Diagram",
+      "deskripsi": "Help Grade 6–8 students understand the social hierarchy of Ancient Egypt with this clear educational pyramid. It shows the pharaoh at the top, followed by nobles, priests, scribes, artisans, farmers, and slaves. Ideal for Ancient Egypt lessons, World History, Social Studies, classroom displays, revision, homeschooling, and activities about power, roles, and social structure.\n\n#AncientEgypt #SocialPyramid #EgyptianSociety #WorldHistory #MiddleSchoolHistory #SocialHierarchy #HistoryForStudents #EducationalDiagram #ClassroomResources #RevisionTown",
+      "alt_text": "the ancient egyptian social pyramid is shown in this graphic, which shows how to use it",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzAzvgmqbnd8fBkroPB0cs-44F9LBzRJP2sxI52MrLmps99/",
+      "url_thumbnail": "https://i.pinimg.com/236x/f1/7e/3d/f17e3d3e56e962ba6649a0111c419c04.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/f1/7e/3d/f17e3d3e56e962ba6649a0111c419c04.png",
+      "resolusi": {
+        "lebar": 1254,
+        "tinggi": 1254
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "RevisionTown",
+        "username": "revisiontown",
+        "url_profil": "https://www.pinterest.com/revisiontown/",
+        "avatar": "https://i.pinimg.com/75x75_RS/10/93/2b/10932b756bcd23613321268f4e52f434.jpg"
+      },
+      "board": {
+        "nama": "RevisionTown",
+        "id": "927882398167499189",
+        "url": "https://www.pinterest.com/revisiontown/revisiontown/",
+        "jumlah_pin": 530
+      },
+      "domain_sumber": "revisiontown.com",
+      "url_sumber_asli": "https://revisiontown.com/",
+      "interaksi": {
+        "simpan": 3,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

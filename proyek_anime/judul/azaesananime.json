@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Sazae-san anime",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Sazae-san%20anime",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:01:03.324Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZsZHpNV0ZIU2taWFdIQlhVbTFTTTFaSE1WSmtNREZaVW14S1YxSlVWbEJXVjNSWFZtc3hWMVZ1VW1wU2JrSnpWV3hvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVjBwWlVXNVdZVlpXY0hwVWJURkhVMGRTUms5WGFHaE5NRW8wVm1wR1UxTXhWbkpPVlZwT1ZtMW9WbGxzYUVOVU1WcHhVbTVPVDJKR1NsZFhhMVpoWWtkR05sWnNXbFpOVmtwRVZqSjRZVk5HYTNwalJtaFhVbGhDVVZkV1VrSmxSazVIVkd4V1VtRjZiRzlaYTFwM1pXeFplRmRzVGxoaVZscFhWRlphVjFadFNsbFJiVVpoVmpOU00xa3dXbE5YVjA1SlZHMW9VMVpIZUZwV2EyTjRUa1pTY2sxWVNrNVRSMUpaVm0xNFMyUldVbFpYYms1WVVtczFWbFZYTVVkV01VcFlaSHBHVjFJemFIWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNjbFpZYUdwV2JGcGFWMnRWTVdGSFJqWlNXSEJYVW0xU00xVlhjM2RrTURGV1ZteE9WMUpzY0ZGWFZtUTBZekExUjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsYVZqQndXRlpzVWtOV1YwcElWV3hPWVZKRldqTlZiRnBoVmxaR2MyTkhiRmRoTVZsNlZtdGtORlV4VVhsVGJGcFBWa1p3YjFWcVNqUmhSbHB5VjJ0YVRsWnRVbGxVVmxwM1ZHeEtkVkZyV2xaTmFrWXpWbFZhUzFOSFJrbFNiR2hwVWpGS1ZGZHNXbUZqTWxKSFZXNVNUbFpVYkZSVVZtUjZaREZaZVdSR1RsZE5hM0JZV1RCV1YxWkdaRWhoUlRsWFlURndWMXBFUm10ak1WWnlUMWRzVTFaR1dYZFdWRVp2WXpGc1YxZHJhRlppYTBwV1dWUkdTMVpHYkZWUlZFWllVbXhhVmxaSGN6RlhSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUZCU1JXdDNWRlZTU21Wck1VVlRXR1JQWld0R05GUXhVbHBOYXpGVVkwVm9WbFpZWkhoYWEyUmFUVEZzTm1GNlVrOU5iRVY0Vkd0a1lXSkdjRlZoZWxaUVZrZGplVlF4WkZKT1ZUVkZVMWhvV21KVmJETlhiWEJxVFZVeGRGVnRNVTlXUm10M1YydGtUazFGT1VWWGJYQmhWa1UxY2xRd1VuTmhiR3h4VjIxb1QxWkZSak5YYlhCaFlsWndWVkp0ZUU1TmJFcHhWMnRTYzA5R1VuSldiR2h0VVZRd09XWkVaM2xPUkVGNVRYcEJlVTFFWTNkTlZHc3lUbXBGY1ZJeFJrMUxibmQ1V1hwQ2FVOUVSWHBPUkVreFRYcEZNRmxxWkdwUFIxRTFXWHByTWs1RWF6TlpWR2N5VFZSR2JFNUhXbWhOTWs1b1dUSlJORTFYV21oWmJVVXdXbXBKTkUxSFJUSlBWR3N5VFRKRmVVNTZUbWhOYlVVeFprVTFSbFl6ZHowPXxVSG81Y1ZFd2VGVmlhVGw2V2tWNFRsVlVNV1pOYWxabVRGUkdPRTlFU1RCTlJFbDZUVVJKZDA1NlFYaFBWRmt5VFZOd1NGVlZkM0ZtUkZVMFRsUlplazFFVVROT1JGWnRXbTFTYlZreVNtdGFhbXN6V2tSVk5Wa3lUWGhaVjFwclRucEpNbGxVV1RCYWFtY3pXbXBqZDA1SFNUUlpiVmt3V1ZSV2JVMTZaekJPVkdNMFRWUk5NRTU2VFRGYVJFbzRWR3RXV0daQlBUMD18Tm9uZXw4MjQwMjMwMjA3MDE5NjYxKkdRTCp8ZDk1ODc2ZGViMDYxNzY4MTZjZDMwZjI2OTQ0OThmY2JkYTUwZjliNDFlNWMyZDgyZGYwMGM4YjFjNjliN2RiYnxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Sazae-san anime",
+      "pin_id": "e1_AfqPShxT6LAlW0VAlH5JeZg9mc6k9l_4dzyj6cjZz_5nSr-bsDqE",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an advertisement for a chinese grocery store with many people in the aisle and on the sidewalk",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxT6LAlW0VAlH5JeZg9mc6k9l_4dzyj6cjZz_5nSr-bsDqE/",
+      "url_thumbnail": "https://i.pinimg.com/236x/53/a0/92/53a0929a3672beb245b51595d51481aa.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 333
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/53/a0/92/53a0929a3672beb245b51595d51481aa.jpg",
+      "resolusi": {
+        "lebar": 707,
+        "tinggi": 1000
+      },
+      "rasio": 0.707,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "やっさん",
+        "username": "fmyyko83",
+        "url_profil": "https://www.pinterest.com/fmyyko83/",
+        "avatar": "https://i.pinimg.com/75x75_RS/d3/c0/0a/d3c00a1ed067c3c20c698921d1d3c08b.jpg"
+      },
+      "board": {
+        "nama": "なんかええアドやな",
+        "id": "715368790749787930",
+        "url": "https://www.pinterest.com/fmyyko83/%E3%81%AA%E3%82%93%E3%81%8B%E3%81%88%E3%81%88%E3%82%A2%E3%83%89%E3%82%84%E3%81%AA/",
+        "jumlah_pin": 1590
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 22,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Sazae-san anime",
+      "pin_id": "e1_AfqPShyfGIogY6iskvI05oEjYTS1F5RF63LNKRpiNP3k_MyFnT8R",
+      "judul": "",
+      "deskripsi": "Sazae-san",
+      "alt_text": "an animated family standing in front of a house with two children and one adult man",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyfGIogY6iskvI05oEjYTS1F5RF63LNKRpiNP3k_MyFnT8R/",
+      "url_thumbnail": "https://i.pinimg.com/236x/30/2f/7c/302f7cf8a653cc366c0cb74439ef0d7f.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 173
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/30/2f/7c/302f7cf8a653cc366c0cb74439ef0d7f.jpg",
+      "resolusi": {
+        "lebar": 585,
+        "tinggi": 430
+      },
+      "rasio": 1.3605,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Toño",
+        "username": "antoniolozanosa",
+        "url_profil": "https://www.pinterest.com/antoniolozanosa/",
+        "avatar": "https://i.pinimg.com/75x75_RS/c3/08/0c/c3080cf38e9baa1bf105af4b9357deb3.jpg"
+      },
+      "board": {
+        "nama": "Cómics. Historietas. Personajes.",
+        "id": "323203779447598552",
+        "url": "https://www.pinterest.com/antoniolozanosa/c%C3%B3mics-historietas-personajes/",
+        "jumlah_pin": 451
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 3,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Sazae-san anime",
+      "pin_id": "e1_AfqPShzZjcIHggNka1H8HMDncJz_HPrLFukq8ySCMNZFU9AmeBh8",
+      "judul": "Hear the world’s sounds",
+      "deskripsi": " ",
+      "alt_text": "an animated image of a man with glasses looking at himself in the mirror while he is brushing his teeth",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzZjcIHggNka1H8HMDncJz_HPrLFukq8ySCMNZFU9AmeBh8/",
+      "url_thumbnail": "https://i.pinimg.com/236x/45/e5/4a/45e54a6cc7007d70a2977430415fe0be.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/45/e5/4a/45e54a6cc7007d70a2977430415fe0be.jpg",
+      "resolusi": {
+        "lebar": 500,
+        "tinggi": 500
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Nanako",
+        "username": "kafka_onthe_shore_",
+        "url_profil": "https://www.pinterest.com/kafka_onthe_shore_/",
+        "avatar": "https://i.pinimg.com/75x75_RS/9b/29/fe/9b29fe6225ceadfc0c359594b91e8e48.jpg"
+      },
+      "board": {
+        "nama": "サザエさん",
+        "id": "637259484712000535",
+        "url": "https://www.pinterest.com/kafka_onthe_shore_/%E3%82%B5%E3%82%B6%E3%82%A8%E3%81%95%E3%82%93/",
+        "jumlah_pin": 21
+      },
+      "domain_sumber": "soundcloud.com",
+      "url_sumber_asli": "https://soundcloud.com/yamadawarp/sazae-san-theme-edit",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Sazae-san anime",
+      "pin_id": "e1_AfqPShzMCNi8x0o7HhmvJfzA-_P5PBZvpkzKXYUbViuzJ9x5QFVA",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an animated family standing in front of a house",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzMCNi8x0o7HhmvJfzA-_P5PBZvpkzKXYUbViuzJ9x5QFVA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/85/3a/2e/853a2ec231b09dd7e3f45f1db946b6ad.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 163
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/85/3a/2e/853a2ec231b09dd7e3f45f1db946b6ad.jpg",
+      "resolusi": {
+        "lebar": 2048,
+        "tinggi": 1418
+      },
+      "rasio": 1.4443,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "やっさん",
+        "username": "fmyyko83",
+        "url_profil": "https://www.pinterest.com/fmyyko83/",
+        "avatar": "https://i.pinimg.com/75x75_RS/d3/c0/0a/d3c00a1ed067c3c20c698921d1d3c08b.jpg"
+      },
+      "board": {
+        "nama": "TVドラマ　バラエティー　アニメ　など",
+        "id": "715368790749914658",
+        "url": "https://www.pinterest.com/fmyyko83/tv%E3%83%89%E3%83%A9%E3%83%9E-%E3%83%90%E3%83%A9%E3%82%A8%E3%83%86%E3%82%A3%E3%83%BC-%E3%82%A2%E3%83%8B%E3%83%A1-%E3%81%AA%E3%81%A9/",
+        "jumlah_pin": 1131
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 8,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

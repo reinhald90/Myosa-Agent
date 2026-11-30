@@ -1,0 +1,604 @@
+{
+  "meta": {
+    "kata_kunci": "world history timeline",
+    "sumber": "https://www.pinterest.com/search/pins/?q=world%20history%20timeline",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:02:33.349Z",
+    "filter_media": "all",
+    "batas_limit": 12,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 12,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVlZOV0ZIU2toa1JGWlhVbTFTTTFsWE1WZFNhelZWVjIxb2JHRXpRbEpXVjNSaFZqQXdlRlZzYkdwU1ZuQlBWRlZvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVlRGSFUyNXNWVlpzY0ROV01GcGhWbFpXY2s1V1pFNVdiR3Q1Vm10YVYxVXhUWGxUYTJScVUwWktWVlpyVm1GVU1XeFlaRWhPVGsxV1NubFdWekV3WVVVeFJWSnNiRmROVmtwTVYxWmtTMVpzWkhWUmJGWnBWa1ZhVEZkc1ZsWk5WMDVYVW14c2FGSXdXbGhWYkZwWFRURmFTRTVZWkZkaVZrWXpWRlphVjFWc1drWmpSVGxhVmpOb2VWcFZXbXRqYkhCSFYyMTRhR1ZzV2pSV01WSlBZVEZXUjFkWVpHcFRSa3BXVm0weFUxZEdiSEpYYm1SWFZteHdXbGxWVlRWaVIwcFlZVWhrVjFKRlduWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpVUm1wV2JWSldWVEp6TVdGSFNsWk9SRUpYVW5wV00xa3ljM2hqYXpsV1ZteGtXRkl4U2xCWGJHUXdWbTFXYzFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsVlRXeGFNRlpHYUc5V1ZsbDZVVzVXWVZaV1ZYaFZNRnBQVjFkR1IyTkhhR2xTTTJONVZtdGplR1F4VlhsU2JGcFBWa1p3YjFwWGVFdFpWbXhZVFZjNWFtSkhVbHBaTUdoUFlVZEtTR1I2U2xaTlZrcFFWa1JHU21ReVNrVldiRlpPVmpGS1NGZHNaRFJrTVZwWFkwUmFWbUY2VmxSVmJURXdUVEZhUjJGSVpGZE5hM0JZV1d0b1IxWldXa1pPVjBaaFZqTlNlVnBFUm10ak1WWnpWMjE0YUdWcldrZFdWRVpUVlRGa2MxZHJXbE5YUjFKWldXeG9RMlJXY0ZobFNFNVBZbFZhU1ZsclduZFhSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1JtdDVWRzF3U2swd01WVlplbFpQWVcxamVGUlZVazVsUlRVMVkwVm9WbFpZWkhoYWEyUmhZVlUxU0ZOWWJHRlNNVVY1VjFod1drMVZNVlZUV0dSUFVrZE5lVmRYY0ZKTmF6bFlWRzFzVGxKR1NuQlViRkp6WVRBMU5tRXpjRnBXTURFelZGWlNUbVF3TlhGVFZFcE9Wa1UxYjFkV1pHRmhNWEJ4WWtkd1RtRnRkRFpVYkZKdllsWndWVlJVUm1GU1IzaHpWREJTUzA5R1VuSldiR2h0VVZRd09XWkVSVEpPYWxsNVRucEZNMDlVV1RST1ZFRjZUVlJqY1ZJeFJrMUxibmMxVG1wSk5VMUVUVFZhYWxacVQwUnJNVTE2V214UFIxVjZUVlJDYUUxWFVteGFWRVpwV1ZkTk5WcFhWbXBhVjBsNldtMU5ORTVYVVRSTlJHeHJUVzFPYkZsVVRUQlpWRTVwV1hwcmVWbHRUVFJPZWxwb1prVTFSbFl6ZHowPXxVSG81VkZRd1NrSmliVGw0VDFkcmRtTjZNV1pOYWxabVRGUkdPRTFVV1RKT2Fra3pUVlJqTlU1cVp6Rk5SRTE0VG5sd1NGVlZkM0ZtUjAxNVdWUnJkMDFFYTNsT1ZGSnBUVVJWZWxsWFRURlpWRVY1VG0xT2FrNVVWVEJaVkdOM1RtcGpkMDFIVVhsYVJFbDRUVzFGTTA1dFRUQlplbGt6V2tkWmVWbHRTVFZOYW10NldXMWFhRTVYVlRGYWFrNDRWR3RXV0daQlBUMD18Tm9uZXwxNjY2MjcxNzk2ODUwMzE3KkdRTCp8YjExNzZhY2NhY2U1ZDViYTQ3NDUxZWM4NTIwMTVhZWQ1OGY0NTY3MjA4NGQzYWU5MmQwMGQwNjdhNTI2N2NkY3xORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShwhz91sfrVIah3U7Cr2ZuLWgElXh5glXDpfMA_Z1ZxTsRHY",
+      "judul": "Chart",
+      "deskripsi": " ",
+      "alt_text": "the time line of world history",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwhz91sfrVIah3U7Cr2ZuLWgElXh5glXDpfMA_Z1ZxTsRHY/",
+      "url_thumbnail": "https://i.pinimg.com/236x/cf/35/27/cf35275607d5b6f6de2e86c0ddf00907.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/cf/35/27/cf35275607d5b6f6de2e86c0ddf00907.png",
+      "resolusi": {
+        "lebar": 1200,
+        "tinggi": 1800
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Fbess Carl Francisco",
+        "username": "crlfrncsco21",
+        "url_profil": "https://www.pinterest.com/crlfrncsco21/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "NON-PROJECTED DISPLAY MATERIALS",
+        "id": "393642892369680650",
+        "url": "https://www.pinterest.com/crlfrncsco21/non-projected-display-materials/",
+        "jumlah_pin": 5
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 10,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShxsD-pllZ7WdXjbqNCZwNgI2PFjC3RPC5CnNZQuB2GCqP4Nkw",
+      "judul": "History Belongs on the Wall",
+      "deskripsi": "A room becomes warmer when it tells a story.\n\nFrom ancient kingdoms to the modern world, every glance is another journey through time.\n\nPerhaps the most beautiful decoration is one that never stops teaching.\n\n#WorldHistory #HistoryTimeline #LivingRoomDecor #EducationalDecor #HistoryLovers #ChartOrigin",
+      "alt_text": "the time line of world history",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxsD-pllZ7WdXjbqNCZwNgI2PFjC3RPC5CnNZQuB2GCqP4Nkw/",
+      "url_thumbnail": "https://i.pinimg.com/236x/ac/24/0e/ac240e471a3e95d600d646fdd7136df1.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 353
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/ac/24/0e/ac240e471a3e95d600d646fdd7136df1.jpg",
+      "resolusi": {
+        "lebar": 2731,
+        "tinggi": 4096
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Chart Origin",
+        "username": "chartorigin",
+        "url_profil": "https://www.pinterest.com/chartorigin/",
+        "avatar": "https://i.pinimg.com/75x75_RS/9c/9d/84/9c9d847d5226971acfd0be8c1a0719ed.jpg"
+      },
+      "board": {
+        "nama": "History",
+        "id": "1048635163176408054",
+        "url": "https://www.pinterest.com/chartorigin/history/",
+        "jumlah_pin": 2
+      },
+      "domain_sumber": "chartorigin.com",
+      "url_sumber_asli": "https://chartorigin.com/",
+      "interaksi": {
+        "simpan": 4,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShx0zn07SIh5DVAC9HZWPaX2v4hd4kpsOvZ2k-EWS4gu99Nx",
+      "judul": "World History Timeline Infographic | Ancient, Medieval & Modern Eras Overview",
+      "deskripsi": "A visually engaging timeline of world history covering major eras from Ancient History through the Contemporary World. This infographic highlights key milestones such as the Neolithic Revolution, rise of Mesopotamia and Egypt, Classical Greece and Rome, the Middle Ages with events like the Crusades and Black Death, the Early Modern Period with exploration and the Scientific Revolution, and the Modern Era including industrialization, revolutions, and world wars. It concludes with the contemporary age, featuring the Cold War, digital revolution, globalization, and major global events shaping today’s world.",
+      "alt_text": "the history of the world and its major cities, from ancient times to modern times",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShx0zn07SIh5DVAC9HZWPaX2v4hd4kpsOvZ2k-EWS4gu99Nx/",
+      "url_thumbnail": "https://i.pinimg.com/236x/2c/52/39/2c52395ee917cc3d9ed10011b60bc541.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 316
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/2c/52/39/2c52395ee917cc3d9ed10011b60bc541.jpg",
+      "resolusi": {
+        "lebar": 1792,
+        "tinggi": 2400
+      },
+      "rasio": 0.7467,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Educational Wall Art & Infographics",
+        "username": "evomindtime",
+        "url_profil": "https://www.pinterest.com/evomindtime/",
+        "avatar": "https://i.pinimg.com/75x75_RS/be/91/ba/be91ba98f667685152b7b1233b7a78a4.jpg"
+      },
+      "board": {
+        "nama": "History Infographic",
+        "id": "831406849899838634",
+        "url": "https://www.pinterest.com/evomindtime/history-infographic/",
+        "jumlah_pin": 102
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 128,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShwPkFdOXuoBxrdhzisvupPb7-VAZJfYmsnRI7Haot8bM8aU",
+      "judul": "Ancient World History Timeline | Major Civilizations & Empires Description",
+      "deskripsi": "Ancient World History Timeline | Major Civilizations & Empires\nDescription\nExplore the Ancient World History Timeline from early human societies to the fall of the Western Roman Empire in 476 CE. Discover the rise of Mesopotamia, Ancient Egypt, Indus Valley Civilization, Ancient China, Ancient Greece, Persian Empire, Hellenistic World and Ancient Rome, with key dates, rulers, achievements, ideas, inventions and cultural developments. ",
+      "alt_text": "an ancient world history poster with the names and numbers for each country's landmarks",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwPkFdOXuoBxrdhzisvupPb7-VAZJfYmsnRI7Haot8bM8aU/",
+      "url_thumbnail": "https://i.pinimg.com/236x/55/a8/b0/55a8b05b196c5ffbc3c1e96e6e1b5f16.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/55/a8/b0/55a8b05b196c5ffbc3c1e96e6e1b5f16.png",
+      "resolusi": {
+        "lebar": 530,
+        "tinggi": 795
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Wayne",
+        "username": "wayneeblackmon",
+        "url_profil": "https://www.pinterest.com/wayneeblackmon/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Crest family",
+        "id": "740279326189709829",
+        "url": "https://www.pinterest.com/wayneeblackmon/crest-family/",
+        "jumlah_pin": 50
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 5,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShwvKrDfhzS4uKZ-7A6AlwpYtmobK0R0VbBsT13dDzEpF4VZ",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "Big History Timeline Chart, World History Timeline Map, Detailed World History Timeline, Timeline World History, History Educational Chart, Modern World History Timeline, Histomap Of World History, Timeline Of World History Poster, World History Timeline Chart Pdf",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwvKrDfhzS4uKZ-7A6AlwpYtmobK0R0VbBsT13dDzEpF4VZ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/db/2d/5f/db2d5f60258504477ccf3fc6c76cfb4d.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/db/2d/5f/db2d5f60258504477ccf3fc6c76cfb4d.png",
+      "resolusi": {
+        "lebar": 600,
+        "tinggi": 900
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Talitha van Heerden",
+        "username": "talithavanheerd",
+        "url_profil": "https://www.pinterest.com/talithavanheerd/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Waterpaint",
+        "id": "309692980565795384",
+        "url": "https://www.pinterest.com/talithavanheerd/waterpaint/",
+        "jumlah_pin": 284
+      },
+      "domain_sumber": "usefulcharts.com",
+      "url_sumber_asli": "https://usefulcharts.com/cdn/shop/files/timeline-world-01_4edef023-c1fd-43c8-8c9a-68e74d12eff8.png?v=1712690465&width=600",
+      "interaksi": {
+        "simpan": 38,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShyjA6g_jsnAljrMrXlkrbJ-La4cLFJ7t4_mgSOH4OPDmtOQ",
+      "judul": "World History Timeline .",
+      "deskripsi": " ",
+      "alt_text": "the history of the world's most famous cities and their locations infographical poster",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyjA6g_jsnAljrMrXlkrbJ-La4cLFJ7t4_mgSOH4OPDmtOQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/06/32/4e/06324e77ae7af6899dc5a2ef8f3972ca.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 315
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/06/32/4e/06324e77ae7af6899dc5a2ef8f3972ca.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 984
+      },
+      "rasio": 0.748,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "ᗩαɾɡεαsα",
+        "username": "Aargeasa",
+        "url_profil": "https://www.pinterest.com/Aargeasa/",
+        "avatar": "https://i.pinimg.com/75x75_RS/f7/93/cc/f793cc6d892db6ce30d2494c342bb19d.jpg"
+      },
+      "board": {
+        "nama": "🄵🄰🄲🅃🅂 🗺️.",
+        "id": "709246710007152861",
+        "url": "https://www.pinterest.com/Aargeasa/facts/",
+        "jumlah_pin": 403
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 5,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShwtO9BQ3EUy6rlV-Ak4UxgHCKnU3EAksnYp_UO9M06VyjvFcQ",
+      "judul": "India Timeline Explainer",
+      "deskripsi": " ",
+      "alt_text": "the world history time line is shown in this poster",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwtO9BQ3EUy6rlV-Ak4UxgHCKnU3EAksnYp_UO9M06VyjvFcQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/74/9e/46/749e46e273d6d966f8f3f4b48c8d385f.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/74/9e/46/749e46e273d6d966f8f3f4b48c8d385f.jpg",
+      "resolusi": {
+        "lebar": 1080,
+        "tinggi": 1920
+      },
+      "rasio": 0.5625,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "The Artsy Bookworm",
+        "username": "artsybookwormyt",
+        "url_profil": "https://www.pinterest.com/artsybookwormyt/",
+        "avatar": "https://i.pinimg.com/75x75_RS/42/2b/59/422b5937477c73cd83f78289bb5cffa2.jpg"
+      },
+      "board": {
+        "nama": "‘Tips to Learn’ series",
+        "id": "1120481650982305105",
+        "url": "https://www.pinterest.com/artsybookwormyt/tips-to-learn-series/",
+        "jumlah_pin": 27
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 13,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShz99_-7HVgx1UC_BL3JfHoycGuBE4EJjaxu1H_Y4uT26uDy",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "the time line of world history",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz99_-7HVgx1UC_BL3JfHoycGuBE4EJjaxu1H_Y4uT26uDy/",
+      "url_thumbnail": "https://i.pinimg.com/236x/a6/10/c9/a610c9c3700c9e4bf9716cd3fda353c5.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/a6/10/c9/a610c9c3700c9e4bf9716cd3fda353c5.jpg",
+      "resolusi": {
+        "lebar": 1024,
+        "tinggi": 1536
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Ihor Mic",
+        "username": "ihormic",
+        "url_profil": "https://www.pinterest.com/ihormic/",
+        "avatar": "https://i.pinimg.com/75x75_RS/0e/14/a3/0e14a3cb1f9fec29b1b00f01b1c1e1f3.jpg"
+      },
+      "board": {
+        "nama": "Схемы&Карты",
+        "id": "395613217206386751",
+        "url": "https://www.pinterest.com/ihormic/%D1%81%D1%85%D0%B5%D0%BC%D1%8B%D0%BA%D0%B0%D1%80%D1%82%D1%8B/",
+        "jumlah_pin": 112
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 11,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShwdXhCgIV91jspOvDbkQLIZEm7Uqh5S_DbcIfAkaDwcS1U",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "the world history time line is shown in this graphic, it shows how many people are traveling",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwdXhCgIV91jspOvDbkQLIZEm7Uqh5S_DbcIfAkaDwcS1U/",
+      "url_thumbnail": "https://i.pinimg.com/236x/67/42/2a/67422abd0e6660ea03426b3370d2cb27.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 312
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/67/42/2a/67422abd0e6660ea03426b3370d2cb27.jpg",
+      "resolusi": {
+        "lebar": 1066,
+        "tinggi": 1410
+      },
+      "rasio": 0.756,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Aaron Peña",
+        "username": "aaronpenajr",
+        "url_profil": "https://www.pinterest.com/aaronpenajr/",
+        "avatar": "https://i.pinimg.com/75x75_RS/97/08/c2/9708c29d43dafdb90a33157ccba13c18.jpg"
+      },
+      "board": {
+        "nama": "History",
+        "id": "37436309341525405",
+        "url": "https://www.pinterest.com/aaronpenajr/history/",
+        "jumlah_pin": 381
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 2,
+        "komentar": 0
+      },
+      "urutan": 9,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShzc-lAcbiXFLHtrFNKLRflN64aPhCKhN-jyNkZR64w43R1y",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "the world's history of time line is shown in this old newspaper advertisement, which shows",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzc-lAcbiXFLHtrFNKLRflN64aPhCKhN-jyNkZR64w43R1y/",
+      "url_thumbnail": "https://i.pinimg.com/236x/f0/ea/de/f0eadee3b4a8a19a7a1328710b14e08a.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 585
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/f0/ea/de/f0eadee3b4a8a19a7a1328710b14e08a.jpg",
+      "resolusi": {
+        "lebar": 794,
+        "tinggi": 1971
+      },
+      "rasio": 0.4028,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "ikenC",
+        "username": "meinkenml",
+        "url_profil": "https://www.pinterest.com/meinkenml/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "the Nations, Historical Maps, Photos & other Info",
+        "id": "644366727874943578",
+        "url": "https://www.pinterest.com/meinkenml/the-nations-historical-maps-photos-other-info/",
+        "jumlah_pin": 750
+      },
+      "domain_sumber": "etsy.com",
+      "url_sumber_asli": "https://www.etsy.com/listing/604447595/world-history-timeline-poster-major",
+      "interaksi": {
+        "simpan": 1,
+        "komentar": 0
+      },
+      "urutan": 10,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShzay38QM071e455J0-LzU_O4IYPQZ48-C-8_v34v94N7df0",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "New Spain, Hunter Gatherer, History Timeline, World History, Roman Empire, History",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzay38QM071e455J0-LzU_O4IYPQZ48-C-8_v34v94N7df0/",
+      "url_thumbnail": "https://i.pinimg.com/236x/a2/97/35/a29735976ff50d543a1959882691d114.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/a2/97/35/a29735976ff50d543a1959882691d114.jpg",
+      "resolusi": {
+        "lebar": 2048,
+        "tinggi": 2048
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "LeventOzgul1970",
+        "username": "LeventOzgul1970",
+        "url_profil": "https://www.pinterest.com/LeventOzgul1970/",
+        "avatar": "https://i.pinimg.com/75x75_RS/22/2b/18/222b18ddcbc454c4dd115ff9f5c2a903.jpg"
+      },
+      "board": {
+        "nama": "History",
+        "id": "623678317085634527",
+        "url": "https://www.pinterest.com/LeventOzgul1970/history/",
+        "jumlah_pin": 678
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 11,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "world history timeline",
+      "pin_id": "e1_AfqPShzCAuARFSob10srlgtF6Ly2VX3Qr1lLRukYE9QusJ--uB-_",
+      "judul": "Timeline of World History Poster - Projects of Earth",
+      "deskripsi": "The entire history of the human race on a single page. Shows every major empire, kingdom and civilization for the past 5000 years.",
+      "alt_text": "the time line of world history is shown in this graphic chart, which shows how many people are traveling around the world",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzCAuARFSob10srlgtF6Ly2VX3Qr1lLRukYE9QusJ--uB-_/",
+      "url_thumbnail": "https://i.pinimg.com/236x/c4/67/c9/c467c9d9df0a4639ced2209dc4fa152b.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/c4/67/c9/c467c9d9df0a4639ced2209dc4fa152b.png",
+      "resolusi": {
+        "lebar": 680,
+        "tinggi": 1021
+      },
+      "rasio": 0.666,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Vasudha Sri",
+        "username": "indianahlian",
+        "url_profil": "https://www.pinterest.com/indianahlian/",
+        "avatar": "https://i.pinimg.com/75x75_RS/51/34/0f/51340f88090821d9a5d6cb599f1f9c67.jpg"
+      },
+      "board": {
+        "nama": "Visualizing information",
+        "id": "401172347996069176",
+        "url": "https://www.pinterest.com/indianahlian/visualizing-information/",
+        "jumlah_pin": 94
+      },
+      "domain_sumber": "kickstarter.com",
+      "url_sumber_asli": "https://www.kickstarter.com/projects/usefulcharts/timeline-of-world-history-poster-projects-of-earth?ref=tag",
+      "interaksi": {
+        "simpan": 8,
+        "komentar": 0
+      },
+      "urutan": 12,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

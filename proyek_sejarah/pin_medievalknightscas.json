@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "kata_kunci": "medieval knights castle history",
+    "sumber": "https://www.pinterest.com/search/pins/?q=medieval%20knights%20castle%20history",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:03:24.215Z",
+    "filter_media": "foto",
+    "batas_limit": 8,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 8,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZWZHpNVlV4U2xaV1dHUlhVbTFvTTFreWMzZGtNREZWVjJ4b1YxSnNjRkJXVjNSWFVtMVJlRlZzYkdwU2EzQlFWbXhvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVlRGWFUydDRXbFpzVmpSWk1WcDNVMGRLUms1WGFHaE5XRUkwVm1wSmQyVkdWbkpOU0dSUFYwVmFXVlpyVm5kaFJteFlUVlpPYVUxV1NqQlVWbHByWVVVeFJWSnVhRlpOYWtaNlZrZHplR050UlhwYVJtaFhaV3RhYUZkc1pEUmpNV1JIVjJ4c2FWSnJTbGhWYWs1UFRrWmFSVkpzVG1oaGVrWjVWR3hXYjFadFNsVlNiRVpXWVRGYVRGa3llRk5XTVhCR1kwZDRWMkpyU1hkV2JYaFRVekZzVjFkWVpFNVdSbkJXV1ZkMGQxSXhVbGRXV0doVFZtMTBObGRyVlRGaVIwcFpWVmh3VjAxdVVuWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNWbFpZYUZOV2ExcFdWbGR6TVdKSFNsbFVhbHBYVW0xb00xWXljekZXYXpGV1ZteEtWMUpWY0ZCWGJHUTBVbXN4VjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsVlRXdGFlVlV5TlVOWFJsbzJVbXM1VlZac1ZqUldiRnB5Wld4d1NGSnNUbE5OVlhBMFZtdGplR1F4YkZoU2ExcFFWbTFvVjFsc2FHOWhSbXhZWlVWYVRsSnNTbnBXVjNNMVlVVXhSVlpzV2xkU2JXZ3pWa2R6ZUdOck1VbGhSbWhZVTBWS05WZHNWbFpOVmtwWFdraFNUbFp1UW05WlZFWjNaVVphUjFkc1RsTmlWa1l6VkRGV2IxZEdXa1pUYkVKYVZucEdObHBXV210amJIQkdWMjE0YVZORlNqUldha2wzWlVaV1IxTllhR3BUUmtwWlZtNXdSMU14VWxWU2JrNXFWakJXTmxrd1ZURlhSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU5U1JVWXpWREJTVGs1Vk5UWlVWRXBRVmtWR00xUnJVazVOUlRsVVkwVm9WbFpZWkhoYWEyUmhZa1UxZEZWVVNscFdSVlY1Vkcxd2NrMUZPVlZUVkVKT1pXdHNObFJYTVZKTk1XdzJXbnBHVDJGc1NuSlhWRXBHVGxVeGNWSlVUazVXUmxweFZHMHhXazVWTVVWVGJYQmFaVzE0YzFkWGNGcGxiR3gwVjFSU1RtRnNXbTlVYWtwS1RrVXhSVkZVU2xwaGEwcHpWMVJLVTA5R1VuSldiR2h0VVZRd09XWkVVWGROUkdkNlQxUmplazVxYTNkTlJGRjZUa1JyY1ZJeFJrMUxibmhyV2xSTmVrOVhWVEZaYW1ONFRWUnJOVnBVYUd0WmVra3hXVmRGTWxsWFdYcE5ha3BzVFZkUk5VOUhVVE5PUjFwc1RXcFNhMDlVVFhoT01sRXdXbFJSZWxwRVVtaE5WMFpxV1ZkSk1rMXFRbTFPYWxacFprVTFSbFl6ZHowPXxVSG81UlU5RlJteExNVkp5VFVVMU1sVlVNV1pOYWxabVRGUkdPRTVFUVhkUFJFMDFUbnBOTWs5VVFYZE9SRTB3VDFOd1NGVlZkM0ZtUkVrMFQwUlZkMDU2YUcxTlJHeHBUa1JOTWxscVozcFpNbEpxVDBkS2FFOUVXbWhaVkVVeVQxUkpOVmt5VG1oT1ZHczBXV3BOTkU1Nll6QlplazB5VG1wR2EwNVhVWGhhVkdNd1RYcFJOVnBIV21oUFZGWTRWR3RXV0daQlBUMD18Tm9uZXw0MDA4Mzk3MzY5MDA0MzQ5KkdRTCp8MWI3NTUwODNmYjdmMmE3MTA4M2ZlZTMxMjAzYThkOTU4ZjNjOTllMzM1YTdmMTcyMTQ5ZTQ3MDkxMDVjZGQ4OHxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "medieval knights castle history",
+      "pin_id": "e1_AfqPShy_lR7TiXl63K01egEvIkF-d8co32VZZMldMTUug9trGSUL",
+      "judul": "How Castle Walls Defended Against Enemies | Medieval Castle Defenses Explained",
+      "deskripsi": "Discover how castle walls defended against enemies in the Middle Ages. This illustrated history infographic explains battlements, thick curtain walls, towers, loopholes and gate defenses, showing how medieval fortifications were designed to slow attackers and protect the people inside.\n\nThis post may contain advertising. If you enjoy these history and architecture posts and would like to support the continuation of new content, please consider visiting and shopping from our Etsy store. Your support helps us create more educational historical designs and illustrated guides.\n\nFrom the 12th to the 14th centuries, castle defenses became more advanced as siege warfare improved. Thick curtain walls, projecting towers and layered gate defenses became key features of mature medieval fortifications",
+      "alt_text": "the history of how castle walls defend against enemys",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShy_lR7TiXl63K01egEvIkF-d8co32VZZMldMTUug9trGSUL/",
+      "url_thumbnail": "https://i.pinimg.com/236x/5b/46/a7/5b46a7303719eee4ceb2afe3074a9b64.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/5b/46/a7/5b46a7303719eee4ceb2afe3074a9b64.png",
+      "resolusi": {
+        "lebar": 1024,
+        "tinggi": 1536
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "SILENT YEARS",
+        "username": "SILENTYEARSc2s",
+        "url_profil": "https://www.pinterest.com/SILENTYEARSc2s/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b1/fc/90/b1fc903355075615da954234db097d39.jpg"
+      },
+      "board": {
+        "nama": "Historic Castles & Mystic Ruins",
+        "id": "658088632990322667",
+        "url": "https://www.pinterest.com/SILENTYEARSc2s/historic-castles-mystic-ruins/",
+        "jumlah_pin": 15
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 9,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "medieval knights castle history",
+      "pin_id": "e1_AfqPShw3ntxLZ8aLLp5D9FRqr3WLVqNpUV1sDuJVV8HyD3Di6qbM",
+      "judul": "G_4UqfobUAEksJB.jpg (908×1200)",
+      "deskripsi": " ",
+      "alt_text": "an illustrated diagram of the structure of a medieval castle with all its components labeled on it",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShw3ntxLZ8aLLp5D9FRqr3WLVqNpUV1sDuJVV8HyD3Di6qbM/",
+      "url_thumbnail": "https://i.pinimg.com/236x/41/65/92/41659215bfbf9daf17ed9bef8ef74619.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 311
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/41/65/92/41659215bfbf9daf17ed9bef8ef74619.jpg",
+      "resolusi": {
+        "lebar": 908,
+        "tinggi": 1200
+      },
+      "rasio": 0.7567,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "CastleHunting",
+        "username": "castlesseltcas",
+        "url_profil": "https://www.pinterest.com/castlesseltcas/",
+        "avatar": "https://i.pinimg.com/75x75_RS/74/7b/54/747b54731b5fc830dd601e428bd9f6e5.jpg"
+      },
+      "board": {
+        "nama": "[illustration]",
+        "id": "612348949273367759",
+        "url": "https://www.pinterest.com/castlesseltcas/illustration/",
+        "jumlah_pin": 315
+      },
+      "domain_sumber": "pbs.twimg.com",
+      "url_sumber_asli": "https://pbs.twimg.com/media/G_4UqfobUAEksJB.jpg",
+      "interaksi": {
+        "simpan": 48,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "medieval knights castle history",
+      "pin_id": "e1_AfqPShysAVUVoIlDIQNG5_3BxyNz1NkWIEgGA5GhTUkA3L-wGRf-",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "two men dressed in medieval costumes are standing outside an archway with swords and armor on",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShysAVUVoIlDIQNG5_3BxyNz1NkWIEgGA5GhTUkA3L-wGRf-/",
+      "url_thumbnail": "https://i.pinimg.com/236x/27/9a/f6/279af6356322118d5459567b1fb048fe.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 341
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/27/9a/f6/279af6356322118d5459567b1fb048fe.jpg",
+      "resolusi": {
+        "lebar": 564,
+        "tinggi": 817
+      },
+      "rasio": 0.6903,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "mazef michel",
+        "username": "mazefmichel",
+        "url_profil": "https://www.pinterest.com/mazefmichel/",
+        "avatar": "https://i.pinimg.com/75x75_RS/24/53/f7/2453f72d990bdb719d9930c257d82874.jpg"
+      },
+      "board": {
+        "nama": "haut koenigsbourg",
+        "id": "686236130659875259",
+        "url": "https://www.pinterest.com/mazefmichel/haut-koenigsbourg/",
+        "jumlah_pin": 165
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 240,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "medieval knights castle history",
+      "pin_id": "e1_AfqPShxMvZIbEcPgu7f3dwlIEfs2g_zfgQpbjj4-UZDoLSXCuLTV",
+      "judul": "How Gatehouses Protected Medieval Castles | Castle Entrance Defenses Explained",
+      "deskripsi": "Discover how gatehouses protected medieval castles and why they were among the strongest parts of a fortress. This illustrated history infographic explains portcullises, heavy doors, murder holes, arrow slits and guarded passageways, showing how castle entrances were designed to trap, delay and weaken attackers.\n\nThis post may contain advertising. If you enjoy these history and architecture posts and would like to support the continuation of new content, please consider visiting and shopping from our Etsy store. Your support helps us create more educational historical designs, architecture guides and illustrated history content.\n\nAs siege warfare developed, castle gatehouses became more complex and heavily defended. In many high medieval castles, the entrance was protected by several layer",
+      "alt_text": "a poster with instructions on how to use medieval castles",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxMvZIbEcPgu7f3dwlIEfs2g_zfgQpbjj4-UZDoLSXCuLTV/",
+      "url_thumbnail": "https://i.pinimg.com/236x/e7/5b/df/e75bdf6eda0765abab36046506147ded.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/e7/5b/df/e75bdf6eda0765abab36046506147ded.png",
+      "resolusi": {
+        "lebar": 1024,
+        "tinggi": 1536
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "SILENT YEARS",
+        "username": "SILENTYEARSc2s",
+        "url_profil": "https://www.pinterest.com/SILENTYEARSc2s/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b1/fc/90/b1fc903355075615da954234db097d39.jpg"
+      },
+      "board": {
+        "nama": "Historic Castles & Mystic Ruins",
+        "id": "658088632990322667",
+        "url": "https://www.pinterest.com/SILENTYEARSc2s/historic-castles-mystic-ruins/",
+        "jumlah_pin": 15
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 20,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "medieval knights castle history",
+      "pin_id": "e1_AfqPShzbXP5H1OJll7tDeiqVTpZEDwZp3FuzPWGfa5HPurSVbpxe",
+      "judul": "La-clef-des-cœurs",
+      "deskripsi": "Hurstmontceaux Castle, John Chessell Buckler",
+      "alt_text": "a painting of a castle with people on the bridge",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzbXP5H1OJll7tDeiqVTpZEDwZp3FuzPWGfa5HPurSVbpxe/",
+      "url_thumbnail": "https://i.pinimg.com/236x/20/d8/e8/20d8e82a8c3b61aec597d0e4c86c560e.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 331
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/20/d8/e8/20d8e82a8c3b61aec597d0e4c86c560e.jpg",
+      "resolusi": {
+        "lebar": 640,
+        "tinggi": 900
+      },
+      "rasio": 0.7111,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Mark USA",
+        "username": "mehhoskins",
+        "url_profil": "https://www.pinterest.com/mehhoskins/",
+        "avatar": "https://i.pinimg.com/75x75_RS/cf/f9/de/cff9deb4998c9978651247d5baff3690.jpg"
+      },
+      "board": {
+        "nama": "Castle",
+        "id": "594967869461409799",
+        "url": "https://www.pinterest.com/mehhoskins/castle/",
+        "jumlah_pin": 36
+      },
+      "domain_sumber": "laclefdescoeurs.tumblr.com",
+      "url_sumber_asli": "https://laclefdescoeurs.tumblr.com/post/68095812688/hurstmontceaux-castle-john-chessell-buckler",
+      "interaksi": {
+        "simpan": 1,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "medieval knights castle history",
+      "pin_id": "e1_AfqPShxBe14IXtfZW6HKuJWuG-IWeK-T3gobMU0PeXkoi97zwWU7_w",
+      "judul": "Grand Medieval Castle Hall with Armed Knights and Tapestries",
+      "deskripsi": "Step inside the heart of a medieval fortress in this stunning interior view. A vast stone hall with soaring vaulted ceilings is illuminated by flickering torches, casting dramatic shadows on the ancient walls. Colorful heraldic tapestries hang proudly above massive wooden doors, while armored knights stand guard in solemn silence. This atmospheric scene captures the grandeur and mystery of castle life in the Middle Ages, perfect for history buffs and fantasy lovers alike.\n\n#medievalcastle #castleinterior #knights #tapestry #stonehall #vaultedceiling #historicalarchitecture #medievaltimes #fantasyart #dramaticlighting #armoredwarriors #castlelife #historylovers #gothic #epicatmosphere",
+      "alt_text": "two knights are standing in the middle of an old building",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxBe14IXtfZW6HKuJWuG-IWeK-T3gobMU0PeXkoi97zwWU7_w/",
+      "url_thumbnail": "https://i.pinimg.com/236x/98/67/bc/9867bc90f14b746ced45c5c1d67962cd.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/98/67/bc/9867bc90f14b746ced45c5c1d67962cd.jpg",
+      "resolusi": {
+        "lebar": 1080,
+        "tinggi": 1920
+      },
+      "rasio": 0.5625,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "DailyDreamPhotos",
+        "username": "serdarustunel0028",
+        "url_profil": "https://www.pinterest.com/serdarustunel0028/",
+        "avatar": "https://i.pinimg.com/75x75_RS/f9/03/9a/f9039a9f8cdaabbd6a3b7f96429b967c.jpg"
+      },
+      "board": {
+        "nama": "Medieval Castles",
+        "id": "1090363828474096255",
+        "url": "https://www.pinterest.com/serdarustunel0028/medieval-castles/",
+        "jumlah_pin": 10
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 4,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "medieval knights castle history",
+      "pin_id": "e1_AfqPShw79dWstgcWu5hEPR__Q3VEsVR7C6653GuKxlZUkX1wF6pl",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "many knights are lined up in the hallway",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShw79dWstgcWu5hEPR__Q3VEsVR7C6653GuKxlZUkX1wF6pl/",
+      "url_thumbnail": "https://i.pinimg.com/236x/18/a2/37/18a237600c203de0986e6cbf2b4346d6.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/18/a2/37/18a237600c203de0986e6cbf2b4346d6.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 1308
+      },
+      "rasio": 0.5627,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Mark Jukes",
+        "username": "markjukes9",
+        "url_profil": "https://www.pinterest.com/markjukes9/",
+        "avatar": "https://i.pinimg.com/75x75_RS/5a/16/80/5a1680468582c1781fe0ec47334664e1.jpg"
+      },
+      "board": {
+        "nama": "Architecture and Design",
+        "id": "336925684562411349",
+        "url": "https://www.pinterest.com/markjukes9/architecture-and-design/",
+        "jumlah_pin": 22896
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 180,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "medieval knights castle history",
+      "pin_id": "e1_AfqPShwZAxVAYEl80228cpUKGhVtfXhF-QmwT5APqBUaWmaIhgW1",
+      "judul": "Studio 88 Limited The Arrivall",
+      "deskripsi": "The Arrivall",
+      "alt_text": "a painting of people on horses in an old town",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwZAxVAYEl80228cpUKGhVtfXhF-QmwT5APqBUaWmaIhgW1/",
+      "url_thumbnail": "https://i.pinimg.com/236x/42/13/ba/4213ba3e9a6a84e2e7654302ce3ef5b0.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 297
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/42/13/ba/4213ba3e9a6a84e2e7654302ce3ef5b0.jpg",
+      "resolusi": {
+        "lebar": 556,
+        "tinggi": 700
+      },
+      "rasio": 0.7943,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Luke Binks",
+        "username": "luke_binks",
+        "url_profil": "https://www.pinterest.com/luke_binks/",
+        "avatar": "https://i.pinimg.com/75x75_RS/62/0c/7b/620c7b5a5c1203ceaa0bdaa51bcf4055.jpg"
+      },
+      "board": {
+        "nama": "Armour Medieval",
+        "id": "559220547419522145",
+        "url": "https://www.pinterest.com/bluesteelsword/armour-medieval/",
+        "jumlah_pin": 170
+      },
+      "domain_sumber": "studio88.co.uk",
+      "url_sumber_asli": "https://www.studio88.co.uk/acatalog/info_AR50.html",
+      "interaksi": {
+        "simpan": 2,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

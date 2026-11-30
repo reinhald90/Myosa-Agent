@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "My Neighbor Totoro",
+    "sumber": "https://www.pinterest.com/search/pins/?q=My%20Neighbor%20Totoro",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:01:52.339Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVlZNV0pIUlhoV1dHaFhVbnBHTTFVeWN6RlNhekZXVm14YVYxSnJjRkZYVm1ONFZHMVdSMVZ1Vm1wU2VsWlBWV3hvVTJWV1pISlhhM1JYVm10V05sVldVbE5YUjBwSVZXeE9WVlpGUlhoWk1WcDJaV3h3U0ZKc1RsTmlXRkV5Vm1wSmVHUXhXbkpOU0dSUFZsZG9WRmxzVWtkVlZscHhVbXRrVDFKc1JqTldWM2hMVkcxR05sWnFRbGRXYkVwTVZrUktWMk14U2xsaFJtaFhaV3RhV1ZkV1ZsWk9WazVIVTJ4V1YySklRbTlaYkdoU1RWWmFSMXBJWkdoTmExcDVWR3hhYjFZeFdrWlhhemxXWVRGd1dGUnRlRk5XVms1elZHMW9UbEpHVlhsV2ExcFRVekZSZUZkWVpFNVRSMmhaVm10V2QxSXhVbGRYYms1UFlrZDBObGRyWkVkVk1ERlhZMGhzVjAxV1NsQlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpZYUU5aVJYQldWbTF6TldGSFJYbGpNMlJYVW14YVZGWlhjekZTYXpWWlVteHdiR0V4Y0ZGWGJHTjRZVzFSZUZSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsYVZtdHNORlZzYUc5WFJtUkpVV3RPVlZaV1ZYaFZiRnBQWkVVeFYyTkdaRk5OTW1nMVZtcEdhMlF4Um5KTldFcFFWbGRvV0ZaclZrdFZWbHB5Vmxoa2JGWnNTakJaTUZwaFZERktkVkZ1YUZkV2JXaHlWMVprUjJOc1pIVlZiRlpYWld0YVRGZHJVa0pOUjFaWFZHNVNiRkpVYkhCV2JYUjNaV3haZUZkc1RsZE5hM0JJV1d0b1UxVXhaRWhWYldoV1lURlZlRmt4V2xOa1JURldUMWRvYUdWcldsZFdha1p2WWpGUmVWSnVTbWhsYTBwWldXdGFTMlZXVWxoamVrSnNWbXMxVmxaWGN6VlhSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1JURTBWREZTV21WVk9VVlJWRUpRVWtacmVsUnNVbXBPUlRWRVkwVm9WbFpZWkhoYWExSnVaVlp3VlZGdGRGQlNNVXB2VkRGU2EySlZPVVZYYlRGT1pXc3hORlJzVW5OaFJUVjBWRzE0V2xZd01UUlViWEJDVGtac1ZWcEhlR0ZTUld3MlZGWlNjazFXYTNsVlZGSmhVa1ZGZVZkc1VrNU5helZWVjFob1lWSkhjM2xYVmxKU1RVWndWV0Y2Vm1GaVZrcHlWRzV3VTA5R1VuSldiR2h0VVZRd09XWkVSWHBOVkdzeVRXcG5kMDVFWnpKT2VsVXpUMFJSY1ZJeFJrMUxibmhwV1ZkS2FVNVVSbXhhVjFFMVRrZFpkMDVFWnpKWmJVWm9XVmROTTA1cVNUQmFWMGt6VFcxUk1scEhXWGxaVjFacldWUkpOVTlIVVhkYVZFMHlUbTFGZWxscVdtMWFiVTV0VFZkVk5GcHRVWHBPVkZab1prVTFSbFl6ZHowPXxVSG80TW1SSWJISmFiRVpRVDFVNVIyRjZNV1pOYWxabVRGUkdPRTFVVFhoUFZGbDVUMFJCTUU5RVdUTk9WR00wVGtOd1NGVlZkM0ZtUkVwc1RucGthVTVxV1RCYVZFMHhXbGRHYTFreVVteE5SRmt4VGtkT2FVNVVTVEpOYWxreFdWZEdhbGx0VlRWT1IwMDBXVzFhYUUxSFdYbE5WRUY0VDFSSk1FOUVVbTFPYWtKcFdrUk9hMDF0UlhoTmFrbzRWR3RXV0daQlBUMD18Tm9uZXwxMzE5NjI4MDQ4Njc1Nzg0KkdRTCp8MjE3YjAyOTdmYTA3ZjY0MzQ1Mjc1NjZiOGI5Yjc2ODAyYWJjYmJiYTBhODQ5YjcwNzgwYTBkZmEyN2U0MWU5NXxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "My Neighbor Totoro",
+      "pin_id": "e1_AfqPShxv6hi8I2Mt3dTj23I1ijkTuJ4-f8wPJ46g_XXtJcntlftb",
+      "judul": "my neighbor totoro",
+      "deskripsi": "my neighbor totoro poster (1988)",
+      "alt_text": "a person holding an umbrella standing in the rain with a totoro behind them",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxv6hi8I2Mt3dTj23I1ijkTuJ4-f8wPJ46g_XXtJcntlftb/",
+      "url_thumbnail": "https://i.pinimg.com/236x/d1/2c/ad/d12cadc3f62500594821be0278aef5a8.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 353
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/d1/2c/ad/d12cadc3f62500594821be0278aef5a8.jpg",
+      "resolusi": {
+        "lebar": 1080,
+        "tinggi": 1618
+      },
+      "rasio": 0.6675,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "artemis ☆",
+        "username": "art3mislut",
+        "url_profil": "https://www.pinterest.com/art3mislut/",
+        "avatar": "https://i.pinimg.com/75x75_RS/1c/b3/f6/1cb3f6e2d8888946fe530f7b8b14d5f6.jpg"
+      },
+      "board": {
+        "nama": "Épingles créées par vous",
+        "id": "984881080950366216",
+        "url": "https://www.pinterest.com/art3mislut/_quick_creates/",
+        "jumlah_pin": 16
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 488,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "My Neighbor Totoro",
+      "pin_id": "e1_AfqPShwYYGwj8oboyo_USs0tXim38n5Y9LAChohPmAgIj64hN80A",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a person holding an umbrella standing in the rain with a totoro behind them",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwYYGwj8oboyo_USs0tXim38n5Y9LAChohPmAgIj64hN80A/",
+      "url_thumbnail": "https://i.pinimg.com/236x/25/fd/f6/25fdf6afd91143e81eb5af4d0429071e.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 132
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/25/fd/f6/25fdf6afd91143e81eb5af4d0429071e.jpg",
+      "resolusi": {
+        "lebar": 1472,
+        "tinggi": 828
+      },
+      "rasio": 1.7778,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "winwin ₍ •́ - ก̀ ₎",
+        "username": "lilwinwinnie",
+        "url_profil": "https://www.pinterest.com/lilwinwinnie/",
+        "avatar": "https://i.pinimg.com/75x75_RS/bb/48/ef/bb48efaf6707a725bfbcd64bc85fd0d4.jpg"
+      },
+      "board": {
+        "nama": "wallpaper",
+        "id": "702772785542629475",
+        "url": "https://www.pinterest.com/lilwinwinnie/wallpaper/",
+        "jumlah_pin": 19
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 92,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "My Neighbor Totoro",
+      "pin_id": "e1_AfqPShw0uVyYJI3ye53GsFY68Yg1ZW83SNNBl-akcrziYBQJa69Tfw",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a girl is standing under an umbrella in the rain with a totoro behind her",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShw0uVyYJI3ye53GsFY68Yg1ZW83SNNBl-akcrziYBQJa69Tfw/",
+      "url_thumbnail": "https://i.pinimg.com/236x/8b/2e/ee/8b2eee193e5ed9d6d01630c511a42d47.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/8b/2e/ee/8b2eee193e5ed9d6d01630c511a42d47.jpg",
+      "resolusi": {
+        "lebar": 1152,
+        "tinggi": 2048
+      },
+      "rasio": 0.5625,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "S R",
+        "username": "s21106rs2",
+        "url_profil": "https://www.pinterest.com/s21106rs2/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "クイック保存",
+        "id": "1107181958332140389",
+        "url": "https://www.pinterest.com/s21106rs2/_quick_saves/",
+        "jumlah_pin": 1164
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 509,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "My Neighbor Totoro",
+      "pin_id": "e1_AfqPShx_xD2BQNB0E5vMPPzc2dlj1MCOZMBOu-UCiEcXu5ytmWkS",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "Totoro Avatar, Gibli Dp, Studio Ghibli Avatar, My Neighbour Totoro Pfp, Ghibli Profile Pic, Japanese Dp, Gibli Pfp, Anime Gibli, Profile Picture Ghibli",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShx_xD2BQNB0E5vMPPzc2dlj1MCOZMBOu-UCiEcXu5ytmWkS/",
+      "url_thumbnail": "https://i.pinimg.com/236x/44/31/d9/4431d9d48c13d657baea6c4607131080.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/44/31/d9/4431d9d48c13d657baea6c4607131080.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 736
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "🌸kitty🌸",
+        "username": "kimikaya200",
+        "url_profil": "https://www.pinterest.com/kimikaya200/",
+        "avatar": "https://i.pinimg.com/75x75_RS/9a/31/a5/9a31a548b29e5861412dac44fca95ebf.jpg"
+      },
+      "board": {
+        "nama": "photo de profil",
+        "id": "908038412309459621",
+        "url": "https://www.pinterest.com/kimikaya200/photo-de-profil/",
+        "jumlah_pin": 781
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 12,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

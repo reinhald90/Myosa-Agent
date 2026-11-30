@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "kata_kunci": "roman empire ancient rome",
+    "sumber": "https://www.pinterest.com/search/pins/?q=roman%20empire%20ancient%20rome",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:03:22.252Z",
+    "filter_media": "foto",
+    "batas_limit": 8,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 8,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVlZOVll4U2xWUmFsSlhVak5TVkZWdE1WZFNhelZYVm14YVdGTkZTbEJYVm1ONFlUQXdlRlZ1U2xaaVJYQnpXVlJPVTJWV1pISlhhM1JYVm10V05sVldVbE5XVmxsNlVXdDBZVll6VFRGVmJGcFBWbFpPY2s5WGFHbFNWbXQzVm10amVHUXhaSEpOVlZwT1ZrWndWMWxzYUVOWlZteFlaVWhLVGxadFVqQlpNRnBoVkRGS2RHVklhRlpXZWtJMFZrY3hWMlJHVm5WU2JGWnBWa1ZhVlZkWGRGWk5WMDVYVkc1U1RsWnJTbFJWYWtwUFRteFplV1ZHVGxSTmExcFlXVEJvUjFaV1pFbFJhemxYWVRGYWFGa3dXbE5XYkZaeVUyczFVMVpGU1RGV2FrWnZZakZSZVZadVRtcFNlbXhaV1ZSR1MxUXhVbFpXVkZaWFZtdGFNRmxWVlRWVk1VcHlZMGhhVjFKc1NsQlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpVUmxkV2JFcFdWVzF6TlZVeFNsZFhWRUpYVWpOb1ZGWlhNVmRqYXpGWlVtMUdUazFzU2xGV1YzUmhVakExYzFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsWVlrWnNORlpzYUc5WFIwcElWV3hPVldKR2NETldNRnBMVjFad1NGSnNaRk5oTVZreFZtdGtOR0V4YkZoU2ExcE9WbXhhV1Zsc2FGTmhSbXh6Vm01S1RsWnRVakJaTUdSSFlVVXhXVkZzYkZkaVJrcElWa2Q0UzFJeFduRldiRlpYVFRCS01sZFdXbUZrTVZwWFUyeHNZVkl3V2xSVmJGcDNaVlphUjFwSVpHaGlWbHBYVkd4b1IyRkhWbkpYYlVaVlZqTm9URmxxUm10a1IwNUlZMFUxVGxKSGVFZFdNblJyWXpGUmVGTnJhRnBOTW1oWldXdGFTMUpHYkZaV1ZGWlVVbXMxV2xsVldrTldSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1JsWTJWR3hTVW1WRk1WVldWRUpPWld0ck1GUlZVbEpOUlRFMVkwVm9WbFpZWkhoYWEyUktUV3MwZVZkVVNscFdNRFZ4VkZSS1YyRkZPVWhVVkZKaFVrVlZNVlF3VW1GaVZURllWRzB4VDFZd1ZYcFVha3BHVGtVMGVWTllhR0ZoYkhCd1ZGY3hWbVZzYkZWWFZGSlBZbFZyZWxSdWNGWmtNRFZ4VkZob1lWWkZWWGxVTUdSR1pXeHdWV0pIZEU5V1JrcHlWMWR3WVU5R1VuSldiR2h0VVZRd09XWkVSVEZOZWxVd1RWUkZNVTVFVFhsUFJFRXdUa1JOY1ZJeFJrMUxibmh0V2tSck5WcEhUbXhaZWxKdFRrUm5NbGxxUm1wUFIxSnNUMGRKTkU1NlJYcFpWRTVwVFVSTk5FNVhTWGhPZWtrd1RtcG5OVTVVVFRCT1ZHTXpXbXBqTlU1NlkzcE5WRnBwV2xSV2FVNTZiRzFOVkdzd1prVTFSbFl6ZHowPXxVSG81UldGSWFHMVRNRlkxWW5wV1lVMUVNV1pOYWxabVRGUkdPRTFVVlhwT1ZGRjRUVlJWTUUxNlNUUk5SRkV3VFhsd1NGVlZkM0ZtUkVFelRVZFNiVTlVYUdoT1ZFVXhXVmRWTVUxVVJtbE9SMUY0VGtSWmVrOVhWVE5PVkdjd1QwZFJNazVIVG1sT1JHc3lUVVJaZVU1NmFHdE5WRWw1VDFSWk1VMVhTVFZPYWtWNldtMVNiVmxVWTNkT2FrNDRWR3RXV0daQlBUMD18Tm9uZXwxNTM1NDExNTQzMjgwNDQzKkdRTCp8NGEyYWM2NmQ2YjAyOTFjMmEwNDcwNTllYmUyMWFiMGE3Y2JjNjc4YWI2YzMzNzI0YjBkNDg5YjBiZGQ0ZGZjOXxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "roman empire ancient rome",
+      "pin_id": "e1_AfqPShytIzaC99b7SwFDaBNcMvE71kIZ3Z0jMP5CYSXAyneg1ddk",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an image of a roman city scene with people",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShytIzaC99b7SwFDaBNcMvE71kIZ3Z0jMP5CYSXAyneg1ddk/",
+      "url_thumbnail": "https://i.pinimg.com/236x/13/c0/74/13c074c11b9202acc6fb30551fd8ced3.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 157
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/13/c0/74/13c074c11b9202acc6fb30551fd8ced3.jpg",
+      "resolusi": {
+        "lebar": 735,
+        "tinggi": 490
+      },
+      "rasio": 1.5,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Serjio Lopes Calderon",
+        "username": "serjiolopescalderon",
+        "url_profil": "https://www.pinterest.com/serjiolopescalderon/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Pines creados por ti",
+        "id": "937874759839702958",
+        "url": "https://www.pinterest.com/serjiolopescalderon/_quick_creates/",
+        "jumlah_pin": 10
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 5,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "roman empire ancient rome",
+      "pin_id": "e1_AfqPShzIlGNXtuiDeiN_7uo3e1Gco7pH_IBFm-UEsZzdco-kZRp_",
+      "judul": "Roman Empire",
+      "deskripsi": "The Roman Empire was the post-Republican period of ancient Rome, consisting of large territorial holdings around the Mediterranean sea in Europe, North Africa and West Asia ruled by emperors. From the accession of Caesar Augustus to the military anarchy of the third century, it was a principate with Italy as metropole of the provinces and its city of Rome as sole capital (27 BC – 286 AD).",
+      "alt_text": "an image of a painting of people in ancient dress and men with spears on their heads",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzIlGNXtuiDeiN_7uo3e1Gco7pH_IBFm-UEsZzdco-kZRp_/",
+      "url_thumbnail": "https://i.pinimg.com/236x/ca/9c/4e/ca9c4e3234ae4df387b9e9cc71bc9ab1.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 147
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/ca/9c/4e/ca9c4e3234ae4df387b9e9cc71bc9ab1.jpg",
+      "resolusi": {
+        "lebar": 2000,
+        "tinggi": 1250
+      },
+      "rasio": 1.6,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "History of Empires",
+        "username": "empires_history",
+        "url_profil": "https://www.pinterest.com/empires_history/",
+        "avatar": "https://i.pinimg.com/75x75_RS/2f/7a/3a/2f7a3a7b60d1a611ca13c06437d709dc.jpg"
+      },
+      "board": {
+        "nama": "Roman Empire",
+        "id": "697917342193880421",
+        "url": "https://www.pinterest.com/empires_history/roman-empire/",
+        "jumlah_pin": 4
+      },
+      "domain_sumber": "history-of-empires.blogspot.com",
+      "url_sumber_asli": "https://history-of-empires.blogspot.com/p/roman-empire.html",
+      "interaksi": {
+        "simpan": 1,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "roman empire ancient rome",
+      "pin_id": "e1_AfqPShxsjKh1KUfzK1G9J6nUtH1RZazp1jqZ2QAhX9XFiVh_a380",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an oil painting of roman ruins and people",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxsjKh1KUfzK1G9J6nUtH1RZazp1jqZ2QAhX9XFiVh_a380/",
+      "url_thumbnail": "https://i.pinimg.com/236x/c9/e4/bf/c9e4bf008d90df95ba513510b57b00e0.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 172
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/c9/e4/bf/c9e4bf008d90df95ba513510b57b00e0.jpg",
+      "resolusi": {
+        "lebar": 959,
+        "tinggi": 700
+      },
+      "rasio": 1.37,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "cadabrax",
+        "username": "cadabrax",
+        "url_profil": "https://www.pinterest.com/cadabrax/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b3/37/e4/b337e4728f134143c1020892f459b7fa.jpg"
+      },
+      "board": {
+        "nama": "(classic-ART)",
+        "id": "627900441737782709",
+        "url": "https://www.pinterest.com/cadabrax/classic-art/",
+        "jumlah_pin": 221
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 127,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "roman empire ancient rome",
+      "pin_id": "e1_AfqPShz6NbNcdZmKJPap0dOHur05ECKwdqBNXiQvUgPcQFMW2Bbv",
+      "judul": "The Rise And Fall Of Ancient Rome, A Nutshell History Of Rome",
+      "deskripsi": "Mark Antony's Oration -- Collection of Royal Shakespeare Company",
+      "alt_text": "a painting of a man standing in front of a group of people",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz6NbNcdZmKJPap0dOHur05ECKwdqBNXiQvUgPcQFMW2Bbv/",
+      "url_thumbnail": "https://i.pinimg.com/236x/10/d4/09/10d409f194f9565b51e6065ab95cd959.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 156
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/10/d4/09/10d409f194f9565b51e6065ab95cd959.jpg",
+      "resolusi": {
+        "lebar": 944,
+        "tinggi": 625
+      },
+      "rasio": 1.5104,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Fred Langendorff",
+        "username": "flangendorff",
+        "url_profil": "https://www.pinterest.com/flangendorff/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Beeldhouwwerk",
+        "id": "730005489538288840",
+        "url": "https://www.pinterest.com/flangendorff/beeldhouwwerk/",
+        "jumlah_pin": 117
+      },
+      "domain_sumber": "thegeographicalcure.com",
+      "url_sumber_asli": "https://www.thegeographicalcure.com/post/rise-and-fall-of-rome",
+      "interaksi": {
+        "simpan": 10,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "roman empire ancient rome",
+      "pin_id": "e1_AfqPShzX2M1hIa4KBpbJtyqY-YmoBTXYAWFKzDep7EIG34tsBZ_S6Q",
+      "judul": "Roman Civilization | Ancient Rome History & Achievements",
+      "deskripsi": "Explore the fascinating history of Roman Civilization, one of the most powerful civilizations of the ancient world. Learn about the Roman Kingdom, Republic and Empire, government, society, Roman law, engineering, roads, aqueducts, architecture, literature, important emperors, military expansion, daily life and the lasting legacy of Rome.",
+      "alt_text": "the roman civilization info sheet is shown in red, white and blue colors with an image of",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzX2M1hIa4KBpbJtyqY-YmoBTXYAWFKzDep7EIG34tsBZ_S6Q/",
+      "url_thumbnail": "https://i.pinimg.com/236x/cb/1c/3d/cb1c3d15843265761f7c6aceaa55e482.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/cb/1c/3d/cb1c3d15843265761f7c6aceaa55e482.png",
+      "resolusi": {
+        "lebar": 1024,
+        "tinggi": 1536
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Itihas shiksha",
+        "username": "itihasshiksha",
+        "url_profil": "https://www.pinterest.com/itihasshiksha/",
+        "avatar": "https://i.pinimg.com/75x75_RS/d0/a0/17/d0a01707150ef9a709d8f1cf2c800810.jpg"
+      },
+      "board": {
+        "nama": "Ancient and Mediaeval World",
+        "id": "1085860228846998398",
+        "url": "https://www.pinterest.com/itihasshiksha/ancient-and-mediaeval-world/",
+        "jumlah_pin": 45
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 18,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "roman empire ancient rome",
+      "pin_id": "e1_AfqPShzHPDN1X-u28_H2idZrt4HfQlMwnRwSpvqWuJsl1l9RZdjv",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an image of a crowd in front of a building that has columns and people around it",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzHPDN1X-u28_H2idZrt4HfQlMwnRwSpvqWuJsl1l9RZdjv/",
+      "url_thumbnail": "https://i.pinimg.com/236x/64/e5/ab/64e5abde5af55b7442f4af5032bd9f9c.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 272
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/64/e5/ab/64e5abde5af55b7442f4af5032bd9f9c.jpg",
+      "resolusi": {
+        "lebar": 830,
+        "tinggi": 960
+      },
+      "rasio": 0.8646,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Tim Zwaan",
+        "username": "tim7404",
+        "url_profil": "https://www.pinterest.com/tim7404/",
+        "avatar": "https://i.pinimg.com/75x75_RS/52/4e/61/524e61d57fd394cb177cf94f7a4eaae1.jpg"
+      },
+      "board": {
+        "nama": "Rome",
+        "id": "371617475441734743",
+        "url": "https://www.pinterest.com/tim7404/rome/",
+        "jumlah_pin": 683
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 40,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "roman empire ancient rome",
+      "pin_id": "e1_AfqPShyQ--RtfqOZRs19J4y4FxxQNFmeS4yhWnpzvIcfwqCXhTKQ",
+      "judul": "End Of An Era - The Fall Of The Western Roman Empire - About History",
+      "deskripsi": "End of an Era - The Fall of The Western Roman Empire - About History",
+      "alt_text": "an image of a painting that looks like it is in the middle of a fire",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyQ--RtfqOZRs19J4y4FxxQNFmeS4yhWnpzvIcfwqCXhTKQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/0d/4c/5c/0d4c5c014d5eb6df74f3f312cbbf76b2.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 147
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/0d/4c/5c/0d4c5c014d5eb6df74f3f312cbbf76b2.jpg",
+      "resolusi": {
+        "lebar": 1080,
+        "tinggi": 675
+      },
+      "rasio": 1.6,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Debby Zigenis-Lowery",
+        "username": "debbyzig",
+        "url_profil": "https://www.pinterest.com/debbyzig/",
+        "avatar": "https://i.pinimg.com/75x75_RS/37/bd/3a/37bd3a1bbb50522e34da543016f5b117.jpg"
+      },
+      "board": {
+        "nama": "A.D. 1 thru 200's",
+        "id": "131308214074583937",
+        "url": "https://www.pinterest.com/debbyzig/ad-1-thru-200s/",
+        "jumlah_pin": 1065
+      },
+      "domain_sumber": "about-history.com",
+      "url_sumber_asli": "https://about-history.com/end-of-an-era-the-fall-of-the-western-roman-empire/",
+      "interaksi": {
+        "simpan": 99,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "roman empire ancient rome",
+      "pin_id": "e1_AfqPShy9OaByJd7YG77kj4UP967tynasBlfWEkXyHN_TatwznFKq",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "three people standing in front of an ancient city",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShy9OaByJd7YG77kj4UP967tynasBlfWEkXyHN_TatwznFKq/",
+      "url_thumbnail": "https://i.pinimg.com/236x/5b/30/e0/5b30e01719ffb573a56148a67cfbd4aa.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 312
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/5b/30/e0/5b30e01719ffb573a56148a67cfbd4aa.jpg",
+      "resolusi": {
+        "lebar": 755,
+        "tinggi": 1001
+      },
+      "rasio": 0.7542,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Laura",
+        "username": "baseball64fan64",
+        "url_profil": "https://www.pinterest.com/baseball64fan64/",
+        "avatar": "https://i.pinimg.com/75x75_RS/91/3a/ee/913aee380b468cc272137e54adacd31e.jpg"
+      },
+      "board": {
+        "nama": "Concept art",
+        "id": "510243901471588498",
+        "url": "https://www.pinterest.com/baseball64fan64/concept-art/",
+        "jumlah_pin": 318
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 328,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Death Note anime",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Death%20Note%20anime",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:02:19.912Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZWZHpNVll4U1hwVVdHUlhVbnBHTTFaSGMzaFNhekZYVm0xR1RrMXVhRkJYYkdONFZHMVdjMVZzV2xaaVdFSnpWV3hvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVjBWNVZXeGtZVll6YUhwWk1XUkdaVzFLUms1WGFHbFdWRVV4Vm1wS05GVXhWWGxUYTFwT1ZrWndVMVl3WkRSaFJsWnhVVzVPVDFac1JqTlhhMVUxWVVaS1ZXSkdXbGROVmtwTVZrZDRTMUpyTVZWV2JHaFhZbFpLVVZkV1ZsWk9WbVJIV2taV1UyRjZiRmhVVmxwM1pHeGFSMWt6YUZoaVZrWXpWRlpvUjFsV1NYbGxSMmhXWVd0S1YxcFhlR3RXVms1eVQxZHNWMkpyU2xkWFZsWnJUVVprZEZadVNrOVhSWEJXV1d4b1EyTldVbGhqZWxaWFZtMVNWbFp0Y3pGaVIwVjRZMFJDVjAxdVVuWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNWbFpZYUZkV01Ga3lWbGR6TldGSFJqWlJhazVYVW14d1ZGbHRNVmRXYXpGVlYyeHdiR0Y2VmxCV1YzUnJWREExUjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsVlRXeGFlVlZ0Y0ZkV1ZURlhVMjVHWVZKRlJYaFdiRnBYWkVkU1JrOVhlR2xTVmxrd1ZtdFNRMkV4VFhsU1dHUlBWMFpLV0ZZd1pGTlZSbHB5VmxSR2FrMVdTbGxaTUZaTFZHMUdObEZxVmxkV2VrSTBWMVphUzFKdFNrVlZiRlpPVm10d01WZHJVa2RrTVZwWFZHeFdVMkY2VmxSVmJUVkRaV3hhUjFremFGVmhla1pYVkd4YWIxWkdXa1pqUjJoV1lUSlNVRlJyV2xOa1IwNUpWRzFvVTFaR1dqUldiWGhUVmpGV1IxTnJXazVUU0VKV1ZtMTRTMlZXVWxaV1ZFWlhWbTEzTWxadGN6VldSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU5U1JWVXhWREJTV21Wck5VVlNWRkpPWVdzd2VsUnVjRUpOTURGVVkwVm9WbFpZWkhoYWExSktUbFp3U0ZWdE1VNWxhMFY0VkZjeFRrMHhjRmhXYlhCT1VqRkdObGRYTVZwa01EbFlWVzFzVG1Wck1IZFViWEJXWkRBeFNGTllhRnBsYTBVeFYyeFNWbVZzYkZoVVZFcFFVakZyZDFSclpFcGxSVGxGV1hwR1QxWkdhekZVYkZKellXczVSVmRZY0U1aGJVMHhWREZTWVU5R1VuSldiR2h0VVZRd09XWkVVWGhQVkdjeVRYcFJlRTlFU1hwT2VtTjNUbnBGY1ZJeFJrMUxibmhvVFZSTmVGcEViR2hOUjFWNFRqSk5NazVVWTNoT1YxVXhUakpKTUU1RVJYaE9lbEUwVGxSRk1WbFhSWGhPZW1jMFRVUk5OVnBFVG0xUFYwa3hXV3ByTkU1VVZUQk5hazVyVG5wbmQwNUVVWHBQVjAwMVprVTFSbFl6ZHowPXxVSG80TTFaV1JqSlVWbWcxWTBSTk1sUlVNV1pOYWxabVRGUkdPRTVFUlRWUFJGbDZUa1JGTkUxcVRUTk9la0V6VFZOd1NGVlZkM0ZtUkdzeFRXMU5lazlVWjNoYVIwVjNUVVJWZUU5WFVtdFpla2w2VFZkT2JVNHlWVEZOVkVKcFRVZFZlbGxxV210WmFrVTFUV3BPYWxsdFZYbE9SRTE1V2tSQ2FrNUVTbXBPTWxwcFRqSkZkMDV0VFhkTlJFNDRWR3RXV0daQlBUMD18Tm9uZXw0MTk4NjM0MTgyMzc3MDcxKkdRTCp8MzcxMDNmMTYzOTEwZGY0NTdiNWU0NzMwZjI0MTU3M2YxZGIzZTA4OWFkMGM2OTk4ODViY2EzNjMzOGJmNzNjZHxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Death Note anime",
+      "pin_id": "e1_AfqPShy_9NoCdA8fjiGv18mql06yh4CJeE5IPo3Dp8kLy4ugZulP",
+      "judul": "Death Note Posters",
+      "deskripsi": "I apologize for that mistake. Here’s the corrected version with only one separation:\n\nDM FOR PROMO  \n\n---  \n\nDeath Note, anime, psychological thriller, manga, Light Yagami, Kira, L, supernatural, cat-and-mouse game, morality, justice, dark themes, crime, detective, character development, suspense, anime series, Shinigami, notebook, mind games, adaptation, iconic moments, critical acclaim, complex narrative, psychological manipulation, poster, art, fanart, illustration, graphic design, anime art, digital art, wall art, visual art, prints, artwork, aesthetic, decor, anime poster, anime fanart, collectible art, art style, artistic expression  ",
+      "alt_text": "I apologize for that mistake. Here’s the corrected version with only one separation:\n\nDM FOR PROMO  \n\n---  \n\nDeath Note, anime, psychological thriller, manga, Light Yagami, Kira, L, supernatural, cat-and-mouse game, morality, justice, dark themes, crime, detective, character development, suspense, anime series, Shinigami, notebook, mind games, adaptation, iconic moments, critical acclaim, complex narrative, psychological manipulation, poster, art, fanart, illustration, graphic design, anime art, digital art, wall art, visual art, prints, artwork, aesthetic, decor, anime poster, anime fanart, collectible art, art style, artistic expression Ryuk Transparent Background, Dethe Not, Ryuk X Apple, Shinigami Apple, Ryuk And Apple, L Lawliet Logo, L Lawliet Poster, Ryuk With Apple, L Vs Light",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShy_9NoCdA8fjiGv18mql06yh4CJeE5IPo3Dp8kLy4ugZulP/",
+      "url_thumbnail": "https://i.pinimg.com/236x/d3/5c/d0/d35cd006dc40fbb60ecf656d01d88992.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/d3/5c/d0/d35cd006dc40fbb60ecf656d01d88992.jpg",
+      "resolusi": {
+        "lebar": 800,
+        "tinggi": 1200
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Dystopia Prints",
+        "username": "dystopiaprints",
+        "url_profil": "https://www.pinterest.com/dystopiaprints/",
+        "avatar": "https://i.pinimg.com/75x75_RS/e1/7c/7c/e17c7c2ffc42cd9352fbda63f6f71488.jpg"
+      },
+      "board": {
+        "nama": "Death Note",
+        "id": "934989641328792682",
+        "url": "https://www.pinterest.com/dystopiaprints/death-note/",
+        "jumlah_pin": 23
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 649,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Death Note anime",
+      "pin_id": "e1_AfqPShxstxCGqi3k708H4fOs9D67vrsGqdZas6dm_UaZTavSFrYQ",
+      "judul": "trio death note",
+      "deskripsi": " ",
+      "alt_text": "four paneled artwork depicting the faces of two women and one man with long hair",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxstxCGqi3k708H4fOs9D67vrsGqdZas6dm_UaZTavSFrYQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/23/3f/f0/233ff0998f642df9dc78e2f689b5362a.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/23/3f/f0/233ff0998f642df9dc78e2f689b5362a.png",
+      "resolusi": {
+        "lebar": 1920,
+        "tinggi": 3413
+      },
+      "rasio": 0.5626,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "káehl",
+        "username": "ilcfrs",
+        "url_profil": "https://www.pinterest.com/ilcfrs/",
+        "avatar": "https://i.pinimg.com/75x75_RS/95/ac/e2/95ace2c5fe769fe5cffcc6c4471f4f4c.jpg"
+      },
+      "board": {
+        "nama": "Pin buatan Anda",
+        "id": "907193987378994674",
+        "url": "https://www.pinterest.com/fbrnkktsu/_quick_creates/",
+        "jumlah_pin": 163
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 224,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Death Note anime",
+      "pin_id": "e1_AfqPShyPJsQOgaLzsTYGj7Qc-uiKrJQsloLGXDt02D6X6IK8kirWqA",
+      "judul": "death note 🤤🤤🤤",
+      "deskripsi": " ",
+      "alt_text": "two anime characters one is holding an apple and the other is wearing a suit with red eyes",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyPJsQOgaLzsTYGj7Qc-uiKrJQsloLGXDt02D6X6IK8kirWqA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/fc/86/37/fc8637c68739f4f8d84e27b7cb6f64eb.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 336
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/fc/86/37/fc8637c68739f4f8d84e27b7cb6f64eb.jpg",
+      "resolusi": {
+        "lebar": 693,
+        "tinggi": 987
+      },
+      "rasio": 0.7021,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "i am not mark zuckerburg",
+        "username": "droolva",
+        "url_profil": "https://www.pinterest.com/droolva/",
+        "avatar": "https://i.pinimg.com/75x75_RS/55/cb/13/55cb13cfd83fb3092a49d5ef2420a45b.jpg"
+      },
+      "board": {
+        "nama": "Pins by you",
+        "id": "1142577436654546970",
+        "url": "https://www.pinterest.com/droolva/_quick_creates/",
+        "jumlah_pin": 91
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 16,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Death Note anime",
+      "pin_id": "e1_AfqPShzkCiNEJozw10fmSSGsyrOCxoHtFHpyHj1Tam_xG_0fY3ojhQ",
+      "judul": "21 Death Note memes for the true fans who wish they had a Shinigami following them around",
+      "deskripsi": " ",
+      "alt_text": "an anime scene with two men in black and white outfits",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzkCiNEJozw10fmSSGsyrOCxoHtFHpyHj1Tam_xG_0fY3ojhQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/f0/0f/6c/f00f6cf2819aa4ac48f26273a5e42833.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 233
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/f0/0f/6c/f00f6cf2819aa4ac48f26273a5e42833.jpg",
+      "resolusi": {
+        "lebar": 800,
+        "tinggi": 790
+      },
+      "rasio": 1.0127,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Pinterest Preview cheezburger_com",
+        "username": "preview_cheezburger_com",
+        "url_profil": "https://www.pinterest.com/preview_cheezburger_com/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Inspo",
+        "id": "872009615290186054",
+        "url": "https://www.pinterest.com/preview_cheezburger_com/_inspo/",
+        "jumlah_pin": 2248578
+      },
+      "domain_sumber": "cheezburger.com",
+      "url_sumber_asli": "https://cheezburger.com/46968581/21-death-note-memes-for-the-true-fans-who-wish-they-had-a-shinigami-following-them-around",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

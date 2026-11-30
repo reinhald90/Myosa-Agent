@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "kata_kunci": "studio ghibli anime art",
+    "sumber": "https://www.pinterest.com/search/pins/?q=studio%20ghibli%20anime%20art",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:36:04.332Z",
+    "filter_media": "foto",
+    "batas_limit": 8,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 8,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVmFRMVV4U25KWFZFWlhVak5vVkZaSGMzaFdhekZXVm0xb1RrMHdTbEZXYlhSWFl6QTFjMVZ1Vm1wU2JrSlBWbXhvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVjBwWlVXNXNWV0V4VlhoVmJGcFBWbFpLY2s1V1RsTmhNV3cyVm10a2QxTXhTbkpOU0dSUVZsZG9XRll3YUVOVlJsWnhVVzVLYTAxV1NuaFZNblF3WVVaS1ZXSkdXbHBXVjFFd1YxWmFZVkpzU2xsYVJtaHBVakZLVVZkV1pIcE9WbVJIVm14c1lWSlViRlJVVldSNlpVWlplRnBJWkdwTmEzQkhWR3hhYjFaR1drWmpSVGxhVm5wR1QxcFhlR3RYUlRGV1QxZHNWMVpGV2xwV1Z6QjRaREZTYzFkcldsZFhSMmhXV1d0YVMxVkdiRmRYYms1WVVteEtWbFV5Y3pWVk1VbDNUa1JDVjFJemFIWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpVVmxOV2JGcGFXV3RWTlZZeFNsVlJhbEpYVW14YVZGa3lNVmRqYXpWWFZteFNXRk5GU2xGWGJHUTBZMjFXUjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsYVZqQmFlVlZzYUc5WFIwcFpVVzVzVlZac1ZURlZNRnBoVmxaU2RGSnNaRk5XV0VJMFZtcEpkMlZHV25KTlNHUlFWbGRvV0Zsc1pHOVZSbFp5Vm14YWJGSnNTbGxaTUdoTFlUQXhSVlpzYkZkaVIyaDJWbFZhWVZKc1NuRldiR2hwVWpGS1RGZHNWbFpsUm1SSFZHNVNhMUp1UWxoVmJUVkRaREZaZUZwSVpHcE5hMXBZV1RCYWIxWnRTbGhsUmtaWFlXdGFWMVJWV2xOV01YQkdXa2RzVTJKWVkzbFdiWGh2WXpGU2MxZHJhR2hUUmtwV1dXMDFRMUV4VWxobFNFNXJVbXMxTUZscldrTldSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1IyTjNWRmR3Vm1Wck5WVlJWRlpPWld4V05WUlljR3BOYXpWVVkwVm9WbFpZWkhoYWEyUktUVlp3UlZGdGFFNVdNVnB3VjJ4a1lXRnNiRlZSYlRGUFVrVXdkMVJZY0VaTlZURTJZVWRvWVdGclZqWlhiRkpIWVVVMWNWZFVRazVoYTJ3MlYyMXdUMkZGTVhGYWVrcGFUV3R3Y0ZSVlVsSk5WVFZJVm0weFlWSkhlSFJVYkZKT1pEQXhXRlZ0ZUZwaVZURXpWRmN4UzA5R1VuSldiR2h0VVZRd09XWkVSVFJPUkVreFRYcFZkMDlVVFRGTmFrMHpUbXBWY1ZJeFJrMUxibmN5VFcxR2JWbHRSWGxPYWtFMFRVUkNhVTE2WjNsWmJWcHRUbnByTkUxVVZUQlpWRkUxV2xSamVVNUhTVEZOZWxFd1RWUnNhVnBYVFRWUFJGSnRXbXBGTVU1WFNYcE9WRVpvVFVSa2FrMXFUVEpOUjFKb1prVTFSbFl6ZHowPXxVSG81ZWsxVlZrVlhWazV0VlZSV2NGbDZNV1pOYWxabVRGUkdPRTFVWnpCTmFsVjZUbFJCTlUxNlZYbE5lbU15VGxOd1NGVlZkM0ZtUjFGNVRtMU5lRTR5VG14T2FrMHdXbTFWTkZwVVRtbFBWMDVxVFhwUmVscFVhekJPZWtGM1dtcFNiVmw2UlRSWmVrSnJUMFJqZVZwVVVUTk5ha3BvV1dwRk5WbFhXbWhhYlZWM1dsUktiVmxxUm10T1YwbzRWR3RXV0daQlBUMD18Tm9uZXwxODQyNTM1MDkzNTIzNzY1KkdRTCp8MWEzZDRhZjRlYjk1NWUxODNjM2ZiYTMxYjFhMzY2M2M3YjI4MzNjMDU1MjNiZTE2OTRkYzMwYTAyZjU2M2YwMXxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "studio ghibli anime art",
+      "pin_id": "e1_AfqPShxatlVFSvS0FoXpCpiRjzwryJ7JXGuZzMBzgk0X0SUzUhCy",
+      "judul": "My Neighbor Totoro Lavender Field Wallpaper | Studio Ghibli Aesthetic Anime Art",
+      "deskripsi": "Save this adorable Totoro wallpaper to your Pinterest collection! Follow for more Studio Ghibli wallpapers, cozy anime aesthetics and magical Ghibli-inspired art. \n\nA heartwarming scene of Totoro and his little friends hiding beneath a traditional umbrella in a dreamy lavender field, capturing the magic of Studio Ghibli \n\n#MyNeighborTotoro #Totoro #StudioGhibli #GhibliAesthetic #TotoroWallpaper #GhibliWallpaper #AnimeWallpaper #LavenderField #CozyAesthetic #CuteAnime #AnimeAesthetic #GhibliArt #NatureWallpaper #PastelAesthetic #Meraki",
+      "alt_text": "an image of a totoro and hippo in the lavender field with an umbrella",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxatlVFSvS0FoXpCpiRjzwryJ7JXGuZzMBzgk0X0SUzUhCy/",
+      "url_thumbnail": "https://i.pinimg.com/236x/72/e4/39/72e43955ce25e73198f8d3f558fb44f6.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 413
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/72/e4/39/72e43955ce25e73198f8d3f558fb44f6.png",
+      "resolusi": {
+        "lebar": 948,
+        "tinggi": 1659
+      },
+      "rasio": 0.5714,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "meraki_97",
+        "username": "merakianjali97",
+        "url_profil": "https://www.pinterest.com/merakianjali97/",
+        "avatar": "https://i.pinimg.com/75x75_RS/ce/40/ef/ce40ef2f3ee6e9a3bd06fb5dafdf2687.jpg"
+      },
+      "board": {
+        "nama": "Ghibli Aesthetic 🍃",
+        "id": "684336174568548553",
+        "url": "https://www.pinterest.com/merakianjali97/ghibli-aesthetic/",
+        "jumlah_pin": 29
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 18,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "studio ghibli anime art",
+      "pin_id": "e1_AfqPShywWH127IfgxcIB-UxjNJMra5rw6MKDSrHF2ZrMxcZ1xrlmPQ",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an image of a totoro sitting on the ground with its eyes open and one eye",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShywWH127IfgxcIB-UxjNJMra5rw6MKDSrHF2ZrMxcZ1xrlmPQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/ff/98/b6/ff98b63c53f2c85edc4970f37b41bcaf.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 472
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/ff/98/b6/ff98b63c53f2c85edc4970f37b41bcaf.png",
+      "resolusi": {
+        "lebar": 1200,
+        "tinggi": 2400
+      },
+      "rasio": 0.5,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "｡⋆୨୧[¢нυℓα'ѕ ωαℓℓραρєя]୨୧⋆｡",
+        "username": "mttorres1204",
+        "url_profil": "https://www.pinterest.com/mttorres1204/",
+        "avatar": "https://i.pinimg.com/75x75_RS/47/7b/37/477b37b0f3d5fa052971aad5a3b158ed.jpg"
+      },
+      "board": {
+        "nama": "୨ৎsETS wALLPAPER୨ৎ",
+        "id": "1045961150897748613",
+        "url": "https://www.pinterest.com/mttorres1204/%E0%AD%A8%E0%A7%8Esets-wallpaper%E0%AD%A8%E0%A7%8E/",
+        "jumlah_pin": 60
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 5,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "studio ghibli anime art",
+      "pin_id": "e1_AfqPShwMHOqJZOZM9S-lBRThCYneuZ2HhLMIZfO4wiEsb6Hp6Uhr",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an image of totoro and other animals on top of each other",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwMHOqJZOZM9S-lBRThCYneuZ2HhLMIZfO4wiEsb6Hp6Uhr/",
+      "url_thumbnail": "https://i.pinimg.com/236x/a9/e4/7c/a9e47c97b7c41528dad001c0029e96fc.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 349
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/a9/e4/7c/a9e47c97b7c41528dad001c0029e96fc.jpg",
+      "resolusi": {
+        "lebar": 864,
+        "tinggi": 1280
+      },
+      "rasio": 0.675,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Joanne",
+        "username": "joanne_jam",
+        "url_profil": "https://www.pinterest.com/joanne_jam/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "art",
+        "id": "750130950373605483",
+        "url": "https://www.pinterest.com/joanne_jam/art/",
+        "jumlah_pin": 74
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 1450,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "studio ghibli anime art",
+      "pin_id": "e1_AfqPShxiWh7l5C6AGhsjzIAOE2TqGXwiS8iurZvLdQEAm5UMaqDd",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a painting of a cat laying in the middle of flowers and grass with its eyes closed",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxiWh7l5C6AGhsjzIAOE2TqGXwiS8iurZvLdQEAm5UMaqDd/",
+      "url_thumbnail": "https://i.pinimg.com/236x/15/ed/f3/15edf35ef2d9496c474569d82c81ed55.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/15/ed/f3/15edf35ef2d9496c474569d82c81ed55.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 1308
+      },
+      "rasio": 0.5627,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "ama jessepa",
+        "username": "ajessepa",
+        "url_profil": "https://www.pinterest.com/ajessepa/",
+        "avatar": "https://i.pinimg.com/75x75_RS/3d/df/2c/3ddf2cb42c875eace45ad4d09a6e6430.jpg"
+      },
+      "board": {
+        "nama": "Enregistrements rapides",
+        "id": "486177790963566216",
+        "url": "https://www.pinterest.com/ajessepa/_quick_saves/",
+        "jumlah_pin": 1
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 4,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "studio ghibli anime art",
+      "pin_id": "e1_AfqPShxDAhK6EDmrtCthRy7chfMQ7slDMGyQWooyCU_FIByv2SWn",
+      "judul": "Fondo de pantalla aesthetic para celular | Wallpaper HD",
+      "deskripsi": "Descarga este hermoso fondo de pantalla aesthetic para darle un toque único y especial a tu celular. Ideal para pantalla de bloqueo o inicio. Guarda este Pin para no perderlo y visita mi perfil para descubrir más diseños e inspiración diaria.\n#fondosdepantalla #wallpaper #aesthetic #fondosparacelular #artedigital",
+      "alt_text": "anime characters in front of a full moon sky with the words spirited tale written on it",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxDAhK6EDmrtCthRy7chfMQ7slDMGyQWooyCU_FIByv2SWn/",
+      "url_thumbnail": "https://i.pinimg.com/236x/ab/a2/a0/aba2a0e71f57281774af75966a4e86d7.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/ab/a2/a0/aba2a0e71f57281774af75966a4e86d7.png",
+      "resolusi": {
+        "lebar": 941,
+        "tinggi": 1672
+      },
+      "rasio": 0.5628,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Panda_° ✨🐼🎀",
+        "username": "Pand2030",
+        "url_profil": "https://www.pinterest.com/Pand2030/",
+        "avatar": "https://i.pinimg.com/75x75_RS/29/87/da/2987da0731f68e02971b3785e0f6ea25.jpg"
+      },
+      "board": {
+        "nama": "Fondos de Pantalla Aesthetic",
+        "id": "868631915570066475",
+        "url": "https://www.pinterest.com/Pand2030/fondos-de-pantalla-aesthetic/",
+        "jumlah_pin": 1
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 2,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "studio ghibli anime art",
+      "pin_id": "e1_AfqPShwP29HgwHdOKWs6mCrynpyu227ZYkxUUrBnbmzbLa-V880G",
+      "judul": "🀄",
+      "deskripsi": " ",
+      "alt_text": "a man sitting in the grass reading a book while holding a cat on his back",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwP29HgwHdOKWs6mCrynpyu227ZYkxUUrBnbmzbLa-V880G/",
+      "url_thumbnail": "https://i.pinimg.com/236x/dd/52/ac/dd52ac67c092b97e6b6921f52d83e676.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/dd/52/ac/dd52ac67c092b97e6b6921f52d83e676.jpg",
+      "resolusi": {
+        "lebar": 720,
+        "tinggi": 720
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "^^",
+        "username": "sthtivx",
+        "url_profil": "https://www.pinterest.com/sthtivx/",
+        "avatar": "https://i.pinimg.com/75x75_RS/00/5c/4c/005c4c1d6e5d6cd7ba49d887bd371be0.jpg"
+      },
+      "board": {
+        "nama": "Pins criados por você",
+        "id": "994099386437193296",
+        "url": "https://www.pinterest.com/sthtivx/_quick_creates/",
+        "jumlah_pin": 3151
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 934,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "studio ghibli anime art",
+      "pin_id": "e1_AfqPShyjrP3JlqdIH2UsygRqvTLWgcWHczq7M7GEC2SqvbTUi0Io",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a woman sitting on steps next to a black cat",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyjrP3JlqdIH2UsygRqvTLWgcWHczq7M7GEC2SqvbTUi0Io/",
+      "url_thumbnail": "https://i.pinimg.com/236x/30/0d/f1/300df157d837c6059c4c038e6b23d75a.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 466
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/30/0d/f1/300df157d837c6059c4c038e6b23d75a.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 1455
+      },
+      "rasio": 0.5058,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Clodi D.",
+        "username": "puschel1829",
+        "url_profil": "https://www.pinterest.com/puschel1829/",
+        "avatar": "https://i.pinimg.com/75x75_RS/ec/66/65/ec6665031d4c9be7622d6ae2dda44d1f.jpg"
+      },
+      "board": {
+        "nama": "Ghibli",
+        "id": "633670678759187213",
+        "url": "https://www.pinterest.com/puschel1829/ghibli/",
+        "jumlah_pin": 495
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 21,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "studio ghibli anime art",
+      "pin_id": "e1_AfqPShwka-fwdr8SV0cTyUY2OTmup8YxQF-sqedg0NUA6mNj3EeF",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "two anime characters flying through the air with their arms around each other in front of blue sky and clouds",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwka-fwdr8SV0cTyUY2OTmup8YxQF-sqedg0NUA6mNj3EeF/",
+      "url_thumbnail": "https://i.pinimg.com/236x/df/9e/d2/df9ed258eca5f6042f9e84b685b5c8a8.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/df/9e/d2/df9ed258eca5f6042f9e84b685b5c8a8.jpg",
+      "resolusi": {
+        "lebar": 1080,
+        "tinggi": 1920
+      },
+      "rasio": 0.5625,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Marvel Wallpaper",
+        "username": "marvelwallpaper1",
+        "url_profil": "https://www.pinterest.com/marvelwallpaper1/",
+        "avatar": "https://i.pinimg.com/75x75_RS/36/75/12/3675123774dcc5a6b3c9826c55350979.jpg"
+      },
+      "board": {
+        "nama": "Anime",
+        "id": "300685781311240081",
+        "url": "https://www.pinterest.com/marvelwallpaper1/anime/",
+        "jumlah_pin": 4080
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 766,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

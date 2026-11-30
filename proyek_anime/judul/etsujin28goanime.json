@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "kata_kunci": "Tetsujin 28-go anime",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Tetsujin%2028-go%20anime",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:01:04.988Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 0,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": null
+  },
+  "hasil": []
+}

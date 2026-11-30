@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Akira 1988 film",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Akira%201988%20film",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:01:47.922Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVlZNVll4U1hkTlZGSlhVa1ZLVkZadGMzaGphekZXVm0xR2JHRXdjRkJYYkdONFlXMVdWMVZZYUZaaVJYQnpWV3hvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVjBWNFUyNWFXbUpHVmpSYVJWcFhWbFpTY2s1V1RsTk5iV2cxVm1wR1lWVXhSbkpOVmxwUFZsWmFWRmxzWkRSVlJuQllaVWRHYWsxWFVqQlVWbHBQWVVkS1NWRnNiRlpOVmtwTVZsVmFZVk5IVGpaU2JGWk9WakZLVkZaSGVGWk5SMVpYVjJ4V1ZtSkZTbFJWYWtaTFpWWmFTRTFJYUZSTmExcFlXVEJhYjFZeVNsVlNiV2hhVmpOb2FGbDZSbXRXTVhCR1QxZG9UbEpHV2tkV01uQlBZakZSZVZOc1drNVNSVnBaVm0xNFMxRXhVbFpXVkZaVFZtdGFWbFp0Y3pGaVIwVjNWMWh3VjFKc1duWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpZYUZkV2JYY3lWVzE0UTFVeFNuTldhbFpYVW14YVZGbHRjM2hTYXpGVlYyMUdiR0V6UWxKV2JYUmhVakExUjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsYVZtdHdTVlpYTlVkV1YwcDFVV3M1VldKR1ZYaFdiRnBIWkVVeFYyTkZOV2hsYTBZelZtdGFZVlV4VFhsU2ExcFBWMFpLVjFZd1pEUlZSbHB4VVc1T1QySkhVbGhXVjNSUFlWWmFWVkpzV2xkTmFrWjJWakl4UjJSSFRYcGhSbWhYVFRCS1JWZFdVa2RqYlZaWFYyeHNhVkpVVmxSVmJGcDNaV3haZVdSR1RsVmhla1o1VkZaU1lWbFdTalpTYkVKaFZqTlNlVnBWV2xOV01WWjBUMWRzVTJKWWFGZFdWbHBUVkRGUmVGZFlhR2xTUmxwV1ZtdFdkMVF4VW5KV1ZGWllVbXhLTUZsVlZUVmhWMHAwWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1JWVjZWR3hTYmsxVk5YRlJWRkpQVWtVd01GUnRjSEpOUlRGVVkwVm9WbFpZWkhoYWExSnJZVlU1UlZOWWFFNWhiVTE1Vkd0U2IyRnNjRlZYYlhCUVZqQmFjbFJXVW1GaGF6RjBWRlJLVG1WclZURlhWRXBQWVRGcmVWZFlaRTlOYkVZMlYydFNUMkZXY0ZWaVIzQk9Wa1ZGTVZSWGNFZGhSVEYwVW0weFdtVnRjM2xYYlRGVFlURndjVlp0ZEU1aVZscDBWRzV3VDA5R1VuSldiR2h0VVZRd09XWkVSWGhPZWxVMFRsUlpkMDlFVVhwUFJGazFUa1JGY1ZJeFJrMUxibmhzV1cxSmQxcEVRVE5aVkZwcFdtcE5NMWw2UlhsWmFtaG9UV3BOZWxwdFJUSk9SMDE2VFhwU2ExcFVWbWxPVkdOM1dYcG5ORnBVVFRST1JGVTFXbFJvYUU5VVVUVmFSMGw0V20xYWEwMXFUbXBhUkVwcFprVTFSbFl6ZHowPXxVSG81UWs5RE9YcFBWMmh1VFc1S1lXTjZNV1pOYWxabVRGUkdPRTFVUlROT1ZHY3hUbXBCTkU1RVRUUk9hbXN3VFZOd1NGVlZkM0ZtUkVwcFQxUk9hRTFFVVROWmVrcG9XbFJaZDFsdFRYbE5WR1JxV21wbk1rMVhVVEZOVkdONlRrZEZNVnBxUVhwUFZGWnJUbnBCTVZwVVNtdGFSMWwzVGxkS2JVNUhSbTFPUkZGNlQxUk9hMDFYUlhsUFYxbzRWR3RXV0daQlBUMD18Tm9uZXwxMTc1ODU2MDg0Mzg2OTQxKkdRTCp8NGMzMDEzZDk3MWQ4OTI3Nzg3MDRiM2Y1MDM1MzdiYTk1ODY0Nzg1ZTE5OWQ5YWE2MzkyODM5OTkxOTM2ODkzYnxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Akira 1988 film",
+      "pin_id": "e1_AfqPShwjAf09Tyvql_h94_WRwNNhccP19P4aL2OT1MEwTmpDM3_U",
+      "judul": "Akira poster",
+      "deskripsi": " ",
+      "alt_text": "a man riding a red motorcycle on top of a poster",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwjAf09Tyvql_h94_WRwNNhccP19P4aL2OT1MEwTmpDM3_U/",
+      "url_thumbnail": "https://i.pinimg.com/236x/75/26/06/7526061323f0d95b1b016e9df7b87cc1.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/75/26/06/7526061323f0d95b1b016e9df7b87cc1.jpg",
+      "resolusi": {
+        "lebar": 1400,
+        "tinggi": 2100
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "menace",
+        "username": "bri_dwells_here",
+        "url_profil": "https://www.pinterest.com/bri_dwells_here/",
+        "avatar": "https://i.pinimg.com/75x75_RS/7c/85/f9/7c85f9232a0ce555ba6fc1d45445924c.jpg"
+      },
+      "board": {
+        "nama": "stuff to print",
+        "id": "746823619397718376",
+        "url": "https://www.pinterest.com/bri_dwells_here/stuff-to-print/",
+        "jumlah_pin": 123
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 577,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Akira 1988 film",
+      "pin_id": "e1_AfqPShwZ9MJD1OlGR3ZPO6nS0JT40QttoTbLCjpT-RRDFceRdBFo",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a movie poster for an animated film with a man in red suit and helmet on top of a motorcycle",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwZ9MJD1OlGR3ZPO6nS0JT40QttoTbLCjpT-RRDFceRdBFo/",
+      "url_thumbnail": "https://i.pinimg.com/236x/2a/28/3b/2a283b3a76a1f952ff7a7a9497f37eec.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 337
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/2a/28/3b/2a283b3a76a1f952ff7a7a9497f37eec.jpg",
+      "resolusi": {
+        "lebar": 1433,
+        "tinggi": 2048
+      },
+      "rasio": 0.6997,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Josh Bluemel",
+        "username": "Joogle83",
+        "url_profil": "https://www.pinterest.com/Joogle83/",
+        "avatar": "https://i.pinimg.com/75x75_RS/9b/82/31/9b8231a67f145439708f2bc69651d371.jpg"
+      },
+      "board": {
+        "nama": "Sci-Fi and Fantasy",
+        "id": "147493025235430207",
+        "url": "https://www.pinterest.com/Joogle83/sci-fi-and-fantasy/",
+        "jumlah_pin": 2125
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 36,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Akira 1988 film",
+      "pin_id": "e1_AfqPShwIY8zSCx5wUue5EdphWm6vUDraDKUDFvouO2o4ooRt8OmP",
+      "judul": "Akira",
+      "deskripsi": "#akira",
+      "alt_text": "an animated image of a person on a motorcycle in the middle of a city at night",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwIY8zSCx5wUue5EdphWm6vUDraDKUDFvouO2o4ooRt8OmP/",
+      "url_thumbnail": "https://i.pinimg.com/236x/10/5f/8d/105f8d17190487fceeec8842e80513e6.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/10/5f/8d/105f8d17190487fceeec8842e80513e6.jpg",
+      "resolusi": {
+        "lebar": 1080,
+        "tinggi": 1920
+      },
+      "rasio": 0.5625,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "bardockhub",
+        "username": "bardockhub",
+        "url_profil": "https://www.pinterest.com/bardockhub/",
+        "avatar": "https://i.pinimg.com/75x75_RS/9f/ae/cc/9faecc4d796b2cb397377c5a7e480d14.jpg"
+      },
+      "board": {
+        "nama": "Pins by you",
+        "id": "920915892492943651",
+        "url": "https://www.pinterest.com/bardockhub/_quick_creates/",
+        "jumlah_pin": 153
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 2740,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Akira 1988 film",
+      "pin_id": "e1_AfqPShwkiyCfup2GWSlniRLO6_lkNtUmSEds7lsSJTAOtAs0BuLs",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an animated image of a city at night with neon lights and buildings in the background",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwkiyCfup2GWSlniRLO6_lkNtUmSEds7lsSJTAOtAs0BuLs/",
+      "url_thumbnail": "https://i.pinimg.com/236x/3a/16/56/3a1656ec1cbfa23fa5162d2276431ef7.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 123
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/3a/16/56/3a1656ec1cbfa23fa5162d2276431ef7.png",
+      "resolusi": {
+        "lebar": 1005,
+        "tinggi": 524
+      },
+      "rasio": 1.9179,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "r W",
+        "username": "ReinaWells",
+        "url_profil": "https://www.pinterest.com/ReinaWells/",
+        "avatar": "https://i.pinimg.com/75x75_RS/82/11/b1/8211b1fdc5bcc9f40d33225a90717f69.jpg"
+      },
+      "board": {
+        "nama": "akira",
+        "id": "317363173681030511",
+        "url": "https://www.pinterest.com/ReinaWells/akira/",
+        "jumlah_pin": 47
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 5,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

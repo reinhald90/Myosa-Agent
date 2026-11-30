@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "kata_kunci": "osamu tezuka anime manga",
+    "sumber": "https://www.pinterest.com/search/pins/?q=osamu%20tezuka%20anime%20manga",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:36:01.808Z",
+    "filter_media": "foto",
+    "batas_limit": 8,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 8,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVmFRMVV4U2xWU1ZFWlhVbnBXTTFWWGN6RldhemxYVm14U1YxSnNjRkJYYkdONFlUQTFjMVZ1U2xaaVZGWnpWbXhvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVlRGWFUydFNXbFpGV2pOWk1XUkdaVzFPUjJOR1pGTk5NbWcyVm1wSmVHUXhaSEpOV0U1cVUwWktWVlpyV21GaFJteHpWbTVLYTAxWFVqQlpNR1IzVkd4YVZXSkZXbGhpYmtKWVZrY3hSMlJHYTNwYVJtaG9UV3hLYUZkc1pIcE5WVFZ6Vld4V1ZtRjZWbFJWYkdoRFpWWmFTR1JIZEZoaVZscFhWREZhVjJGV1NYbGhSa0poVmpOU1dGUnNXbEprTVhCR1drZG9UbEpIZUVkV1YzaFRVVEZTZEZadVNsTmhiSEJXV1d4U1IxVXhVbGhsU0dSVVVtMVNNRmxyV2tOV01VbDNUa2h3VjFKRlNuWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpVVmxOV2JFcGFXV3RWTldKSFJYZFdXR2hYVWtWYVZGVXljekZXYXpGVlYyMUdUazB3U2xGV1YzUnJZVEExVjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsVllrVnNNMWxVVG05V1ZscFlWV3hTV21FeGNIcFdiRnBMVjFkR1JrOVZOV2xUUlVvMlZtcEtNRlV4VFhsU2ExcFBWMFpLVkZsc1pEUlZSbFp5Vm0xR2FsWnNTakJaTUZacllWWktWVlpzV2xkV2JXaHlWbFZhUzFKc1dsbGpSbFpYVFRCS01WZHNXbFpsUmxwWFUyNVNhbEp1UWs5WmExcFhUVEZhU0dSR1RtbGhla1o2V1RCb1UxWnNaRWhWYXpsYVZqTlNXRlJ0ZUZKa01WWjBUMWRzVjFaSGVFZFdWRWw0VGtaU2RGWnVVbFppYTBwV1dXeG9RMWxXVW5KWGJrNVhWbXhhTUZwVlZUVlhSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1IyUTJWRmR3YW1Rd09WVmhNMnhRVmtVd01GUlljRkpPUlRGd1kwVm9WbFpZWkhoYWExSk9aVVU1U0ZWdGVFOU5iRlV4VkcweFMyRXdNWEZhUjNSUVZrZE5lRlF3WkZwT1JURTJXak5vV2xaRmF6QlVWM0J6WWtad1NGTnRlRnBXUlZwMFYyMXdWMkZHY0hGU2JYQlFVa1V4TkZkdGNGcE5NRFUyVjFST1QyVnJSalpYVm1SS1pERndSVkpZYUU1TmJFWTFWR3RrUzA5R1VuSldiR2h0VVZRd09XWkVSVFJOZWtrelRVUnJOVTFxYTNwUFJFMHdUMFJKY1ZJeFJrMUxibmN6V1ZSTk5VOVVSWGRhUjA1b1RYcG5lRmt5Um1sYVYxRXlUVWRLYkU1NlkzcGFWRmt6VFZSWk1VMVVhek5aZWswMVQxUk5OVTVxU1hoWmVtYzFUa1JqTTA5WFVUTk5iVWt3VDBkS2FGbHFXbXBaYWswMFprVTFSbFl6ZHowPXxVSG81TUZwWFJsQmtSRm8yVGtoR1ExbDZNV1pOYWxabVRGUkdPRTFVWjNwTmFtTjNUMVJyZVU5VVRUUk5lbEUwVFdsd1NGVlZkM0ZtUjBreFRsZEpOVTlVVVRST2VtZDZXVlJHYUZwcVJYaGFSR2Q1V2tSQ2FWbFhSVEJOYWxsNVRsUkJNbHBYU21oTmFtUnNUMFJrYWsweVVtbFpNa1Y2V1hwQk5VMVhXbXBhVkdONVRtMVJlRTE2VG1oTmFrSTRWR3RXV0daQlBUMD18Tm9uZXwxODMyNzA5OTI5MzgzNDgyKkdRTCp8NTBlMGY1MGY1ZjgxZjU3ZmU5MjQ3OGU4YmQzZjYzN2I0YmU3N2Y0ODI2ZTBlYjE5ZTY4NGE3NjBhODIyYWUyYXxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "osamu tezuka anime manga",
+      "pin_id": "e1_AfqPShwJ93zkLTW183ZdFJQuoybLRPIFfZY3oBzKmxeOGykozcyG",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an old photo of a man holding up a poster with cartoon characters on it in front of him",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwJ93zkLTW183ZdFJQuoybLRPIFfZY3oBzKmxeOGykozcyG/",
+      "url_thumbnail": "https://i.pinimg.com/236x/c2/4e/30/c24e309c3c1f21f077d1550c8d9b5b95.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 353
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/c2/4e/30/c24e309c3c1f21f077d1550c8d9b5b95.jpg",
+      "resolusi": {
+        "lebar": 427,
+        "tinggi": 640
+      },
+      "rasio": 0.6672,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "SilverHedgehogX",
+        "username": "SilverHedgehogX",
+        "url_profil": "https://www.pinterest.com/SilverHedgehogX/",
+        "avatar": "https://i.pinimg.com/75x75_RS/65/63/40/65634033ba8d31a73a66cb5adc5a1bc6.jpg"
+      },
+      "board": {
+        "nama": "T E Z U K A .",
+        "id": "308355974426113543",
+        "url": "https://www.pinterest.com/SilverHedgehogX/t-e-z-u-k-a/",
+        "jumlah_pin": 297
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 65,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "osamu tezuka anime manga",
+      "pin_id": "e1_AfqPShwBOxPbHFcO3F_TjxU-sXUbO9wF1AyDunHRxOYziaK6V8sQ",
+      "judul": "",
+      "deskripsi": "The grandfather of manga and anime!  For 40 years, Tezuka Osamu drew and wrote 10 pages of comic every day! Respect!",
+      "alt_text": "a man wearing glasses and a hat holding a toy monkey",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwBOxPbHFcO3F_TjxU-sXUbO9wF1AyDunHRxOYziaK6V8sQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/8c/32/0d/8c320dc4db9498137fc81db9c96358a2.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 314
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/8c/32/0d/8c320dc4db9498137fc81db9c96358a2.jpg",
+      "resolusi": {
+        "lebar": 300,
+        "tinggi": 400
+      },
+      "rasio": 0.75,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Preserved Dragons",
+        "username": "preserveddragons",
+        "url_profil": "https://www.pinterest.com/preserveddragons/",
+        "avatar": "https://i.pinimg.com/75x75_RS/d2/c5/3a/d2c53a3176bc27227561daece7e70381.jpg"
+      },
+      "board": {
+        "nama": "THE DRAGONS",
+        "id": "507569889192465912",
+        "url": "https://www.pinterest.com/preserveddragons/the-dragons/",
+        "jumlah_pin": 5
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 1,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "osamu tezuka anime manga",
+      "pin_id": "e1_AfqPShw6s32m6iwGLzMBRxpXFvu0sJ-6N4ifGnWtOGFGIvktnA9D",
+      "judul": "at Work｜PHOTO ALBUM｜ABOUT TEZUKA OSAMU｜TEZUKA OSAMU OFFICIAL",
+      "deskripsi": "Osamu Tezuka, Drawing Atom",
+      "alt_text": "a man sitting at a desk with headphones on writing in front of two other men",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShw6s32m6iwGLzMBRxpXFvu0sJ-6N4ifGnWtOGFGIvktnA9D/",
+      "url_thumbnail": "https://i.pinimg.com/236x/22/55/54/225554154997fb19fb851504160618d1.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 318
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/22/55/54/225554154997fb19fb851504160618d1.jpg",
+      "resolusi": {
+        "lebar": 333,
+        "tinggi": 450
+      },
+      "rasio": 0.74,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Fanta- Xyst-A",
+        "username": "FantaXystA",
+        "url_profil": "https://www.pinterest.com/FantaXystA/",
+        "avatar": "https://i.pinimg.com/75x75_RS/f9/47/9c/f9479c8b707cac7f0d42199236ca3c6f.jpg"
+      },
+      "board": {
+        "nama": "NIPPON / 日本",
+        "id": "337066422049966305",
+        "url": "https://www.pinterest.com/risingjapan/nippon/",
+        "jumlah_pin": 36449
+      },
+      "domain_sumber": "tezukaosamu.net",
+      "url_sumber_asli": "http://tezukaosamu.net/en/about/album02.html",
+      "interaksi": {
+        "simpan": 4,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "osamu tezuka anime manga",
+      "pin_id": "e1_AfqPShzoZQlzrjpLHOFo7WFoR-MHVOaV715Az6ddkuwEkDxo3_yl",
+      "judul": "",
+      "deskripsi": "Osamu Tezuka(手塚 治虫,1928- 1989),\"the god of manga\".During his career he created about 500 manga-series, for which he was awarded many prizes and awards. #Japan #History #InterestingFacts",
+      "alt_text": "a man sitting on top of a bed covered in pictures",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzoZQlzrjpLHOFo7WFoR-MHVOaV715Az6ddkuwEkDxo3_yl/",
+      "url_thumbnail": "https://i.pinimg.com/236x/79/47/7a/79477ab1af2a84a14017535ba9484d5b.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 154
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/79/47/7a/79477ab1af2a84a14017535ba9484d5b.jpg",
+      "resolusi": {
+        "lebar": 720,
+        "tinggi": 470
+      },
+      "rasio": 1.5319,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Alex",
+        "username": "a_nevar",
+        "url_profil": "https://www.pinterest.com/a_nevar/",
+        "avatar": "https://i.pinimg.com/75x75_RS/31/5f/fc/315ffc89a41e82ca9cdf561ca284f31a.jpg"
+      },
+      "board": {
+        "nama": "Wonderful world of Japan",
+        "id": "432064226690230965",
+        "url": "https://www.pinterest.com/a_nevar/wonderful-world-of-japan/",
+        "jumlah_pin": 41
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "osamu tezuka anime manga",
+      "pin_id": "e1_AfqPShwnu9Jtdt_GyNnjGGSEpU4mSaCjA9HceTbII7fM0t-dGlWN",
+      "judul": "Osamu Tezuka (1928-1989) was a Japanese cartoonist, manga artist, and animator. Born in Osaka...",
+      "deskripsi": "Osamu Tezuka (1928-1989) was a Japanese cartoonist, manga artist, and animator. Born in Osaka Prefecture, his prolific output, pioneering techniques, and innovative redefinitions of genres earned him such titles as \"the God of Manga\" (Manga no Kami-sama), \"the Father of Manga\" (Manga no Chichi), and \"the Godfather of Manga\" (Manga no Kyōfu). Additionally, he is often considered the Japanese equivalent to Walt Disney, who served as a major inspiration during Tezuka's formative years. Though...",
+      "alt_text": "Osamu Tezuka (1928-1989) was a Japanese cartoonist, manga artist, and animator. Born in Osaka Prefecture, his prolific output, pioneering techniques, and innovative redefinitions of genres earned him such titles as \"the God of Manga\" (Manga no Kami-sama), \"the Father of Manga\" (Manga no Chichi), and \"the Godfather of Manga\" (Manga no Kyōfu). Additionally, he is often considered the Japanese equivalent to Walt Disney, who served as a major inspiration during Tezuka's formative years. Though... Famous Japanese Characters, Famous Japanese Cartoon, Tezuka Characters, Tezuka Osamu Story Manga Exhibition, Tezuka Osamu Art, Osamu Tezuka Art, Osamu Tezuka Mouse, Japanese American Soldiers In Ww2, Osamu Tezuka Anime",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwnu9Jtdt_GyNnjGGSEpU4mSaCjA9HceTbII7fM0t-dGlWN/",
+      "url_thumbnail": "https://i.pinimg.com/236x/b4/6c/83/b46c83f32335601a61190018b5159399.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 293
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/b4/6c/83/b46c83f32335601a61190018b5159399.jpg",
+      "resolusi": {
+        "lebar": 700,
+        "tinggi": 870
+      },
+      "rasio": 0.8046,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "tsan! aulia",
+        "username": "nabilahaulia130906",
+        "url_profil": "https://www.pinterest.com/nabilahaulia130906/",
+        "avatar": "https://i.pinimg.com/75x75_RS/0f/3f/e2/0f3fe242259a585f4a693b75d589b4d0.jpg"
+      },
+      "board": {
+        "nama": "Quick Saves",
+        "id": "952581827372334576",
+        "url": "https://www.pinterest.com/nabilahaulia130906/_quick_saves/",
+        "jumlah_pin": 228
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 6,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "osamu tezuka anime manga",
+      "pin_id": "e1_AfqPShwfD4LBuvT4cQrJe3Y7mGAR4h8BcgOXRpwRDCnUYY0Rz9Tz",
+      "judul": "Osamu Tezuka. El don de la imaginación — Canal Lector",
+      "deskripsi": "Osamu Tezuka. El don de la imaginación",
+      "alt_text": "an image of many cartoon characters posing for the camera with one hand on his hip",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwfD4LBuvT4cQrJe3Y7mGAR4h8BcgOXRpwRDCnUYY0Rz9Tz/",
+      "url_thumbnail": "https://i.pinimg.com/236x/80/a6/10/80a610bd55e66d9677ef535300567cb3.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 337
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/80/a6/10/80a610bd55e66d9677ef535300567cb3.png",
+      "resolusi": {
+        "lebar": 400,
+        "tinggi": 572
+      },
+      "rasio": 0.6993,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Biblioteka Aldapeta",
+        "username": "bibliotekaldapeta",
+        "url_profil": "https://www.pinterest.com/bibliotekaldapeta/",
+        "avatar": "https://i.pinimg.com/75x75_RS/f0/f0/a5/f0f0a5fa3e3950d5a937925f4d4e64be.jpg"
+      },
+      "board": {
+        "nama": "Novela gráfica y Cómic. Eleberri grafikoa eta komikia",
+        "id": "558024278767934309",
+        "url": "https://www.pinterest.com/bibliotekaldapeta/novela-gr%C3%A1fica-y-c%C3%B3mic-eleberri-grafikoa-eta-komik/",
+        "jumlah_pin": 2508
+      },
+      "domain_sumber": "canallector.com",
+      "url_sumber_asli": "https://www.canallector.com/26521/Osamu_Tezuka._El_don_de_la_imaginaci%C3%B3n",
+      "interaksi": {
+        "simpan": 27,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "osamu tezuka anime manga",
+      "pin_id": "e1_AfqPShymZm0OXG1JJjQ7sNNZ-sUKFEzk1wcH2ozjUur1fHfOwlJe",
+      "judul": "",
+      "deskripsi": "November 3, 1928: Osamu Tezuka is born. At eighteen he writes and illustrates \"New Treasure Island,\" a 190-page tale of pirates and gold that introduces a whole new style of manga (Japanese comics). Tezuka has been called “The god of manga.”",
+      "alt_text": "a man sitting at a desk writing on a piece of paper with a pen in his hand",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShymZm0OXG1JJjQ7sNNZ-sUKFEzk1wcH2ozjUur1fHfOwlJe/",
+      "url_thumbnail": "https://i.pinimg.com/236x/3c/22/8e/3c228e340004d9766757ddb414d7815f.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 170
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/3c/22/8e/3c228e340004d9766757ddb414d7815f.jpg",
+      "resolusi": {
+        "lebar": 599,
+        "tinggi": 433
+      },
+      "rasio": 1.3834,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Bill Dawson",
+        "username": "billdawson7927",
+        "url_profil": "https://www.pinterest.com/billdawson7927/",
+        "avatar": "https://i.pinimg.com/75x75_RS/9f/d0/cd/9fd0cde3e272495f6bae9190bf43172c.jpg"
+      },
+      "board": {
+        "nama": "Formidable Youth",
+        "id": "418623796551958101",
+        "url": "https://www.pinterest.com/billdawson7927/formidable-youth/",
+        "jumlah_pin": 780
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 2,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "osamu tezuka anime manga",
+      "pin_id": "e1_AfqPShw5h5-UxlQW6zrKrk_ZGuf4dHOyx3VuAVzQDOigfBFeB3hy",
+      "judul": "",
+      "deskripsi": "Osamu Tezuka",
+      "alt_text": "a man sitting at a desk writing on a piece of paper next to a lamp",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShw5h5-UxlQW6zrKrk_ZGuf4dHOyx3VuAVzQDOigfBFeB3hy/",
+      "url_thumbnail": "https://i.pinimg.com/236x/d8/67/b7/d867b7bad3840a8f35f55998f7ad9ead.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 174
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/d8/67/b7/d867b7bad3840a8f35f55998f7ad9ead.jpg",
+      "resolusi": {
+        "lebar": 609,
+        "tinggi": 450
+      },
+      "rasio": 1.3533,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Francesc G. Parisi",
+        "username": "francsc58",
+        "url_profil": "https://www.pinterest.com/francsc58/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "PAC3 Creativitat i Estètica - Cultura visual digital - UOC",
+        "id": "422353339993583023",
+        "url": "https://www.pinterest.com/francsc58/pac3-creativitat-i-est%C3%A8tica-cultura-visual-digital/",
+        "jumlah_pin": 82
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 9,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

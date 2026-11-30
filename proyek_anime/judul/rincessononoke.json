@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Princess Mononoke",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Princess%20Mononoke",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:02:07.268Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldUQlZOV0pIUlhkV2FsWlhVa1ZhVkZaSE1WZFdhelZaVW14V1YxSnNjRkZXYlhSaFZtc3hWMVZ1U2xaaVNFSlBWV3hvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVjBaeVkwWk9ZVkpGV2pOV01GcFBaRWRPUjJOR1pFNVhSVW8yVm1wR2IyUXhVWGxUYTJScVVteGFWbFpyVm1GWlZteFlUVmM1YTFKc1NqRlpNRnAzWWtaS2RHVkVRbGRpUmtwWVZqSXhTMVpzV2xsYVJsWk9VakZLV1ZkWGVGWk9WbVJIVlc1U2ExSlVWbGhVVlZKWFpVWmFTRTVZWkZSaGVrWlhWRlpvUjFsWFZuTlhiV2hXWVRGd00xa3hXbXRrUjA1SVkwVTFVMVpGVlhsV1ZFWlRWREZTYzFkclpHcFNlbXhXVm1wT1ExUkdiRlpXVkVaWVVtdHdNRnBGVlRGV01VcHlZMGhvVjFJemFIWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdXR042Ums5aVJWcFdWVEo0UTFZeFNsVlNWRVpYVW5wR00xWkhjekZXYXpWWFZteGtWMUpzY0ZGV1YzUmhZMjFSZUZSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsWVlYcEdlVlJWYUhOWFIwcEhVMnM1VlZaRlJqTmFWbHBYVjFkT1JrNVdaRk5XUlZZMlZtdGFiMlF5Um5KTlNHaHFVbTFvVjFsc2FGTlVNV3hZWXpOa1RsSnNTbmxXVnpGM1ZHeGFWVkp1YUZwaE1sRjNWakl4VjJNeFduRlhiRlpvVFZWd1JGZHNaSHBsUjA1WFZHeFdWV0Y2YkU5WmEyUXpUVlpaZUdGSVpHbE5hMXBYVkd4b1UxWnNXa1pPVlRsV1lXdEdNMVJWV2xOV01WWnlWMjE0VjFaRlZYbFhWbFpyVGtac1dGSnVTbGRYU0VKV1ZGVmFTMVF4Y0ZaV1ZFWnFWakJhU1ZsVlZURmhWMHAwWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1bGJVNHpWRzF3Y21Wck1YRlhXSEJRVmtaVmVGUXhVbEpOYXpWRVkwVm9WbFpZWkhoYWExSlhZV3N4TmxvemJHRmhiSEJ2VkRCU1VrNUZPVVZTV0d4YVZqQmFjbGRzVW1wT1JUVnhXak5vVG1GdGFISlVWbEpIWVZad2NWRlVWazlTUmtwMFZHMXdiazB3TlRaVVZGWk9ZV3RWTVZSWGNGSk9WbkJ4WWtkd1QxWXhSWGhYYkZKR1RVVTVWVkpVVms1V01VVjRWRlZTUTA5R1VuSldiR2h0VVZRd09XWkVUVE5OUkZrMVRYcEpNazE2YXpGT1ZHc3dUbXBSY1ZJeFJrMUxibmN4VFhwU2JGa3lTbWhaTWxKcFdrZFJORnBxV1RGWmJVNXFUbGRSZUU1RWF6QlpWMXBwV1cxV2JGcFVXbWxPVkZacFdXcEJkMWxYVlhkUFJGRjNUVWROTWs1RVZtMVBSMVY1VG1wTk1sbDZSbTFPVkZwc1prVTFSbFl6ZHowPXxVSG81TVZVeWFIbFZTR1F5VmxkU1RGcDZNV1pOYWxabVRGUkdPRTE2WTNkT2FtdDZUV3BaZWs5VVZURlBWRkV5VGtOd1NGVlZkM0ZtUkdodFdrUmthRTU2U1RGUFIwVTFXVlJGZVU1cVFtMU5Na2t5V2tkSk1rOVVXVFZQVkVVeldXcHJORTFxYXpCWlYxazFXa1JrYTFscVdtcE9lbXN4V2xSc2JVNVVVVEphUkU1cFdWUkJNazR5VFRKWmVrNDRWR3RXV0daQlBUMD18Tm9uZXwzNzA2OTMyNjM5NTU5NDY0KkdRTCp8N2FhODM4ZWMyNWMwZDBlNDU5NTU2MDE4NzMwMzJkYmQ5MzMxMTMwNGMzZGY3ODExYmYyN2ZhMjMwY2Y1MDQzZXxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Princess Mononoke",
+      "pin_id": "e1_AfqPShwWVni3aDuKEEAM2k9Q4Z9i6-WKKIsyqiZEO_9xx_45G4WhSg",
+      "judul": "",
+      "deskripsi": "𝒑𝒓𝒊𝒏𝒄𝒆𝒔𝒔 𝒎𝒐𝒏𝒐𝒏𝒐𝒌𝒆",
+      "alt_text": "𝒑𝒓𝒊𝒏𝒄𝒆𝒔𝒔 𝒎𝒐𝒏𝒐𝒏𝒐𝒌𝒆 Mononoke Pfp, Princess Mononoke Pfp, San Princess Mononoke Icon, Princess Mononoke Icon, Princess Mononoke Profile Pic, Princess Mononoke San, Princess Mononoke Main Character, Princess Mononoke Girl, Princes Mononoke",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwWVni3aDuKEEAM2k9Q4Z9i6-WKKIsyqiZEO_9xx_45G4WhSg/",
+      "url_thumbnail": "https://i.pinimg.com/236x/33/27/6a/33276aebc447fbcf92ed3a22d889453f.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/33/27/6a/33276aebc447fbcf92ed3a22d889453f.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 736
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "lois",
+        "username": "loisha4u",
+        "url_profil": "https://www.pinterest.com/loisha4u/",
+        "avatar": "https://i.pinimg.com/75x75_RS/13/a1/53/13a1539a151efb30b49c91d40d42489a.jpg"
+      },
+      "board": {
+        "nama": "random",
+        "id": "1150177261023175684",
+        "url": "https://www.pinterest.com/loisha4u/random/",
+        "jumlah_pin": 2359
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 880,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Princess Mononoke",
+      "pin_id": "e1_AfqPShyo72eB15xcT1RBh7tjG9oCcJvYq8Ojly30kDI1D7sxJvJt",
+      "judul": "",
+      "deskripsi": "princess mononoke (1997) dir by hayao miyazaki",
+      "alt_text": "an image of the forest with owls and other animals in it's habitat, surrounded by trees",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyo72eB15xcT1RBh7tjG9oCcJvYq8Ojly30kDI1D7sxJvJt/",
+      "url_thumbnail": "https://i.pinimg.com/236x/b3/ca/39/b3ca3912b88d80a894750b423f95f2a7.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 132
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/b3/ca/39/b3ca3912b88d80a894750b423f95f2a7.jpg",
+      "resolusi": {
+        "lebar": 1600,
+        "tinggi": 900
+      },
+      "rasio": 1.7778,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "kevin",
+        "username": "0q0earkqlreahpn",
+        "url_profil": "https://www.pinterest.com/0q0earkqlreahpn/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "cinema [screen 2]",
+        "id": "450571206409090010",
+        "url": "https://www.pinterest.com/0q0earkqlreahpn/cinema-screen-2/",
+        "jumlah_pin": 228
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 22,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Princess Mononoke",
+      "pin_id": "e1_AfqPShxchlWZoolBZ_Th9nx4Hvj0of8IG-WJcUcO0Glacune_Zlh",
+      "judul": "San (Princess Mononoke)",
+      "deskripsi": " ",
+      "alt_text": "a woman with long hair wearing a red hat and white dress standing in front of trees",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxchlWZoolBZ_Th9nx4Hvj0of8IG-WJcUcO0Glacune_Zlh/",
+      "url_thumbnail": "https://i.pinimg.com/236x/68/67/cc/6867ccff3522154f0c51f2ff45f7f2dd.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/68/67/cc/6867ccff3522154f0c51f2ff45f7f2dd.jpg",
+      "resolusi": {
+        "lebar": 2400,
+        "tinggi": 3600
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "all anime girls",
+        "username": "queengirl34798",
+        "url_profil": "https://www.pinterest.com/queengirl34798/",
+        "avatar": "https://i.pinimg.com/75x75_RS/ce/d1/0e/ced10eab063fe7ee263f889072aebd17.jpg"
+      },
+      "board": {
+        "nama": "Pins by you",
+        "id": "900297850449047641",
+        "url": "https://www.pinterest.com/queengirl34798/_quick_creates/",
+        "jumlah_pin": 10031
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 223,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Princess Mononoke",
+      "pin_id": "e1_AfqPShyroQsbAAUlP5txWSm8GJvHZTUeSlW4kEm1BBEVdvhHx18q",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a woman standing next to a large white wolf",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyroQsbAAUlP5txWSm8GJvHZTUeSlW4kEm1BBEVdvhHx18q/",
+      "url_thumbnail": "https://i.pinimg.com/236x/05/fd/2a/05fd2a5af84c270330329d862fb542d8.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 324
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/05/fd/2a/05fd2a5af84c270330329d862fb542d8.jpg",
+      "resolusi": {
+        "lebar": 874,
+        "tinggi": 1200
+      },
+      "rasio": 0.7283,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Louise Belleau",
+        "username": "belleau2562",
+        "url_profil": "https://www.pinterest.com/belleau2562/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b4/b4/27/b4b4274caf007c162183170fa28ea4c7.jpg"
+      },
+      "board": {
+        "nama": "Enregistrements rapides",
+        "id": "406590741298385647",
+        "url": "https://www.pinterest.com/belleau2562/_quick_saves/",
+        "jumlah_pin": 6
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 454,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

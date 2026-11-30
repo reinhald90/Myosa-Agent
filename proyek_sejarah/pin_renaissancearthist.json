@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "kata_kunci": "renaissance art history",
+    "sumber": "https://www.pinterest.com/search/pins/?q=renaissance%20art%20history",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:03:26.100Z",
+    "filter_media": "foto",
+    "batas_limit": 8,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 8,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVmFRMVV4U2xoa1JFNVhVbXh3VkZadE1WZFNhemxXVm14U1YxSllRbEpXVjNSWFZqQXdlRlZZWkZaaGVsWlBWV3hvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVmxwR1kwVmtWVlpXVlRGV2JHUkhVMGRLUms5WGJGZGlTRUkwVm10YWEyUXlUbkpPVmxwT1ZtMW9XVlpyV2t0WlZteFlZM3BHYW1KSFVucFdWekV3WVZaYWRWRnJXbFpOYWtWM1ZrY3hWMk14WkhSUFZsWlhWakZLVVZkWGRHRmtNazVYVm14c1lWSnJTbGhWYlhoM1pERmFTR1JHVGxwV01GcFlXV3RvUjFZeFdrWk9WMmhYWVRGYWVWcEVSbE5rVjA1SFdrZG9VMkpZWTNsV2ExcFRVVEZrYzFkWWFGaGlhelZXVkZWYVMxVXhjRlpYYms1WVVtdHdNRmxyWkVkVk1ERkZVbFJLVjFKRlduWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpVVmxOV2F6VldWVmR6TVZZeFNuTlhWRUpYVWtWS1ZGVXljM2hqYXpsV1ZteE9XRkl4U2xKV1YzUldaREpSZUZSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsWVlsVmFNRmw2VG05WFIwcFpVV3M1VldKR2NIcFpNVnByWkVkT1JrOVhhR2hOYm1ONVZtdGFZV0V4VVhsU2ExcE9Wa1p3YUZwWGRIZFVNVnB4VVZoa2JHSkhVbnBXVjNocllVWktkR1ZHYkZkaVIyaDZWbFZhUzFJeVJYcGFSbWhZVTBWS2VWZFdVa2RrTVVwWFVteHNhbEpVYkZSVmJGSkdUVlpaZVUxWVpGTmhla1o1Vkd4YWIxZEhTbGxWYkVKYVZqTk9ORlJVUmxKa01WWnlZMFUxVTJKclNYZFdiRnBUVkRGV1IxZHJXazVXUmxwV1dXdGFTMkZHYkZkWGJtUlhWbXhLV2xsclZUVmhWMHAwWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1IyUTFWR3RTUmsxVk1WVmFNMnhQWVcxa05GUlZVbTVsYXpWRVkwVm9WbFpZWkhoYWEyUkxZa1p3Y1ZOdGRHRldNVnB2VjFod2FrMUZPVVZUYlhCYVZrVnNOVlF4WkZwT1JUbFlWMjFzVUZaRmNITlVWekZHVFVVMU5sSlVWbEJTUlZWNlZHdGtSMkZzYkhGWFZFSlFVakZWZVZSVlVuSmxWVFZZVlcxNFQyRnJjSE5YYlRGU1RsVTVWVk5VVGxCV01GVjNWR3hrVDA5R1VuSldiR2h0VVZRd09XWkVSVFJOYWxGNFRsUkZORTFxV1RSTlZFRTBUWHBSY1ZJeFJrMUxibmN6VFcxS2JWcHRSWGxaZW1ScVQwUnJORnBFV1hoWmVrRjVUVWROTkZwVVRYbE9SMDVvV2xSU2EwMVVZekZaVjFrMFdsZEdhVTFVYUdsT1JGazFUbGRhYlU1NlNUVk5SMXBwVGxSWk1WcFVhekpPUjA1b1prVTFSbFl6ZHowPXxVSG81Y2xWSFRYaGpiVVowWkcweFVWRlVNV1pOYWxabVRGUkdPRTFVWjNsT1JFVXhUVlJuZVU1cVozaE5SR2Q2VGtOd1NGVlZkM0ZtUjBWM1RXcFpNVTU2U1hwT1JFRXhUV3BKZVUxcWFHdFpWRUY2VDFSQk5FMXFhekZaYW1Nd1QxUkdhMDFxYkdwTlZGbDNUa2RaZVUweVVtdE9la0UxVGtSak5GcFVVVE5OZW1ONVdYcEpNRTVFVVhkT1JFSTRWR3RXV0daQlBUMD18Tm9uZXwxODI0MTUxODI2ODEwODM0KkdRTCp8MjVhZTgyN2FlZjBmNGYzMGM5OGM3MTZiYWZiYzYzMzUwY2U3MGFjYTdhMTVhM2IwMzVjZWFjYjQyZDJjOTVjYXxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "renaissance art history",
+      "pin_id": "e1_AfqPShwUTwbUOK5nG4vuQ2XDrZoN-ocTj2-wWcV0FBvKHtYzbw6hYA",
+      "judul": "Autores de la pintura del RENACIMIENTO y sus OBRAS",
+      "deskripsi": " ",
+      "alt_text": "the creation of adam and eve painted by raphael del pio",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwUTwbUOK5nG4vuQ2XDrZoN-ocTj2-wWcV0FBvKHtYzbw6hYA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/4c/05/e0/4c05e08ec39512ac67fb869b9d93e22d.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 137
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/4c/05/e0/4c05e08ec39512ac67fb869b9d93e22d.jpg",
+      "resolusi": {
+        "lebar": 600,
+        "tinggi": 350
+      },
+      "rasio": 1.7143,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Ignacio Lopez",
+        "username": "luidsa50",
+        "url_profil": "https://www.pinterest.com/luidsa50/",
+        "avatar": "https://i.pinimg.com/75x75_RS/4a/26/51/4a265113094b7c8ebcd2eb1a2549b474.jpg"
+      },
+      "board": {
+        "nama": "Renacimiento",
+        "id": "1147643986232786137",
+        "url": "https://www.pinterest.com/luidsa50/renacimiento/",
+        "jumlah_pin": 50
+      },
+      "domain_sumber": "unprofesor.com",
+      "url_sumber_asli": "https://www.unprofesor.com/ciencias-sociales/pintura-del-renacimiento-autores-y-obras-2060.html",
+      "interaksi": {
+        "simpan": 275,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "renaissance art history",
+      "pin_id": "e1_AfqPShxw0WA-1hZZObzNsxPUH0vQDwiHptNGmv0x1Bi4Mj4HgfHP",
+      "judul": "De que cor, afinal, era o cavalo branco de Napoleão?",
+      "deskripsi": "Napoleon_at_the_Great_St._Bernard_-_Jacques-Louis_David_-_Google_Cultural_Institute",
+      "alt_text": "a painting of a man riding on the back of a white horse with a red cape",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxw0WA-1hZZObzNsxPUH0vQDwiHptNGmv0x1Bi4Mj4HgfHP/",
+      "url_thumbnail": "https://i.pinimg.com/236x/1d/d8/6f/1dd86fbce85f65cce496624309f05865.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 281
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/1d/d8/6f/1dd86fbce85f65cce496624309f05865.jpg",
+      "resolusi": {
+        "lebar": 4897,
+        "tinggi": 5850
+      },
+      "rasio": 0.8371,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Lua Viana",
+        "username": "sabrinaviana037",
+        "url_profil": "https://www.pinterest.com/sabrinaviana037/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "diversos",
+        "id": "788200440973212345",
+        "url": "https://www.pinterest.com/sabrinaviana037/diversos/",
+        "jumlah_pin": 69
+      },
+      "domain_sumber": "super.abril.com.br",
+      "url_sumber_asli": "https://super.abril.com.br/historia/de-que-cor-afinal-era-o-cavalo-branco-de-napoleao/",
+      "interaksi": {
+        "simpan": 718,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "renaissance art history",
+      "pin_id": "e1_AfqPShzLaFJK792aSU6Hyew-Mybz0eQdnnF94PkzDKOr1F5vCEz2",
+      "judul": "The Renaissance",
+      "deskripsi": "Leonardo da Vinci. Mona Lisa (La Gioconda)",
+      "alt_text": "a painting of a woman with long hair and an expression on her face is shown",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzLaFJK792aSU6Hyew-Mybz0eQdnnF94PkzDKOr1F5vCEz2/",
+      "url_thumbnail": "https://i.pinimg.com/236x/4c/7b/59/4c7b59d6c9049e8699f2b6a500c6ad49.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 357
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/4c/7b/59/4c7b59d6c9049e8699f2b6a500c6ad49.jpg",
+      "resolusi": {
+        "lebar": 793,
+        "tinggi": 1200
+      },
+      "rasio": 0.6608,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Anastasia",
+        "username": "nastik1811",
+        "url_profil": "https://www.pinterest.com/nastik1811/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Живопись",
+        "id": "313633630239977667",
+        "url": "https://www.pinterest.com/nastik1811/%D0%B6%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81%D1%8C/",
+        "jumlah_pin": 34
+      },
+      "domain_sumber": "arthive.com",
+      "url_sumber_asli": "https://arthive.com/encyclopedia/4241~The_Renaissance",
+      "interaksi": {
+        "simpan": 195,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "renaissance art history",
+      "pin_id": "e1_AfqPShxGg-P1WtEp9ErX8C0VTQTT-qxmnuj_g4794FYK9S8OMtiE",
+      "judul": "",
+      "deskripsi": "Raphael was clearly influenced by Michelangelo. This can be easily noticed in the style of his paintings if they are compared to those of Michelangelo.",
+      "alt_text": "a painting of many people in a building",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxGg-P1WtEp9ErX8C0VTQTT-qxmnuj_g4794FYK9S8OMtiE/",
+      "url_thumbnail": "https://i.pinimg.com/236x/51/76/34/517634feafe0323c9687ff7ef2e0a220.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 157
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/51/76/34/517634feafe0323c9687ff7ef2e0a220.jpg",
+      "resolusi": {
+        "lebar": 1000,
+        "tinggi": 666
+      },
+      "rasio": 1.5015,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "ace",
+        "username": "freyacrescentt",
+        "url_profil": "https://www.pinterest.com/freyacrescentt/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b4/1a/a5/b41aa5ed3fc4e5e7a542ee9e8e56d3e2.jpg"
+      },
+      "board": {
+        "nama": "Focal Point 2",
+        "id": "590675376066453489",
+        "url": "https://www.pinterest.com/elizabethdorn2215/focal-point-2/",
+        "jumlah_pin": 5
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 985,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "renaissance art history",
+      "pin_id": "e1_AfqPShxCEoLJ3x7y6uyw5353PIEHLJr3Ix2N78bhQAs-fwURBqFJ",
+      "judul": "Raffaello",
+      "deskripsi": "The School of Athens",
+      "alt_text": "this is an image of the ceiling of a church",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxCEoLJ3x7y6uyw5353PIEHLJr3Ix2N78bhQAs-fwURBqFJ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/11/8d/92/118d9263bf6f591d4a030b4adf46377c.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/11/8d/92/118d9263bf6f591d4a030b4adf46377c.jpg",
+      "resolusi": {
+        "lebar": 1080,
+        "tinggi": 1920
+      },
+      "rasio": 0.5625,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Gamze",
+        "username": "gamze_harmanda987",
+        "url_profil": "https://www.pinterest.com/gamze_harmanda987/",
+        "avatar": "https://i.pinimg.com/75x75_RS/a2/37/ec/a237ec92bc4cb1486f4d14878c76089e.jpg"
+      },
+      "board": {
+        "nama": "Painting",
+        "id": "793055884322953881",
+        "url": "https://www.pinterest.com/gamze_harmanda987/painting/",
+        "jumlah_pin": 4
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 771,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "renaissance art history",
+      "pin_id": "e1_AfqPShxqzgn0PG-W47wzOv3ZPynQmwEYJ6d6xNJRVJfnC4nTUfobww",
+      "judul": "What Was the Renaissance, Really?",
+      "deskripsi": "The Renaissance Art Period - About.com Art History",
+      "alt_text": "two hands touching each other in front of a painting",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxqzgn0PG-W47wzOv3ZPynQmwEYJ6d6xNJRVJfnC4nTUfobww/",
+      "url_thumbnail": "https://i.pinimg.com/236x/31/41/48/3141482576844133321fc95a8ea63abf.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 157
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/31/41/48/3141482576844133321fc95a8ea63abf.png",
+      "resolusi": {
+        "lebar": 768,
+        "tinggi": 512
+      },
+      "rasio": 1.5,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Celeste Anguiano",
+        "username": "marilynceleste2021",
+        "url_profil": "https://www.pinterest.com/marilynceleste2021/",
+        "avatar": "https://i.pinimg.com/75x75_RS/8a/fc/94/8afc946bc7c76f7100f19449b3993735.jpg"
+      },
+      "board": {
+        "nama": "art",
+        "id": "1005499122993930584",
+        "url": "https://www.pinterest.com/marilynceleste2021/art/",
+        "jumlah_pin": 280
+      },
+      "domain_sumber": "thoughtco.com",
+      "url_sumber_asli": "https://www.thoughtco.com/the-renaissance-182382",
+      "interaksi": {
+        "simpan": 9,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "renaissance art history",
+      "pin_id": "e1_AfqPShxSGMfIE0y5vdXydcNl7Y-Pvz47jHTzfYCy5y-FYSmZNvyk",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "the creation of adam and eve in an old painting",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxSGMfIE0y5vdXydcNl7Y-Pvz47jHTzfYCy5y-FYSmZNvyk/",
+      "url_thumbnail": "https://i.pinimg.com/236x/98/43/d7/9843d796877b65cfa31d1a99c6c4c627.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 227
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/98/43/d7/9843d796877b65cfa31d1a99c6c4c627.jpg",
+      "resolusi": {
+        "lebar": 1170,
+        "tinggi": 1128
+      },
+      "rasio": 1.0372,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Love",
+        "username": "kkkissedbythesun",
+        "url_profil": "https://www.pinterest.com/kkkissedbythesun/",
+        "avatar": "https://i.pinimg.com/75x75_RS/af/7c/e2/af7ce21415b7e21967a9cfd2438604f8.jpg"
+      },
+      "board": {
+        "nama": "History",
+        "id": "906771774914335626",
+        "url": "https://www.pinterest.com/kkkissedbythesun/history/",
+        "jumlah_pin": 200
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 101,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "renaissance art history",
+      "pin_id": "e1_AfqPShysr7cGMAK5XB6aADtL3eq1REdvN_hqUefIWf1Rw_vZhmgy",
+      "judul": "",
+      "deskripsi": "Italy to Lend Leonardo da Vinci Works to France in a Masterpiece Swap - The New York Times",
+      "alt_text": "a drawing of the vitruon man with his arms outstretched and feet crossed",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShysr7cGMAK5XB6aADtL3eq1REdvN_hqUefIWf1Rw_vZhmgy/",
+      "url_thumbnail": "https://i.pinimg.com/236x/75/48/58/754858fea42d27040d6e5b25d68ff9eb.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 334
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/75/48/58/754858fea42d27040d6e5b25d68ff9eb.jpg",
+      "resolusi": {
+        "lebar": 1447,
+        "tinggi": 2048
+      },
+      "rasio": 0.7065,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Carlo Circhetta",
+        "username": "carlocirchetta",
+        "url_profil": "https://www.pinterest.com/carlocirchetta/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "ambulatorio",
+        "id": "599893681554296145",
+        "url": "https://www.pinterest.com/carlocirchetta/ambulatorio/",
+        "jumlah_pin": 42
+      },
+      "domain_sumber": "nytimes.com",
+      "url_sumber_asli": "https://www.nytimes.com/2019/09/24/arts/design/da-vinci-vitruvian-man.html",
+      "interaksi": {
+        "simpan": 244,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

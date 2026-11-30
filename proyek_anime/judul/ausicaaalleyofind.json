@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Nausicaa Valley of Wind",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Nausicaa%20Valley%20of%20Wind",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:01:50.112Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZtMXpNVll4U25OWFZFcFhVa1ZhVkZadGMzaFNhemxYVm14U1dGSXlhRkZXYlhSclpXMVdjMVZZYUZaaE0wSnpWV3hvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVjBwSVZXeE9ZVlpzVlhoVmJGcHpUbXhTZEZKc1pFNVRSVW8xVm10YWIyUXhiRmhTV0dSUFYwVmFjRlZxVGxOaFJscHlXa1U1VDFac1NsbFpNR1IzVkd4S2RHVkVRbGRpVkVJMFYxWmFTMUpzWkhWVmJGWk9WbXR3TmxkWGRGWmxSazVIVjI1U1RsWXdXbGhVVlZKRFRrWmFSVkZ0ZEZOaVZscElXVEJhVjFac1drWmpSMFphVmpOT00xUldXbE5XTVhCR1YyMTRWMVpGV2xkWFZsSlBZekZXUjFOcldsTldSVXBXV1d4U1IyRkdiRlZSVkVaVFZqQlpNbFpYY3pGaVIwVjVaSHBDVjFKRlduWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNjMVpZYUZkV2JIQmFXVEJhUTFZeFNuTldhazVYVWtWYVZGVXlNVmRTYXpWWFZtMW9iR0Y2VmxKV2JYUlhZekExUjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsWVlYcEdlbFpzYUd0V1YwVjRVMnhDV2xaV1ZYaFdiRnBQVjFkR1IyTkhlR2hOUmxreVZtcEpkMlZHV1hsU1dHaG9UVEo0VjFaclZrdFVNVnB4VVcxR2ExSnNTakJaTUZaaFlUQXhSVkpyV2xaTlZrcFVWa1JHWVZKc1NsVlNiR2hwVW10d1ZGWkdaRFJrTVZwWFkwVm9UbFpyU2xSVVZWcFhUVEZhUjFremFGcFdNSEJZV1RCV1YyRkZNSHBSYldoV1lUSlNObHBWV210V1ZrNXpZMFUxYVZJemFGZFdiWGhUVXpGU2RGTnNaRmRYUjJoWlZtMHhVMVl4VWxaV1ZGWlVVbXh3VmxaSE1VZFdSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUZCV1JWVjRWRmh3Y2sxVk5VVmhNMnhPVmtaVk1WUnVjSEpsVlRGVVkwVm9WbFpZWkhoYWEyUlNUVlpzY1ZOWVpFNVNNWEJ5Vkcxd1FtVnNjRmhVVkVaUVVrVndjbGRZY0dGaVZteHhVbTFvVDFZd2NIQlVhMUpTWlVVeGNWTnRNVkJTUmtwdlZHMXdibVF4Y0hGVVZGSlBaV3h3Y2xReFVsSk5WbkJJVTIxc1RtRnJhM2hVYlhCTFlURndkRk5VVG1GaVZYQnlWRmh3VDA5R1VuSldiR2h0VVZRd09XWkVhM2hPVkUwMVRsUlJOVTFxUlRGUFZHTTFUV3BGY1ZJeFJrMUxibmN6VGxSVk0xbDZRbXhhYlZFMFdrUkthMDVVYUd4UFJGWnFUMVJvYUU1SFVUQmFSRVUxVFhwRk0wMUVSWGRPZWtsM1QxZE5ORTFYVG0xT1Yxa3dXWHBzYTAxWFJYZE9SMDVxVFRKUk5VNHlXbXRPUkVwcFprVTFSbFl6ZHowPXxVSG80TldGNlVYWmxiV3hGVkcwMWJWVlVNV1pOYWxabVRGUkdPRTlVUlRGTmVtc3hUa1JyZVUxVVZUVk9lbXQ1VFZOd1NGVlZkM0ZtUkZGNFRtMVpNVnBVWkdsT2VscHNXVlJOTUU5RVFtMVphbGt4VGpKVk0wNXFhM2ROTWxwcFQxUkdiVTVVVFRGWmVrVTFXVEpPYVZwdFZUTk5lbWQ2VFhwVk0xbDZWbTFaZWtVd1dtMUdhVTVxVm0xTk1sSTRWR3RXV0daQlBUMD18Tm9uZXw5MTUzOTU0OTIxNTk3OTIxKkdRTCp8NzZkNzc5NmVhODQ0ZTJjOGUyYWM5MmVjN2ZmZmIyM2ZiYTNjNjllZmEyZWFjNDBmMDVlMWE2MWRiYjE3ZGIwNXxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Nausicaa Valley of Wind",
+      "pin_id": "e1_AfqPShzixbBGAYqMCKTUmtSSLK6JCBppQtwygQHyHgC7rWUGZrx8",
+      "judul": "Nausicaã of the Valley of the Wind. A private commission created by Kilian Eng.",
+      "deskripsi": "Screen printed poster, regular and variant version with Japanese title. #nausicaa #nausicaa of the valley of the wind #japanese film #film #movie #carttoon #animation #kilian eng #debut art #fantasy #poster #digital #futuristic #hand drawn #industrial #retro #scifi #seascape",
+      "alt_text": "the movie poster for nausicaa, which features an elephant surrounded by plants and flowers",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzixbBGAYqMCKTUmtSSLK6JCBppQtwygQHyHgC7rWUGZrx8/",
+      "url_thumbnail": "https://i.pinimg.com/236x/b7/0c/a0/b70ca0ca59fea542eab848a3ee7b452c.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 312
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/b7/0c/a0/b70ca0ca59fea542eab848a3ee7b452c.png",
+      "resolusi": {
+        "lebar": 640,
+        "tinggi": 847
+      },
+      "rasio": 0.7556,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Rudilazuli",
+        "username": "rudilazuli",
+        "url_profil": "https://www.pinterest.com/rudilazuli/",
+        "avatar": "https://i.pinimg.com/75x75_RS/07/d1/5c/07d15cc6721e4d66e2c42bec2cbe9599.jpg"
+      },
+      "board": {
+        "nama": "🎊 Anime Life 💗",
+        "id": "403424147810454989",
+        "url": "https://www.pinterest.com/rudilazuli/anime-life/",
+        "jumlah_pin": 175
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 167,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Nausicaa Valley of Wind",
+      "pin_id": "e1_AfqPShzyCY0Gsq-wDxb_0M6diw7WS9hdKda4C77B0_r_L4Knq605",
+      "judul": "風の谷のナウシカ",
+      "deskripsi": " ",
+      "alt_text": "a woman standing on top of a large rock next to a sky filled with clouds",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzyCY0Gsq-wDxb_0M6diw7WS9hdKda4C77B0_r_L4Knq605/",
+      "url_thumbnail": "https://i.pinimg.com/236x/a1/0c/83/a10c830d6ddafa51d7ceb24dae94f58e.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 335
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/a1/0c/83/a10c830d6ddafa51d7ceb24dae94f58e.jpg",
+      "resolusi": {
+        "lebar": 900,
+        "tinggi": 1280
+      },
+      "rasio": 0.7031,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "jessica cooley",
+        "username": "jesscooley12",
+        "url_profil": "https://www.pinterest.com/jesscooley12/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "art to inspire",
+        "id": "379709881021721869",
+        "url": "https://www.pinterest.com/jesscooley12/art-to-inspire/",
+        "jumlah_pin": 166
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 294,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Nausicaa Valley of Wind",
+      "pin_id": "e1_AfqPShxmFJUd3pc29NWejBI13vNuBQSYI2NWOuy05-gGGgafJk0j",
+      "judul": "",
+      "deskripsi": "Mariano Arrigo • Argentine curator 🤖🧝‍♀️💀 | Nausicaä of the Valley of the Wind (1984) watercolor concept art by Studio Ghibli ✨ directed by Hayao Miyazaki… | Instagram",
+      "alt_text": "an illustration of a man riding on the back of a giant blue creature in space",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxmFJUd3pc29NWejBI13vNuBQSYI2NWOuy05-gGGgafJk0j/",
+      "url_thumbnail": "https://i.pinimg.com/236x/30/6d/69/306d69a836ec5db3488558e1ddcb646b.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 295
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/30/6d/69/306d69a836ec5db3488558e1ddcb646b.jpg",
+      "resolusi": {
+        "lebar": 1440,
+        "tinggi": 1800
+      },
+      "rasio": 0.8,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "h.francisco",
+        "username": "hirofrancisco",
+        "url_profil": "https://www.pinterest.com/hirofrancisco/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "ghibli",
+        "id": "660903382756651908",
+        "url": "https://www.pinterest.com/hirofrancisco/ghibli/",
+        "jumlah_pin": 825
+      },
+      "domain_sumber": "instagram.com",
+      "url_sumber_asli": "https://www.instagram.com/p/C_titD8Pov4/",
+      "interaksi": {
+        "simpan": 241,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Nausicaa Valley of Wind",
+      "pin_id": "e1_AfqPShwcj2_hOS9sI264iccYwuG3INfUY4dBUvmct6UVrdzHeJ1U2Q",
+      "judul": "Hayao Miyazaki's anime Nausicaa to get Kabuki remake",
+      "deskripsi": " ",
+      "alt_text": "a woman standing on top of a large rock next to a sky filled with clouds",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwcj2_hOS9sI264iccYwuG3INfUY4dBUvmct6UVrdzHeJ1U2Q/",
+      "url_thumbnail": "https://i.pinimg.com/236x/91/80/8b/91808b39d31ab15a7ef405f65498ab24.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 318
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/91/80/8b/91808b39d31ab15a7ef405f65498ab24.jpg",
+      "resolusi": {
+        "lebar": 890,
+        "tinggi": 1200
+      },
+      "rasio": 0.7417,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Pinterest Preview kyodonews_net",
+        "username": "preview_kyodonews_net",
+        "url_profil": "https://www.pinterest.com/preview_kyodonews_net/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Inspo",
+        "id": "222576475273408791",
+        "url": "https://www.pinterest.com/preview_kyodonews_net/_inspo/",
+        "jumlah_pin": 0
+      },
+      "domain_sumber": "english.kyodonews.net",
+      "url_sumber_asli": "https://english.kyodonews.net/articles/-/8718",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "kata_kunci": "akira 1988 anime",
+    "sumber": "https://www.pinterest.com/search/pins/?q=akira%201988%20anime",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:36:11.152Z",
+    "filter_media": "foto",
+    "batas_limit": 8,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 8,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZsZHpNV0pIU2tkV2FsSlhVa1ZLVkZaSE1WZFNhekZYVm14b1dGTkZTbEZYYkdSNlpVVXdlRlZZWkZaaGVsWlBWbXhvVTJWV1pISlhhM1JYVm10V05sVldVbE5YUjBWNFUydDRXbUpHVlhoVWJYaEhWMWRPUms1WGFHbFNia0kxVm1wR2EyUXhVWGxTYmtwT1ZsWmFZVnBYZUdGVlZsWnlXa2M1YVUxV1NsaFhhMXBMVkRGYWRHVklhRmRTYkVwWVZsVmFXbVF3TlZsU2JGWlhZa1Z3UkZaR1ZsWmxSMDVYVW14V1UySkZTbGhWYkZKWFpHeGFTRTFZWkZSaGVrSXpWRlphYjFVeFpFaFZhemxYWVRGYVIxcFhlRk5rVjA1R1kwVTFUbGRGU2pSV01uUnJZekZTY2sxWVRtaE5NbEpXVm14YVMxZEdiRmRXVkZaVFZqQlpNbFV5Y3pGaVIwcEhZMGhhVjFKRlduWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNjbFpZYUU5aVJuQldWVzE0UTFVeFNsVlNWRUpYVW14d1ZGWXlNVmRqYXpWVlYyeFdXRkl4U2xKV1YzUldaREpXUjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsYVZqQmFlVmt3WXpWV1ZscDBWV3hTV2xaV2NETldiRnBQWkVkV1JrNVdUazVTYkZsNlZtdGpNV1F4V1hsU2JGcFFWbFphVmxacldrdFpWbEpZWXpOa2EwMVdTbmhWTW5oUFlWWktWVlpyYkZkU2JFcEVWa1JLUjJOck5WbFZiRlpYWWxaS1NGZHJVa0pPVm1SSFUyeFdWR0Y2YkZSVmJYaGFaV3haZVdSSGRGZE5hMXBJV1ZST2MxWnNXa1pUYkVKaFZucEdkbGt3V210WFYwNUdWMnMxVTFaRldYZFdha1pUVmpGV1IxTllaR2hsYTFwV1dXdGFTMlZXY0ZoamVrWllVbXhLTUZrd1ZUVmhWMHAwWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUZCU1JUQjRWR3hTYm1Wck1WVlNWRXBPWlcxT05sUlZVbTVsYXpWVVkwVm9WbFpZWkhoYWEyUlNaVVU1U0ZkdGRHRlNNRnB5VkZkd2NtVldiSEZTVkVwUFVrWkZNVlJ1Y0VwTlZuQklWbGhrVGsxck1UTlVha3BYWVRGc05sTlVUbUZoYTJ3elZHeGtUbVF3TVZWVFZGWmhWa2Q0YjFSWWNHcE9WbkJGWVVkc1QxWkZTbkJVV0hCdllURnNWVkZ0ZUdGU1JrWTFWR3hTUjA5R1VuSldiR2h0VVZRd09XWkVaM3BPVkZVMFRYcEZlRTVxVFROTmVrRTBUWHBWY1ZJeFJrMUxibmhvVFVkUk5FMUhTVEpaTWtwb1RtMVNhMDFFV1RWTlIxSnFXVlJuZVZreVdUUk5hbWN5V1dwU2ExcFhVVFJOVkVKcFdYcENhRTU2VFRWTmFtaHBXV3BHYlU1VWEzZE5lbFUxVFVSTmQxcFVVbXBaVkZab1prVTFSbFl6ZHowPXxVSG81U1UxSE5EVmFha1pPWlVoV1YxVlVNV1pOYWxabVRGUkdPRTlFVFRGT1ZHZDZUVlJGTWsxNlkzcE5SR2Q2VGxOd1NGVlZkM0ZtUkZGNVRUSkthbGt5V1hwYWJWVXlXV3BOTVU1NlNYZGFSRnBwV1dwVk5VMXRVbWhhYlZadFQwZEpkMDlVWkdsWlZGSnNUMFJOZWs1cVRYZE5lbGsxVG1wc2FGcHFXVEJPUkU1c1RWUkZNMDlVU1RWYWJWbzRWR3RXV0daQlBUMD18Tm9uZXw4MzU1ODMxMTYzNzMwODM1KkdRTCp8ODZhYTE3ODA0MGNmOTZhMjgzOTgxYzQwNGZiZmQ3ZmZkMGNmZmZmYmEzYWNjNzdkN2U5MThiN2M3MGI4ZDJjZnxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "akira 1988 anime",
+      "pin_id": "e1_AfqPShwkiyCfup2GWSlniRLO6_lkNtUmSEds7lsSJTAOtAs0BuLs",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an animated image of a city at night with neon lights and buildings in the background",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwkiyCfup2GWSlniRLO6_lkNtUmSEds7lsSJTAOtAs0BuLs/",
+      "url_thumbnail": "https://i.pinimg.com/236x/3a/16/56/3a1656ec1cbfa23fa5162d2276431ef7.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 123
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/3a/16/56/3a1656ec1cbfa23fa5162d2276431ef7.png",
+      "resolusi": {
+        "lebar": 1005,
+        "tinggi": 524
+      },
+      "rasio": 1.9179,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "r W",
+        "username": "ReinaWells",
+        "url_profil": "https://www.pinterest.com/ReinaWells/",
+        "avatar": "https://i.pinimg.com/75x75_RS/82/11/b1/8211b1fdc5bcc9f40d33225a90717f69.jpg"
+      },
+      "board": {
+        "nama": "akira",
+        "id": "317363173681030511",
+        "url": "https://www.pinterest.com/ReinaWells/akira/",
+        "jumlah_pin": 47
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 5,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "akira 1988 anime",
+      "pin_id": "e1_AfqPShwjAf09Tyvql_h94_WRwNNhccP19P4aL2OT1MEwTmpDM3_U",
+      "judul": "Akira poster",
+      "deskripsi": " ",
+      "alt_text": "a man riding a red motorcycle on top of a poster",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwjAf09Tyvql_h94_WRwNNhccP19P4aL2OT1MEwTmpDM3_U/",
+      "url_thumbnail": "https://i.pinimg.com/236x/75/26/06/7526061323f0d95b1b016e9df7b87cc1.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/75/26/06/7526061323f0d95b1b016e9df7b87cc1.jpg",
+      "resolusi": {
+        "lebar": 1400,
+        "tinggi": 2100
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "menace",
+        "username": "bri_dwells_here",
+        "url_profil": "https://www.pinterest.com/bri_dwells_here/",
+        "avatar": "https://i.pinimg.com/75x75_RS/7c/85/f9/7c85f9232a0ce555ba6fc1d45445924c.jpg"
+      },
+      "board": {
+        "nama": "stuff to print",
+        "id": "746823619397718376",
+        "url": "https://www.pinterest.com/bri_dwells_here/stuff-to-print/",
+        "jumlah_pin": 123
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 577,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "akira 1988 anime",
+      "pin_id": "e1_AfqPShwZ9MJD1OlGR3ZPO6nS0JT40QttoTbLCjpT-RRDFceRdBFo",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a movie poster for an animated film with a man in red suit and helmet on top of a motorcycle",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwZ9MJD1OlGR3ZPO6nS0JT40QttoTbLCjpT-RRDFceRdBFo/",
+      "url_thumbnail": "https://i.pinimg.com/236x/2a/28/3b/2a283b3a76a1f952ff7a7a9497f37eec.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 337
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/2a/28/3b/2a283b3a76a1f952ff7a7a9497f37eec.jpg",
+      "resolusi": {
+        "lebar": 1433,
+        "tinggi": 2048
+      },
+      "rasio": 0.6997,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Josh Bluemel",
+        "username": "Joogle83",
+        "url_profil": "https://www.pinterest.com/Joogle83/",
+        "avatar": "https://i.pinimg.com/75x75_RS/9b/82/31/9b8231a67f145439708f2bc69651d371.jpg"
+      },
+      "board": {
+        "nama": "Sci-Fi and Fantasy",
+        "id": "147493025235430207",
+        "url": "https://www.pinterest.com/Joogle83/sci-fi-and-fantasy/",
+        "jumlah_pin": 2125
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 36,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "akira 1988 anime",
+      "pin_id": "e1_AfqPShzAp7ng3-7SLW06ebd2tqyMM816qI6QTX7QZA5ZmUhIN6Li",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "a poster with an image of a man on a motorcycle and the words'arx2'above it",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzAp7ng3-7SLW06ebd2tqyMM816qI6QTX7QZA5ZmUhIN6Li/",
+      "url_thumbnail": "https://i.pinimg.com/236x/cf/88/e7/cf88e79558c6ce7b4a50baf0cb997b83.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 353
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/cf/88/e7/cf88e79558c6ce7b4a50baf0cb997b83.jpg",
+      "resolusi": {
+        "lebar": 1707,
+        "tinggi": 2560
+      },
+      "rasio": 0.6668,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Salome Lúnasa",
+        "username": "salomelunasa",
+        "url_profil": "https://www.pinterest.com/salomelunasa/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b9/ba/95/b9ba95e3b3a04a98f6c613baafee6881.jpg"
+      },
+      "board": {
+        "nama": "Movie Pstrz",
+        "id": "317152067448724698",
+        "url": "https://www.pinterest.com/salomelunasa/movie-pstrz/",
+        "jumlah_pin": 1197
+      },
+      "domain_sumber": "m.media-amazon.com",
+      "url_sumber_asli": "https://m.media-amazon.com/images/I/913iYTmWPwL.jpg",
+      "interaksi": {
+        "simpan": 14,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "akira 1988 anime",
+      "pin_id": "e1_AfqPShxFpfNm-XXwomS4sW3_6gdpQPQjhepzh0iY777n75nm6hw4wQ",
+      "judul": "Akira (1988): The Ultimate Cyberpunk Anime Poster | 80s Nostalgia",
+      "deskripsi": "Dive into the ultimate 80s cyberpunk anime with this iconic Akira poster. Experience vintage Japanese animation along with nostalgic retro vibes in this classic science fiction masterpiece. Perfect for the fans of 80s Anime. \n\n#akiraanime #anime #cyberpunkanime #classicanime\n\nYour next favorite vintage anime is just a follow away📺",
+      "alt_text": "an image of a man sitting on a chair in front of a bunch of monsters",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxFpfNm-XXwomS4sW3_6gdpQPQjhepzh0iY777n75nm6hw4wQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/06/ba/3f/06ba3fd8f503d83a3f4512e35008f6e6.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/06/ba/3f/06ba3fd8f503d83a3f4512e35008f6e6.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 1104
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Vintage Cartoons | Anime | Nostalgia",
+        "username": "vintagecartoon",
+        "url_profil": "https://www.pinterest.com/vintagecartoon/",
+        "avatar": "https://i.pinimg.com/75x75_RS/a5/56/16/a5561634fd380cb360f8f8906f1394b6.jpg"
+      },
+      "board": {
+        "nama": "80s Anime Nostalgia",
+        "id": "1034631783084633950",
+        "url": "https://www.pinterest.com/vintagecartoon/80s-anime-nostalgia/",
+        "jumlah_pin": 6
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 8,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "akira 1988 anime",
+      "pin_id": "e1_AfqPShz3fVrZaGeQR4rGZhnY_paeNgyFNfR1Sr2a6qhdQOZVcB-t",
+      "judul": "Akira",
+      "deskripsi": " ",
+      "alt_text": "a man holding up a book with an image of himself on the front and behind him",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz3fVrZaGeQR4rGZhnY_paeNgyFNfR1Sr2a6qhdQOZVcB-t/",
+      "url_thumbnail": "https://i.pinimg.com/236x/78/55/fc/7855fc951f4f92050be19c47f72f1882.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 314
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/78/55/fc/7855fc951f4f92050be19c47f72f1882.jpg",
+      "resolusi": {
+        "lebar": 1080,
+        "tinggi": 1440
+      },
+      "rasio": 0.75,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "BP",
+        "username": "begshskesm",
+        "url_profil": "https://www.pinterest.com/begshskesm/",
+        "avatar": "https://i.pinimg.com/75x75_RS/3b/02/21/3b02211e21682edb8b9dde76a6ef92b7.jpg"
+      },
+      "board": {
+        "nama": "|AKIRA|",
+        "id": "903675550170128035",
+        "url": "https://www.pinterest.com/begshskesm/akira/",
+        "jumlah_pin": 1787
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 4,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "akira 1988 anime",
+      "pin_id": "e1_AfqPShzuayFmQC1bNMufULdma_58NMx1hwdXCNiMCLrTRXN2sQR8",
+      "judul": "",
+      "deskripsi": "ULTRA💀BLAST on X: \"AKIRA (1988) https://t.co/o4wwgVIYWi\" / X",
+      "alt_text": "an animated image of a city at night",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzuayFmQC1bNMufULdma_58NMx1hwdXCNiMCLrTRXN2sQR8/",
+      "url_thumbnail": "https://i.pinimg.com/236x/37/71/b0/3771b02227db21b0f1bd399a5dbf524e.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 233
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/37/71/b0/3771b02227db21b0f1bd399a5dbf524e.jpg",
+      "resolusi": {
+        "lebar": 900,
+        "tinggi": 891
+      },
+      "rasio": 1.0101,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "PZ",
+        "username": "thatstaroverthere",
+        "url_profil": "https://www.pinterest.com/thatstaroverthere/",
+        "avatar": "https://i.pinimg.com/75x75_RS/ce/34/2d/ce342d02d743f49d11366682b4b1c6d1.jpg"
+      },
+      "board": {
+        "nama": "Cinema - Stills",
+        "id": "343329240282200888",
+        "url": "https://www.pinterest.com/thatstaroverthere/cinema-stills/",
+        "jumlah_pin": 900
+      },
+      "domain_sumber": "twitter.com",
+      "url_sumber_asli": "https://twitter.com/ultrakillblast/status/1727441499955290399",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "akira 1988 anime",
+      "pin_id": "e1_AfqPShz8nuxWkjWK5CSafZLvfAEhkAqw0jdV_2xDk9zEG9fhL3Vh",
+      "judul": "@guncharge",
+      "deskripsi": " ",
+      "alt_text": "an anime character is standing in front of a computer screen",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz8nuxWkjWK5CSafZLvfAEhkAqw0jdV_2xDk9zEG9fhL3Vh/",
+      "url_thumbnail": "https://i.pinimg.com/236x/41/d5/6a/41d56ae35d37178e69486d20a67b68f4.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 236
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/41/d5/6a/41d56ae35d37178e69486d20a67b68f4.jpg",
+      "resolusi": {
+        "lebar": 2064,
+        "tinggi": 2064
+      },
+      "rasio": 1,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "ㅤ",
+        "username": "guncharge",
+        "url_profil": "https://www.pinterest.com/guncharge/",
+        "avatar": "https://i.pinimg.com/75x75_RS/73/bf/a7/73bfa7a1ccc5d7425bf6cee3c22d394d.jpg"
+      },
+      "board": {
+        "nama": "files ♱",
+        "id": "730990651957239401",
+        "url": "https://www.pinterest.com/guncharge/files/",
+        "jumlah_pin": 871
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 72,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

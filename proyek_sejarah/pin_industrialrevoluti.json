@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "kata_kunci": "industrial revolution history",
+    "sumber": "https://www.pinterest.com/search/pins/?q=industrial%20revolution%20history",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:03:28.251Z",
+    "filter_media": "foto",
+    "batas_limit": 8,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 8,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVlZNVlV4U2xoa1JGWlhVa1ZLVkZaSGN6RlNhemxYVm14T1YxSldjRkJXVjNSclpXMVJlRlZ1VGxaaVZGWnpWbXhvVTJWV1pISlhhM1JYVm10V05sVldVbE5YUjBwSVZXczVWVlpzVlhkYVZscHJaRWRPUms1WGJGZGlhMG96Vm1wR1UxTXhXbkpOVm1ScFVtMW9XVlpyV2t0VlJuQllaRVYwYTFKdFVucFdWM1JMWVRBeFJWSnJXbGhpYmtKSVZqSjRXbVF5U2tWWGJGWlhWakZLVlZkV1VrZGpNVnBYVld4V1UySlZXbFJWYlhoWFRrWlplRnBJWkZoaGVrWklXV3RhVjFac1pFaFZiVVphVmpOT00xcFhlRk5XVms1elkwZDRWMVpGV2xkV2FrbDRaREZrYzFkclpGaGliRXBaVm0weFUxZEdiRmRXV0doWVVtdHdXbGxyVlRGaFIwVjNZMGh3VjAxWFRYaFVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpZYUZOV2F6VldWVEo0UTFVeFNsVlJXR1JYVWtWYVZGVnRjM2hXYXpGV1ZtMW9iR0V3Y0ZGV2JYUnJZVEExVjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsV1VtdHNNMWxyVW1GV1ZURkhVMjVXWVZZelRqUldNRnByVmxaS2NrNVdaRTVXVmxreVZtcEdZVlV5UlhsU2JHUnFVbGRvVjFsc1VrZFpWbXhZVFZSU2FrMVdSak5XVjNSUFlVVXhSVkp1YUZaV2VrSTBWa2Q0WVZKdFJYcGpSbWhYWWxaS1ZGWkdXbFpPVmtwWFdraFNhRkpVYkZSVmFrcFBUbXhaZUZWcmRGVmlWbHA2V1RCV2IxWkhTbGxSYXpsYVlrWndWMVJXV2xOWFJURlhVMnM1VjJKclNscFdWM2h2WXpGU2NrMVlTbXBUUlZwV1ZtMHhVMUl4Y0VWU2JtUlVVbXR3V2xsVldrTlhSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1JVWTFWRzF3Ym1Wck9VVmhNMmhQVmtWRk1WUnJVbFpPUlRGd1kwVm9WbFpZWkhoYWExSlBZV3h3UlZKWWJGQldSbHB2VkZaa1VrMXJNWEZYYlRGaFZrZFNjbFJzWkU1a01EbFlVMjF3VUZKSFVuUlVibkJ6WVVad2RGSlVVazVsYldONVYxaHdRMkZWT1ZoU2JXeE9ZbFZhY0ZkWGNFZGhNWEJWWVVkd1QySlZNVFpVTVZKellXc3hWVnA2U21GU1JscHZWMWR3VDA5R1VuSldiR2h0VVZRd09XWkVSWGROYWxrMFRYcG5OVTFVVlhkUFZGRXhUMFJKY1ZJeFJrMUxibmhxVFVSSk5FMUVXWGRaYW1Sb1dXMUpNazFFUlRWT01ra3pUVlJhYWxwRWJHbGFiVWwzV20xRk5VOUVRWGRhVkZac1dWZEdiRnBFVlRSUFZHaG9Ua1JrYWsxRVFtcGFha2w0V1ZkSk0xbFhWbWhhUkUwMVprVTFSbFl6ZHowPXxVSG81VFZrd2JHeGxiWFI2Wkd4U00xTlVNV1pOYWxabVRGUkdPRTFVUVhsT2FtZDZUMFJyZUU1VVFUVk9SRlUwVFdsd1NGVlZkM0ZtUjFWNlRqSlJNazR5VlRSYVJFNXRUMVJKTWxsNlNUQk9SMGw2VFdwS2ExcEVWVEpQVkVaclRsUk9iVnBVUlRKWk1rbDZUa1JOTVZscVJtdE5hazB3VGtkS2FVOUhTWHBaZWtVeVRucGplbGxxU210UFYxbzRWR3RXV0daQlBUMD18Tm9uZXwxMDI2ODM4OTE1MDk0NTgyKkdRTCp8NTFkNmI5ZDg1MDg5ZmU4ZmRjNDQ3ODk2MmQ3YTY1ZDEwNjAxM2Q2YjJmYjdjNTI0NzQ3ZTVjMzdlNTY4ZTIxM3xORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "industrial revolution history",
+      "pin_id": "e1_AfqPShwjd5f0roLl1SiAtwzWjEEzBZIbQuDvnlq30BAKcBtj2g",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "Second Industrial Revolution, Stalingrad Factory, Run Down Factory, Industrial Age, Old Factories, Industrial Decay, First Industrial Revolution, 19th Century Industrial Revolution, Industrial Era",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwjd5f0roLl1SiAtwzWjEEzBZIbQuDvnlq30BAKcBtj2g/",
+      "url_thumbnail": "https://i.pinimg.com/236x/55/74/ad/5574adfdc6afdc4b1d7851a0eceb626d.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 145
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/55/74/ad/5574adfdc6afdc4b1d7851a0eceb626d.jpg",
+      "resolusi": {
+        "lebar": 700,
+        "tinggi": 431
+      },
+      "rasio": 1.6241,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "nandaro",
+        "username": "muratovak",
+        "url_profil": "https://www.pinterest.com/muratovak/",
+        "avatar": "https://i.pinimg.com/75x75_RS/99/94/41/999441127c93b20e37c8ca8e03b6687a.jpg"
+      },
+      "board": {
+        "nama": "references",
+        "id": "9992499112506908",
+        "url": "https://www.pinterest.com/muratovak/references/",
+        "jumlah_pin": 558
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 44,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "industrial revolution history",
+      "pin_id": "e1_AfqPShz6fWv0RNmC8vIS9kt2gXYAjNypGrms-pA1RExVpbjqjMUfwg",
+      "judul": "Cultural & Societal Changes of the Second Industrial Revolution",
+      "deskripsi": "Cultural & Societal Changes of the Second Industrial Revolution",
+      "alt_text": "an old black and white photo of men working on machinery in a factory with lots of windows",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz6fWv0RNmC8vIS9kt2gXYAjNypGrms-pA1RExVpbjqjMUfwg/",
+      "url_thumbnail": "https://i.pinimg.com/236x/d3/ad/48/d3ad48a7811484ff956e69d06833e9df.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 186
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/d3/ad/48/d3ad48a7811484ff956e69d06833e9df.png",
+      "resolusi": {
+        "lebar": 1000,
+        "tinggi": 790
+      },
+      "rasio": 1.2658,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "ss",
+        "username": "yasss_en",
+        "url_profil": "https://www.pinterest.com/yasss_en/",
+        "avatar": "https://i.pinimg.com/75x75_RS/37/54/d3/3754d3570d329a8138887758702d65b5.jpg"
+      },
+      "board": {
+        "nama": "La Révolution",
+        "id": "1056657200012779223",
+        "url": "https://www.pinterest.com/yasss_en/la-r%C3%A9volution/",
+        "jumlah_pin": 38
+      },
+      "domain_sumber": "phlextek.com",
+      "url_sumber_asli": "https://phlextek.com/blog/f/cultural-societal-changes-of-the-second-industrial-revolution",
+      "interaksi": {
+        "simpan": 4,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "industrial revolution history",
+      "pin_id": "e1_AfqPShxqnmGEjDm_IVlcKXJF1F5rwxpUAQlK9DsBuaj1O2MWTObjjA",
+      "judul": "Industrial Revolution Overview: Infographic - History Crunch",
+      "deskripsi": " ",
+      "alt_text": "the history of industrial revolution info",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxqnmGEjDm_IVlcKXJF1F5rwxpUAQlK9DsBuaj1O2MWTObjjA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/94/fb/ab/94fbabe809d3066acc9b81ae39a738ea.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 552
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/94/fb/ab/94fbabe809d3066acc9b81ae39a738ea.png",
+      "resolusi": {
+        "lebar": 816,
+        "tinggi": 1909
+      },
+      "rasio": 0.4274,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Pinterest Preview historycrunch_com",
+        "username": "preview_historycrunch_com",
+        "url_profil": "https://www.pinterest.com/preview_historycrunch_com/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Inspo",
+        "id": "260716334617709514",
+        "url": "https://www.pinterest.com/preview_historycrunch_com/_inspo/",
+        "jumlah_pin": 0
+      },
+      "domain_sumber": "historycrunch.com",
+      "url_sumber_asli": "https://www.historycrunch.com/industrial-revolution-overview-infographic.html",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "industrial revolution history",
+      "pin_id": "e1_AfqPShworXUNw0QXi8WT6zMDr0tRF2j-iH7hAM1vCP3xzaO2ALtf",
+      "judul": "Industrial Revolution",
+      "deskripsi": "The Industrial revolution changed everything. From city designs to the way of living, the rise of child labor grew for of new \"technology\".",
+      "alt_text": "The Industrial revolution changed everything. From city designs to the way of living, the rise of child labor grew for of new \"technology\". 1973 Nantes Mid Air Collision, Pripyat Chernobyl Wallpaper 1920x1080, 1911 Locomotive Boiler Explosion, Feyenoord 1970, Old Riot, Historical Explosion Images, Abandoned Factory With Smokestacks, Frederick Winslow Taylor, Old Military Machinery",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShworXUNw0QXi8WT6zMDr0tRF2j-iH7hAM1vCP3xzaO2ALtf/",
+      "url_thumbnail": "https://i.pinimg.com/236x/70/0d/23/700d23d82beafff5e2c90254491f7b7c.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 292
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/70/0d/23/700d23d82beafff5e2c90254491f7b7c.jpg",
+      "resolusi": {
+        "lebar": 506,
+        "tinggi": 627
+      },
+      "rasio": 0.807,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Transfer Squad",
+        "username": "transfersquad19",
+        "url_profil": "https://www.pinterest.com/transfersquad19/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Albino Salinas",
+        "id": "830069843759313761",
+        "url": "https://www.pinterest.com/transfersquad19/albino-salinas/",
+        "jumlah_pin": 33
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 5,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "industrial revolution history",
+      "pin_id": "e1_AfqPShzC-ByNZCJYKbAoeb-h5J57UkTFubP1l69OUoAuBJnTuM-cqA",
+      "judul": "The Industrial Revolution: A Deep Analysis of Its Key Inventions",
+      "deskripsi": " ",
+      "alt_text": "an old black and white drawing of factories",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzC-ByNZCJYKbAoeb-h5J57UkTFubP1l69OUoAuBJnTuM-cqA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/13/94/bd/1394bd6ea00af181f1dca8c972390d2f.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 146
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/13/94/bd/1394bd6ea00af181f1dca8c972390d2f.png",
+      "resolusi": {
+        "lebar": 750,
+        "tinggi": 464
+      },
+      "rasio": 1.6164,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Pinterest Preview medium_com",
+        "username": "preview_medium_com",
+        "url_profil": "https://www.pinterest.com/preview_medium_com/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Inspo",
+        "id": "1136103512189811503",
+        "url": "https://www.pinterest.com/preview_medium_com/_inspo/",
+        "jumlah_pin": 1646709
+      },
+      "domain_sumber": "medium.com",
+      "url_sumber_asli": "https://medium.com/@Civilization-Insights/the-industrial-revolution-a-deep-analysis-of-its-key-inventions-b66e3eeba4c5",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "industrial revolution history",
+      "pin_id": "e1_AfqPShyrhTj00yS9qt6W0P4E42n64mlapy1sFg6y1eNAMa9gSRCpwQ",
+      "judul": "All About History Book of the Industrial Revolution United Kingdom Magazine (Digital)",
+      "deskripsi": "Discover the remarkable rise of the machines that transformed Britain into a global powerhouse and meet the incredible people that made them possible.",
+      "alt_text": "an advertisement for the industrial revolution",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyrhTj00yS9qt6W0P4E42n64mlapy1sFg6y1eNAMa9gSRCpwQ/",
+      "url_thumbnail": "https://i.pinimg.com/236x/47/cb/83/47cb839ce015579443af6d8681b80918.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 304
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/47/cb/83/47cb839ce015579443af6d8681b80918.jpg",
+      "resolusi": {
+        "lebar": 652,
+        "tinggi": 842
+      },
+      "rasio": 0.7743,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "DiscountMags.com",
+        "username": "discountmags",
+        "url_profil": "https://www.pinterest.com/discountmags/",
+        "avatar": "https://i.pinimg.com/75x75_RS/03/d5/d4/03d5d4b57482f64d7af076e01045b852.jpg"
+      },
+      "board": {
+        "nama": "Products",
+        "id": "133630382632707080",
+        "url": "https://www.pinterest.com/discountmags/_products/",
+        "jumlah_pin": 2177514
+      },
+      "domain_sumber": "discountmags.com",
+      "url_sumber_asli": "https://www.discountmags.com/magazine/all-about-history-book-of-the-industrial-revolution-united-kingdom-digital?a=pinterest&utm_source=pinterest&utm_medium=pla",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 6,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "industrial revolution history",
+      "pin_id": "e1_AfqPShwmuuP2qe5THcRvL1FcdDcTaN6jyfaL2trdPKSD3MYS_MHe",
+      "judul": "Industrial Revolution",
+      "deskripsi": "Social Science",
+      "alt_text": "the industrial revolution is depicted in this info sheet, and shows how it would look like",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwmuuP2qe5THcRvL1FcdDcTaN6jyfaL2trdPKSD3MYS_MHe/",
+      "url_thumbnail": "https://i.pinimg.com/236x/09/84/43/098443ea2c06ed9520976db59877c9cb.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 336
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/09/84/43/098443ea2c06ed9520976db59877c9cb.png",
+      "resolusi": {
+        "lebar": 864,
+        "tinggi": 1232
+      },
+      "rasio": 0.7013,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Em .....",
+        "username": "emmacola22",
+        "url_profil": "https://www.pinterest.com/emmacola22/",
+        "avatar": "https://i.pinimg.com/75x75_RS/33/2c/57/332c572b8c60be6f9e8ab9fd43b61aa5.jpg"
+      },
+      "board": {
+        "nama": "new school",
+        "id": "667588413454205152",
+        "url": "https://www.pinterest.com/emmacola22/new-school/",
+        "jumlah_pin": 853
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 19,
+        "komentar": 0
+      },
+      "urutan": 7,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "industrial revolution history",
+      "pin_id": "e1_AfqPShzoxOsei997JP8PbbDZrzTumZknSas76S_wQgQPT_CKIzaG",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "two men working on machinery in an industrial factory",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzoxOsei997JP8PbbDZrzTumZknSas76S_wQgQPT_CKIzaG/",
+      "url_thumbnail": "https://i.pinimg.com/236x/19/8e/4c/198e4c6aaf1c81b99efc1701d584debb.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 326
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/19/8e/4c/198e4c6aaf1c81b99efc1701d584debb.jpg",
+      "resolusi": {
+        "lebar": 735,
+        "tinggi": 1017
+      },
+      "rasio": 0.7227,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "caio alves",
+        "username": "caio555alves",
+        "url_profil": "https://www.pinterest.com/caio555alves/",
+        "avatar": "https://i.pinimg.com/75x75_RS/be/10/ab/be10abc9b0f322c246d7a25cc5546c85.jpg"
+      },
+      "board": {
+        "nama": "$0$",
+        "id": "778208079300190415",
+        "url": "https://www.pinterest.com/caio555alves/0/",
+        "jumlah_pin": 11
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 7,
+        "komentar": 0
+      },
+      "urutan": 8,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

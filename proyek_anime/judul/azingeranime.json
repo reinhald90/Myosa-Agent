@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Mazinger Z anime",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Mazinger%20Z%20anime",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:01:23.139Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVreVZsZHpOVll4U1hwVWFsWlhVak5vVkZaSE1WZFNhelZXVm14U1dGSXlhRkJYVm1ONFZHMVdSMVZzYkdwU2JrSnpWbXhvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVm1SSlVXdDBZVkpGUlhoWk1WcExWbFpXY2s1V1pGTldiR3QzVm1wR1lWVXhTbkpPVlZwUVZsWmFWVlpyVlRGVU1WcHhVVmhvVDJKR1NsZFhhMVl3WVVVeFdWRnNiRmRpUjJoNlZqSXhWMk14VG5WU2JGWlhaV3RhYUZkc1pEUmtNazVYVW14c2FGSlVWbTlaVkVvelRVWmFSVkp0ZEZoaVZscElXVEJXVjFWdFNsaGhSa0phVmpOU2VWcEVSbE5YVjA1SVRsVTFUbEpHU1RGV2JHTjNaVVpSZUZkcldtaE5NMEpXVkZaYVMxUXhVbFpXVkVaUFlrVTFXbGxWV2tOV01VcFpVVzV3VjAxdVVuWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeFNjbFpVUmxkV01Ga3lWVEp6TlZZeFNsVlNWRUpYVWpOU1ZGVXlNVmRTYXpGWlVteHdiR0V4Y0ZCWGJHUTBZekExVjFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsVllrWndTRmxVVG05V1YwVjRVMjVzWVZac1ZYaGFSVnBUVjFkR1JrOVdUbE5OVlc5M1ZtdGFWMVV4Vm5KTlNHUk9WbXhhVlZacldrdGhSbHB5VjI1a2FtSkhVbHBaTUZaaFZHc3hSVlp1YUZaV2VrWjJWa1JHU21ReFdsVlNiR2hvVFZWd1ZGWkdWbFpOUjFaWFdrWldWMkY2Vms5WmExcDNaVlpaZUZkc1RsZE5hM0JIVkd4V2IxWkdaRWhsUlRsaFZqTm9hRmt5ZUZOV01YQkdZMFUxYUdWc1NURldiRnB2WkRGU2MxZFlhRmhpYTNCV1dXeG9RMk5XY0VWUlZFWlVVbTFTV2xsVlduZFhSazVJWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUZCU1JsVXhWRzF3Vm1Wck1WVlZXR3hPVmtWcmVsUnNVazVOYXpGd1kwVm9WbFpZWkhoYWExSlhZa1pzVlZkWVpFOVdSV3Q0VkZaU2FtVldiSEZUYldoT1lsWkZlRlJyVW01TlJUVTJWRlJDVGxZd2EzcFhWRXBXVFVVeFZWcEhkRTVsYkd3elZHMHhWazFXYkZoV1dHUmhZbFpzTmxSc1pFNWtNRGxWWWtkd1RsSkdWalZVYlRGV1RXeHdWVkpVUmxCV1JXdDNWRzV3VDA5R1VuSldiR2h0VVZRd09XWkVaekZQVkZreFRYcEZNRTFxUlhsT2VsVjZUbXBKY1ZJeFJrMUxibmhzVGxSRk0xcEVVWGxaVkd4dFdYcG9hVmx0V21oYVJGSnNUVlJLYUU1cVZYZE5WRUV3VGxkU2FWbHFSbXRhYW1zd1dsZE9hMDU2YkdsUFZGSnJXa1JaZUUxVVRYbE9WMVpyVFhwbk1rOVhUbWhhVkZwc1prVTFSbFl6ZHowPXxVSG81U1ZKclVURlRiRTVwWkVWYVJsVlVNV1pOYWxabVRGUkdPRTlFVlRWT2FsVjZUVlJSZVUxVVNUTk9WRTB5VFdsd1NGVlZkM0ZtUjFacVdXcGFiRTlFVW0xTlJHTjVUVzFSTVUxWFZtMU5NbFV3VFdwQk0wNUVVVE5PVjBsNFQxZE9iVTB5VFRCT1ZGcG9UVEpWTVU1NlFUTk5la3BzVDFSU2JFMUVRVEJOUkZFd1RtMVdhbGx0VFhwYVZFSTRWR3RXV0daQlBUMD18Tm9uZXw4NTk2NTMxNDIxMjc1MzYyKkdRTCp8ODk3MTMxYjYwNzBhMzgyMWFjOTAxNDllZTE4N2RlNzM3YzMwNzI0ODgyODMwMjJkNzZhYWJhOWY4OGFhNmEyZXxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Mazinger Z anime",
+      "pin_id": "e1_AfqPShyv594TBYTp--xOVCTuoxC8eIJhkIyt6dDHswdLsnw-LZhi",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "Big Robots, Japanese Robot, Mecha Anime, Robot Art, 壁紙 かわいい, Me Me Me Anime, Cool Gadgets, Cool Artwork, Cartoon Wallpaper",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyv594TBYTp--xOVCTuoxC8eIJhkIyt6dDHswdLsnw-LZhi/",
+      "url_thumbnail": "https://i.pinimg.com/236x/cd/81/fc/cd81fcfa2775ff2cd3bfb523db768ec6.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 512
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/cd/81/fc/cd81fcfa2775ff2cd3bfb523db768ec6.png",
+      "resolusi": {
+        "lebar": 1320,
+        "tinggi": 2868
+      },
+      "rasio": 0.4603,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Jose Muñoz Muñoz",
+        "username": "joseanm26",
+        "url_profil": "https://www.pinterest.com/joseanm26/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Fondo de pantalla para teléfonos",
+        "id": "663507026290827423",
+        "url": "https://www.pinterest.com/joseanm26/fondo-de-pantalla-para-tel%C3%A9fonos/",
+        "jumlah_pin": 1280
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 128,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Mazinger Z anime",
+      "pin_id": "e1_AfqPShw9LvZjGlr-zBYyBa1W8h0crPibm6NDZeVArnGW3yJSki5K",
+      "judul": "マジンガーZ",
+      "deskripsi": " ",
+      "alt_text": "an animated image of a robot standing in front of a mountain",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShw9LvZjGlr-zBYyBa1W8h0crPibm6NDZeVArnGW3yJSki5K/",
+      "url_thumbnail": "https://i.pinimg.com/236x/43/ee/c4/43eec4b1cb86a06c7f8c623ef8eea767.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/43/ee/c4/43eec4b1cb86a06c7f8c623ef8eea767.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 1308
+      },
+      "rasio": 0.5627,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "kats62",
+        "username": "horikatsuhiko",
+        "url_profil": "https://www.pinterest.com/horikatsuhiko/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "マジンガーz",
+        "id": "560627922303372712",
+        "url": "https://www.pinterest.com/horikatsuhiko/%E3%83%9E%E3%82%B8%E3%83%B3%E3%82%AC%E3%83%BCz/",
+        "jumlah_pin": 19
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 97,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Mazinger Z anime",
+      "pin_id": "e1_AfqPShxBpVjNxKDB27xSQu2imb_UWDLTIDnucE5f_weMoDFp4Gkj",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an image of a robot that is in color",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxBpVjNxKDB27xSQu2imb_UWDLTIDnucE5f_weMoDFp4Gkj/",
+      "url_thumbnail": "https://i.pinimg.com/236x/f3/06/96/f3069614859797ecf6acbedb88151128.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 516
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/f3/06/96/f3069614859797ecf6acbedb88151128.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 1611
+      },
+      "rasio": 0.4569,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Alexander Picado",
+        "username": "alpg04",
+        "url_profil": "https://www.pinterest.com/alpg04/",
+        "avatar": "https://i.pinimg.com/75x75_RS/9d/63/76/9d637666dad1d4a512a04aca0ca7ab39.jpg"
+      },
+      "board": {
+        "nama": "Alex",
+        "id": "666392144801860522",
+        "url": "https://www.pinterest.com/alpg04/alex/",
+        "jumlah_pin": 37
+      },
+      "domain_sumber": "i.pinimg.com",
+      "url_sumber_asli": "https://i.pinimg.com/736x/16/89/52/16895261c13df667521b4800edc5c7e6.jpg",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Mazinger Z anime",
+      "pin_id": "e1_AfqPShzfTqmUFskc4dNXIAU9QwXsTCA5rJxpcqcMZUZeZSGUg0Gr",
+      "judul": "Mazinger Z",
+      "deskripsi": "Un día como hoy pero de 1972 se estrenaba en la televisión japonesa el anime de Mazinger Z. #anime #manga #japon #japan #otaku #watashimo #mazingerz #mazinger",
+      "alt_text": "an animated image of a robot that is flying through the air",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzfTqmUFskc4dNXIAU9QwXsTCA5rJxpcqcMZUZeZSGUg0Gr/",
+      "url_thumbnail": "https://i.pinimg.com/236x/58/6a/96/586a96f2d49657042f275ddc40212d05.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/58/6a/96/586a96f2d49657042f275ddc40212d05.jpg",
+      "resolusi": {
+        "lebar": 1200,
+        "tinggi": 2133
+      },
+      "rasio": 0.5626,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Mauro Brito",
+        "username": "importtechusa",
+        "url_profil": "https://www.pinterest.com/importtechusa/",
+        "avatar": "https://i.pinimg.com/75x75_RS/b3/52/9e/b3529e8eba045027bbd7e785143e877d.jpg"
+      },
+      "board": {
+        "nama": "Cine y Tv",
+        "id": "675680819033894301",
+        "url": "https://www.pinterest.com/importtechusa/cine-y-tv/",
+        "jumlah_pin": 501
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 69,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Fullmetal Alchemist",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Fullmetal%20Alchemist",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:02:17.492Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVlZOVlV4U2xkV2FrNVhVbXh3VkZsWE1WZFdhemxYVm0xb2JHRXhjRkJYYkdRMFkyMVJlRlZzWkZaaE1IQlBWRlZvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVlRGSVZXeGtWV0pHY0ROVmJGcEhWbFpLYzFGc1RsTldNMk40Vm10ak1XUXlSblJXYkZwUFZtMW9XVlpyV2t0VlJscHlWbTFHYW1KR1NubFhhMVUxWVVkR05sSnNiRmRXZWtaMlZsVmFTbVZIVGtsU2JGWk9VbXR3U0ZaSGVGWk9Wa3BYVm14V1VtRjZWbFJVVmxaYVpXeFplV1ZHVGxaaGVrWlhWR3RvYzFaWFNsbGhSVGxXWVd0YVRGcEZXbE5qTVZaelUyMTBUbGRGU2xkV2FrbDRaREZTY2sxWVRtaGxhMHBXVkZaa1UxUkdiRmhqZWtaWVVtdHdWbFZ0Y3pGVk1VcHlZMGh3VjFKRlNuWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpVUmxOV2EzQldWVmR6TVZZeFNYZE9SRVpYVWtWYVZGa3ljM2hXYXpGVlYyeG9WMUpWY0ZCV2JYUlhVbTFXYzFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsVlRXeGFNRmxWYUV0V1ZURkhVMnhPVlZaV2NIcFViWGgyWlcxR1IyTkhlR2xTYmtJMFZtdGplR1F4Um5SV2JGcFBWMFpLVlZsc2FHOVZWbHB4VVc1a2FrMVdTbHBaTUZwTFZERktkR1ZHYkZkV2JXaHlWako0WVZJeFdsbGhSbFpYVm10d05WWkhkRlpOUjFaWFZHeFdWV0pGU2xoVVZsWmFaV3hhUjFac1RtcGhla0kwV1ZST2MxZEdXa2RUYkVaV1lURndlVnBYZUd0ak1WWnlVMnM1VjJKclNqUlhWM1JyVFVaV1IxTnJaRmRoYkZwWldXdGFTMlJzYkZkV1ZFSnNWbXhLV2xkclZUVmhWMHAwWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1JrWTBWR3RTUmswd01YRmhlbFpQVmtVd2VWUnJVa1prTURVMVkwVm9WbFpZWkhoYWExSkNaVVV4UlZGWWJGcGhiV013VjFod2IySlZOVmhXV0doaFVrVktjRlF4VW1wbFJUbElVMVJLV21GdGFIQlhhMUp1WkRGd1dGVnRhRTloYTBwelYxWmtXazVGT1ZWWk0yeGFZV3hhYjFSc1pGcE9WVEZZVjFSS1RtSlZWalJVVnpGT1RsVTVSVlJZYUZwV1JVcDBWREZrWVU5R1VuSldiR2h0VVZRd09XWkVSVEJOVkZGNFRucEpOVTlVVlhwT2FsRjRUVVJqY1ZJeFJrMUxibmMwVGtSQk1scFVVVEJaZWtsNVRtMVpkMDF0V1RWWmJVMTZUVlJOTUUxVWJHdE9SRkV4VG0xSk0xbFhTVEpOVkZwb1RrUlZORTR5VW1sWlYwNXJUVmRSTlZsNlFtcE9hbHBvV1hwUmVWcHFXVFZPUkVFMVprVTFSbFl6ZHowPXxVSG80TTB3eWJFVldWR2hRV1Zka01FNUVNV1pOYWxabVRGUkdPRTFVVVhoT1JFVXpUV3ByTlU1VVRUSk9SRVYzVG5sd1NGVlZkM0ZtUjFFMVRVUmplRnBxVlhsUFIwa3lXVlJSZWs1SFRUVk9hbFpxVG1wU2FWcEhSbXBPVkdONlRVUkpNRTU2U20xTlJGRXdUMGRKTVZscVFtbFplbWN6VFhwQ2JVOVhXVEpOVkVFd1RucFpNazVxVFhwTk1rWTRWR3RXV0daQlBUMD18Tm9uZXwxNDE0MTcyOTk1MzY0MTA3KkdRTCp8OTY1YTdiNjVmYzkyNDU5OTYxNmFiZDMwNDA1ZGE2MTIwMTMxMjI5MjE4ZWZhNmRjMGYxYjQ5OGEwNGUzMzVjOXxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Fullmetal Alchemist",
+      "pin_id": "e1_AfqPShxfzngRgU1MkqO44WHpW4eP5NYnxB2Pt8_ZcOpqaUGuBH9v",
+      "judul": "edward elric",
+      "deskripsi": "fullmetal alchemist",
+      "alt_text": "fullmetal alchemist Fullmetal Pfp, Fullmetal Alchemist Brotherhood Pfp, Full Metal Alchemist Icon, Fullmetal Alchemist Icon, Edward Pfp, Edward Elric Icon, Full Metal Alchemist Edward, Fullmetal Alchemist Pfp, Fmab Pfp",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxfzngRgU1MkqO44WHpW4eP5NYnxB2Pt8_ZcOpqaUGuBH9v/",
+      "url_thumbnail": "https://i.pinimg.com/236x/06/d2/9f/06d29f63e1f5715788a516c844d95dea.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/06/d2/9f/06d29f63e1f5715788a516c844d95dea.jpg",
+      "resolusi": {
+        "lebar": 750,
+        "tinggi": 1334
+      },
+      "rasio": 0.5622,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Mira",
+        "username": "3rch42",
+        "url_profil": "https://www.pinterest.com/3rch42/",
+        "avatar": "https://i.pinimg.com/75x75_RS/2b/3d/bc/2b3dbc622a3c97539b8bacb192ca4aa5.jpg"
+      },
+      "board": {
+        "nama": "FMAB",
+        "id": "859976560035208567",
+        "url": "https://www.pinterest.com/3rch42/fmab/",
+        "jumlah_pin": 18
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 1232,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Fullmetal Alchemist",
+      "pin_id": "e1_AfqPShxwZ8sCmVPOfVP2HTTIkHNwhGUYR-buFrv6zLEDpMQ3q3T6",
+      "judul": "Papel de parede Full Metal Alchemist",
+      "deskripsi": "Papel de parede Full Metal Alchemist 4K",
+      "alt_text": "a drawing of a person sitting under a tree with an orange sky in the background",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxwZ8sCmVPOfVP2HTTIkHNwhGUYR-buFrv6zLEDpMQ3q3T6/",
+      "url_thumbnail": "https://i.pinimg.com/236x/b1/88/a0/b188a0b84222f943102721cc19e01ccd.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/b1/88/a0/b188a0b84222f943102721cc19e01ccd.png",
+      "resolusi": {
+        "lebar": 1882,
+        "tinggi": 3344
+      },
+      "rasio": 0.5628,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Salo Leite",
+        "username": "salol0923",
+        "url_profil": "https://www.pinterest.com/salol0923/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "Pins criados por você",
+        "id": "842173267759237561",
+        "url": "https://www.pinterest.com/salol0923/_quick_creates/",
+        "jumlah_pin": 1
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 472,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Fullmetal Alchemist",
+      "pin_id": "e1_AfqPShzXwvZLy2TMie5QFKDatqEgVkSxpMXQP1J8iXQjW8I7Kjjx",
+      "judul": "",
+      "deskripsi": "Nostalgic duos at Peace with his friends (part-2)\n.\n.\n..\n.\nFollow for more → @aiartsensei_\n.\n.\n.\n.\n#nostalgic #duos #cartoonduos #oldmemories #qualitywallpapers #hdwallpapers #emotional #bestfriends #friendship #bond #goldenmemories #tomandjerry #pokemon #ben10alienforce #doreamon #couragethecowardlydog #scoobydoo #shinchan #girmrepear #mrbean",
+      "alt_text": "two people standing in the grass looking up at the sky with stars above them,",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzXwvZLy2TMie5QFKDatqEgVkSxpMXQP1J8iXQjW8I7Kjjx/",
+      "url_thumbnail": "https://i.pinimg.com/236x/cb/a9/42/cba9429c4f2fd14274fafdbb59c7687c.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 419
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/cb/a9/42/cba9429c4f2fd14274fafdbb59c7687c.jpg",
+      "resolusi": {
+        "lebar": 1080,
+        "tinggi": 1920
+      },
+      "rasio": 0.5625,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Tanshen",
+        "username": "tausifchowdhury42",
+        "url_profil": "https://www.pinterest.com/tausifchowdhury42/",
+        "avatar": "https://i.pinimg.com/75x75_RS/e0/a1/88/e0a1886f688d62303a3eaf69fc7042bd.jpg"
+      },
+      "board": {
+        "nama": "Quick Saves",
+        "id": "971722125789136139",
+        "url": "https://www.pinterest.com/tausifchowdhury42/_quick_saves/",
+        "jumlah_pin": 739
+      },
+      "domain_sumber": "instagram.com",
+      "url_sumber_asli": "https://www.instagram.com/p/DVYXPzpDXKv/?img_index=9",
+      "interaksi": {
+        "simpan": 85,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Fullmetal Alchemist",
+      "pin_id": "e1_AfqPShxbgVJdakRxCs8tQgH3B9gm9cJfFCc-9TIS_gslasLLrTzT",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an anime character with black hair and blue uniform holding flowers in his hand while looking at the camera",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShxbgVJdakRxCs8tQgH3B9gm9cJfFCc-9TIS_gslasLLrTzT/",
+      "url_thumbnail": "https://i.pinimg.com/236x/62/4b/dd/624bdda0fd1d0194e9f0b2fe707566c5.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 274
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/62/4b/dd/624bdda0fd1d0194e9f0b2fe707566c5.jpg",
+      "resolusi": {
+        "lebar": 773,
+        "tinggi": 900
+      },
+      "rasio": 0.8589,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "OllyW",
+        "username": "ollyweasley",
+        "url_profil": "https://www.pinterest.com/ollyweasley/",
+        "avatar": "https://i.pinimg.com/75x75_RS/7b/5b/a3/7b5ba3d40917cafbe424bc23ca9389be.jpg"
+      },
+      "board": {
+        "nama": "Fullmetal ",
+        "id": "648237008804803670",
+        "url": "https://www.pinterest.com/ollyweasley/fullmetal/",
+        "jumlah_pin": 225
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 584,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

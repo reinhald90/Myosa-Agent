@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "kata_kunci": "japanese animation history",
+    "sumber": "https://www.pinterest.com/search/pins/?q=japanese%20animation%20history",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T07:35:07.660Z",
+    "filter_media": "foto",
+    "batas_limit": 5,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 5,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVlZNVll4U1hkTlZGSlhVa1ZhVkZWdE1WZFdhekZWVjJ4T1YxSnJjRkJXVjNSaFVtMVdSMVZZWkZaaVZGWnlWRlZvVTJWV1pISlhhM1JYVm10V05sVldVbE5XVmxwWVZXdGtZVlpzY0hwVWJURkhUbXhLY2s5V1pGTmhNV3cyVm10U1IyRXhVbkpPVmxwUFZsZG9WbGxzWkRSVlZsWnlWbXhrVDJKR1NubFdWelZQWVZaYWRWRnNXbFpXZWtaNlZrY3hWMk5yTVZWVWJGWnBWMFZLTVZkc1ZsWk5WMDVYWWtSYVUyRjZWbTlaYkdSdlpXeGFSVkZzVGxwV01IQkhWR3hXVjFkSFNsbFJiV2hXWVRKUk1Ga3dXbEprTVZaelYyczFhR1ZzV2tkV01uUnJUVVpSZVZadVVscE5NMEpXVkZaYVMxWXhVbFZSVkZaWVVtczFNRnBWV25kaVIwcFpZVWhhVjFJemFIWlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpZYUZkV2JYY3lWVzE0UTFZeFNsZFhWRVpYVW0xb00xVnRjekZTYXpGV1ZteGFWMUpXY0ZKV1YzUnJZVEF3ZUZSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsYVZqQndWMWxyVWxOV1YwVjVWV3M1VldFeGNIbGFWbHByVmxaS2NrNVdaRk5YUlVvMlZtcEdiMlF5VFhsU2ExcE9WbFphVjFsc2FHOVpWbkJZWkVoS2JHSkdSalJXVjNSUFlWWmFWVkpyYkZkU2JFcEVWMVprUjJNeFpIVlNiRlpYWWtWd1RGWkhkR0ZrTVdSSFdrWldWbUY2VmxSVmFrWkxaREZhUjFkc1RsUmlWa1l6Vkd4V1YxZEdaRWhsUmtKVlZqTlNhRmt4V2xOWFJURldUbGQ0YUdWdGVGZFdhMXB2WXpGa2RGWnVTbGRoYkVwWldWUktVMVl4VW5KWGJrNVBZa1ZhV2xsVlZUVmhWMHAwWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1JWVjZWR3hTY21WRk1YRlVXR2hRVWtWRmQxUnNVbTVPUlRGRVkwVm9WbFpZWkhoYWExSmFaV3MxTmxadGVFNWxhMFkxVkZSS1UySkdhM2xVV0doYVpXc3hObGRXWkZaa01ERklWVlJTWVZKRlNuTlhXSEJEWVZad1ZWZHRNVTVXTURBd1ZHdFNTazFyTlZoVlZGSmFZbFpyZUZReFVscE5SbXcyVTFob1dsWkZNREZVVjNCdVpEQTFSVkZ0TVU5TmExVjNWMVJLUzA5R1VuSldiR2h0VVZRd09XWkVSWGhPZWxVMVRWUkplazFVWjNkT1JGVTBUMFJCY1ZJeFJrMUxibmN6VDFSa2EwNUVaM2xOVkVVd1RYcEJNazVYVVRCTmJWWnFUMFJqZVU5SFJUUlBWRXBzVDBSSmVrMXFaR2xaZW1ONVdsUkJlVnB0U1hsYVZFMDBXV3BuTlZwRVp6Uk9hbHByVFRKWmQwNTZWbXhPVkdOM1prVTFSbFl6ZHowPXxVSG81UlZsdVduQmxiRlUwWTJrNVFtSjZNV1pOYWxabVRGUkdPRTFVUlROT1ZHdDRUV3BOZUU5RVFUQk9WR2MwVFVOd1NGVlZkM0ZtUjAxNFRtcGpNVnBFVlhsT1IwNXBUbFJTYWsxcVVYaFBSRkpxV2tSbk5GcEVWbTFOUjBWM1RVUldhVTFFVlRGT1ZFazFXV3BOTlUxSFRUUk9SMDE1VFVSSk5GbFhVWGROVkdoc1RUSkZOVTB5U1RST2VtUTRWR3RXV0daQlBUMD18Tm9uZXwxMTc1OTEyMzE4MDQ1ODgwKkdRTCp8MTNjY2Y0OTY3Y2FmYTc1NGE4YTVjN2FlZTc3Mjg4OTE2NTY4ODI4NWZiZGVkMTIzMDEyMWJhNTJkMmMzMzA4N3xORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "japanese animation history",
+      "pin_id": "e1_AfqPShz22TOEzQJrHFb9ZASsZxqD0xxyWKnrLU-OFHzwSJFR7A6C",
+      "judul": "The Origins of Anime: Watch Free Online 64 Animations That Launched the Japanese Anime Tradition",
+      "deskripsi": "Japanese animation has a way of seeming perpetually new and daring, but it now goes back at least a century.",
+      "alt_text": "an old man sitting in a chair next to another man",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShz22TOEzQJrHFb9ZASsZxqD0xxyWKnrLU-OFHzwSJFR7A6C/",
+      "url_thumbnail": "https://i.pinimg.com/236x/1f/d8/0d/1fd80d34964b47d2b8af960825e2d4bd.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 154
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/1f/d8/0d/1fd80d34964b47d2b8af960825e2d4bd.png",
+      "resolusi": {
+        "lebar": 796,
+        "tinggi": 520
+      },
+      "rasio": 1.5308,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "P Scoville",
+        "username": "michael799",
+        "url_profil": "https://www.pinterest.com/michael799/",
+        "avatar": "https://s.pinimg.com/images/user/default_75.png"
+      },
+      "board": {
+        "nama": "How Cool Is This?",
+        "id": "305330118426135395",
+        "url": "https://www.pinterest.com/michael799/how-cool-is-this/",
+        "jumlah_pin": 2661
+      },
+      "domain_sumber": "openculture.com",
+      "url_sumber_asli": "http://www.openculture.com/2017/03/watch-free-online-64-animations-that-launched-the-japanese-anime-tradition.html",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "japanese animation history",
+      "pin_id": "e1_AfqPShwANcecj8pYPewsgjyEInc5cr-XfdObbJqUFn9qJs3FLYGP",
+      "judul": "Namakura Gatana 1917 HD 4K-ish  Restoration. Blunt Sword. EARLY or FIRST ANIME. sumerias1",
+      "deskripsi": "The Origins of Anime: Watch Free Online 64 Animations That Launched the Japanese Anime Tradition | Open Culture",
+      "alt_text": "an image of two cartoon characters on skateboards",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwANcecj8pYPewsgjyEInc5cr-XfdObbJqUFn9qJs3FLYGP/",
+      "url_thumbnail": "https://i.pinimg.com/236x/be/33/40/be3340a72539c61ceb38d8b7fc3dc41c.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 177
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/be/33/40/be3340a72539c61ceb38d8b7fc3dc41c.png",
+      "resolusi": {
+        "lebar": 480,
+        "tinggi": 360
+      },
+      "rasio": 1.3333,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "png",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Luna Carrara",
+        "username": "Luna_Marble",
+        "url_profil": "https://www.pinterest.com/Luna_Marble/",
+        "avatar": "https://i.pinimg.com/75x75_RS/d3/80/ee/d380eed3b11fd61973a5b4814c652934.jpg"
+      },
+      "board": {
+        "nama": "Japan Miscellany",
+        "id": "718042803028652269",
+        "url": "https://www.pinterest.com/Luna_Marble/japan-miscellany/",
+        "jumlah_pin": 95
+      },
+      "domain_sumber": "youtube.com",
+      "url_sumber_asli": "https://www.youtube.com/watch?v=UFeL9vFTVeQ",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "japanese animation history",
+      "pin_id": "e1_AfqPShzAOwhAHYSiNAdTMP68T3EozFFWHmnr51rjsLhhp8_gABgm",
+      "judul": "Des dizaines de films d’animation japonais gratuits tombent dans le domaine public",
+      "deskripsi": "Des dizaines de films d’animation japonais gratuits tombent dans le domaine public",
+      "alt_text": "a black and white photo of a man sitting in a chair with mickey mouse toys",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShzAOwhAHYSiNAdTMP68T3EozFFWHmnr51rjsLhhp8_gABgm/",
+      "url_thumbnail": "https://i.pinimg.com/236x/b6/f6/11/b6f6118b200f5f9ac2a51fc0232476e7.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 175
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/b6/f6/11/b6f6118b200f5f9ac2a51fc0232476e7.jpg",
+      "resolusi": {
+        "lebar": 696,
+        "tinggi": 518
+      },
+      "rasio": 1.3436,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Jepp Jep",
+        "username": "jepjepp",
+        "url_profil": "https://www.pinterest.com/jepjepp/",
+        "avatar": "https://i.pinimg.com/75x75_RS/92/b8/ed/92b8ed0299160033d0adb97ab04405ac.jpg"
+      },
+      "board": {
+        "nama": "Japan spirit",
+        "id": "356980776652501558",
+        "url": "https://www.pinterest.com/jepjepp/japan-spirit/",
+        "jumlah_pin": 950
+      },
+      "domain_sumber": "japanization.org",
+      "url_sumber_asli": "http://japanization.org/films-danimation-japonais-a-voir-gratuitement/",
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "japanese animation history",
+      "pin_id": "e1_AfqPShwq8lfml06qWtOcOPYR8FTCE9KsHUcJ4pgS9JKNpzRt3BuA",
+      "judul": "Descubre la evolución de la animación japonesa desde su nacimiento",
+      "deskripsi": "Recopila toda la información que deberías saber sobre la historia del anime y la industria que lo rodea, desde los estudios más conocidos a los directores más relevantes",
+      "alt_text": "an anime movie poster with various characters in front of the title, which is written in spanish",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwq8lfml06qWtOcOPYR8FTCE9KsHUcJ4pgS9JKNpzRt3BuA/",
+      "url_thumbnail": "https://i.pinimg.com/236x/75/f0/a9/75f0a948b5d642f5eefe2b1c48f85929.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 329
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/75/f0/a9/75f0a948b5d642f5eefe2b1c48f85929.jpg",
+      "resolusi": {
+        "lebar": 734,
+        "tinggi": 1024
+      },
+      "rasio": 0.7168,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "BJCubit",
+        "username": "BJCubit",
+        "url_profil": "https://www.pinterest.com/BJCubit/",
+        "avatar": "https://i.pinimg.com/75x75_RS/19/fd/36/19fd366b6579729878d6019a25bd7521.jpg"
+      },
+      "board": {
+        "nama": "PARA VER, ESCUCHAR Y JUGAR",
+        "id": "417357159157495637",
+        "url": "https://www.pinterest.com/BJCubit/para-ver-escuchar-y-jugar/",
+        "jumlah_pin": 276
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 0,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "japanese animation history",
+      "pin_id": "e1_AfqPShyP0ZKM8dl-Om3OiyqZJi4xlbl-2yQgTzAQ-4bTCEySrWKW",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an old man sitting on top of a chair in front of many movie poster's",
+      "jenis_media": "foto",
+      "is_story_pin": true,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShyP0ZKM8dl-Om3OiyqZJi4xlbl-2yQgTzAQ-4bTCEySrWKW/",
+      "url_thumbnail": "https://i.pinimg.com/236x/01/74/07/0174071aa5a3acbac06e8db04762fcc6.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 287
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/01/74/07/0174071aa5a3acbac06e8db04762fcc6.jpg",
+      "resolusi": {
+        "lebar": 736,
+        "tinggi": 896
+      },
+      "rasio": 0.8214,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "𝓣𝓸𝓶 𝓡𝓲𝓭𝓭𝓵𝓮",
+        "username": "tomriddle20",
+        "url_profil": "https://www.pinterest.com/tomriddle20/",
+        "avatar": "https://i.pinimg.com/75x75_RS/5d/97/0a/5d970a94044061006f3e7300eda211f1.jpg"
+      },
+      "board": {
+        "nama": "Pins by you",
+        "id": "954622520953495343",
+        "url": "https://www.pinterest.com/tomriddle20/_quick_creates/",
+        "jumlah_pin": 2161
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 193,
+        "komentar": 0
+      },
+      "urutan": 5,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

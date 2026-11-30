@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "kata_kunci": "Sailor Moon 1992",
+    "sumber": "https://www.pinterest.com/search/pins/?q=Sailor%20Moon%201992",
+    "metode": "Pinterest internal resource API (BaseSearchResource) via HTTP JSON",
+    "waktu_scrape": "2026-11-29T08:02:11.526Z",
+    "filter_media": "foto",
+    "batas_limit": 4,
+    "halaman_diambil": 1,
+    "jumlah_hasil": 4,
+    "jumlah_duplikat": 0,
+    "cursor_terakhir": "Y2JVSG81V2sxcmNHRlpWM1J5VFVad1YxWlVSbGhXTVVZMldWVlZOVll4U2xWUmFrNVhVbnBXTTFaWE1WZFdhelZXVm14a1dGSXlhRkJYYkdRMFkyMVdSMVZzYUdwU2JIQnpXVlJPVTJWV1pISlhhM1JYVm10V05sVldVbE5XVmxwWVZXeG9XbFpGUmpSVWJYaHJWbFpPZEZKc1RsTmhNV3cyVm10a05HRXhUbkpPVlZwUVZsWmFjRlZxVGxOVlJteFlaVVZhYkZKc1NscFpNRnBoWWtaS1ZWWnJXbHBoTWs0MFZqSXhTMVpyTVVsalJtaFlVMFZLVEZkc1dsWk5Wa3BYVjJ4V1ZtRjZiRmhWYkdRd1RsWmFSMXBJWkZwV01GcFlXV3RvUjFsWFZuSlRiV2hYWVd0S2VWcFhlRk5XTVZaMFVtMXNVMVpHV1hkV1YzaHZZVEZSZVZadVRsaGliRXBXV1d4b1ExSXhjRVZSVkVaVFZteEtWbFV5Y3pWVk1VbDZWR3BPVjFJelFsQlVhMXBTWlVaT2MxcEhSbE5TTWswMVdtdGFWMU5YU2paVmJYaFRWMGRvUmxkc1ZsZGhNV1J6VjFod2FGSkdjRmxaYTJSdVpXeHdWbFpVUmxkV2JFcFdWVmR6TldKSFNrWlhWRVpYVWpOU1ZGWnRNVmRTYXpGVlYyeG9WMUpXY0ZCWFZtUTBWakExYzFSWWJHdFNNMUpYV1d0YVMxSldhM2RWYlRsWVlrWndTVmw2VG5OWFIwVjRVMnRrVlZac1ZURldNRnByVjFkS1IxRnNaRk5OYldneVZtdGFZV0V4V1hsVGJGcE9WMFpLV0Zsc1pEUlZSbXhZWkVoS2JGSnNTbnBYYTFZd1lWWktkVkZyYkZkU2VrWjJWa2R6ZUdOc1dsbGpSbFpZVTBWS1ZGWkdVa0pOUjFaWFZXeHNZVkl3V2xSVVZtaERaR3hhUjFadGRGcFdNRnBYVkd4b1IxWnNXa2RUYkVaWFlUSlNWRmxxUmxOalZrNXlUbGQ0VTFaR1dYZFdWRVpUVXpGc1YxTllaRTVUUjJoWldXdGtVMVl4Y0ZaV1dHaHFWbXRhV2xsclZUVmhWMHAwWVVaR1YxWXphR2haVkVFMVVXeENWVTFVYUU1V1JsWTJWR3RTYWsxRk1YRlZWRVpPVmtVd2VWUnNVa3BOVlRFMVkwVm9WbFpZWkhoYWEyUkxZVVUxVlZKVVZrNVdSMlEwVkcxd1ZtVnNjRVZTVkVwT1pXc3hObFJWWkZOaE1ERlZWMjFvVG1KV1ZqUlVhMUpEWVdzNVNGZHRjRTVXTURWMFYyeFNhMkZyTkhsWFZFNU9VakZHTlZkVVNrNU9SbXQ1VTFSR1dtVnNiRFpYV0hCdVRrVTFSVlJ0Y0U1V01ERXpWMnRrWVU5R1VuSldiR2h0VVZRd09XWkVSVEZOZWxFelRrUkpNRTVVUlhwT2FsVjVUbFJOY1ZJeFJrMUxibmMxV20xUk1sbHRTVFJPZWtVeVdXcG5kMWxYVlhkWk1sVjVXa1JGTWs1WFRUQk5hbVJvVFVkYWEwMTZRVFZPZWtreFdsUmpOVnBYUlRGT01sa3hXVzFKTWsxVVdUTlpha2w0VGpKS2FGcFhSVE5aYlVsNFprVTFSbFl6ZHowPXxVSG81TVZSdVVrNWFNV2hNVlRCU2FsZFVNV1pOYWxabVRGUkdPRTFVVlhwT1JHTXdUV3BSTVUxVVRUSk9WRWt4VFhsd1NGVlZkM0ZtUjFwclRYcFNhRmxxU1hsTmVtczBUbTFSZUU1RVNtdE5NazEzV1dwTk5WbFVWVEJPYlUwMVdXMVdiRTlYU21wTmFtTTFUbXBWTkUxdFdtcE5SR3Q2V1hwa2JGcHFUbXRPVkUxNVRrUnJOVmw2YTNwT01rWTRWR3RXV0daQlBUMD18Tm9uZXwxNTM0NzQyNDUxMzY1MjUzKkdRTCp8OTMwNTRiODdmZWZjOWQ1ZmYxNzBhZmYxNGU3M2RjODhmY2EwYjBlNjQ0MDEyMWE5OGQ5MzZiYTU2MjRlNWI3NXxORVd8"
+  },
+  "hasil": [
+    {
+      "kata_kunci": "Sailor Moon 1992",
+      "pin_id": "e1_AfqPShypOwPSxnEAvvfBTcVYVGEPQ5YMQcXmQ80-fqYG9uQGCo4",
+      "judul": "",
+      "deskripsi": "Sailor Moon (1992-1997)",
+      "alt_text": "Sailor Moon (1992-1997) Sailor Moon Collage, Sailor Moon Group, Sailor Moon Tv Show, Sailor Moon Manga Poster, Sailor Moon Aesthetic Poster, Sailor Moon Poster, Sailor Moon Team, Sailor Moon Poster Prints, Sailor Moon Super S Poster",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShypOwPSxnEAvvfBTcVYVGEPQ5YMQcXmQ80-fqYG9uQGCo4/",
+      "url_thumbnail": "https://i.pinimg.com/236x/31/9d/86/319d86712c65c8974b04657c4153cc5f.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/31/9d/86/319d86712c65c8974b04657c4153cc5f.jpg",
+      "resolusi": {
+        "lebar": 1000,
+        "tinggi": 1500
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Juju",
+        "username": "juwybrownies",
+        "url_profil": "https://www.pinterest.com/juwybrownies/",
+        "avatar": "https://i.pinimg.com/75x75_RS/f2/9b/c1/f29bc11deeafc641d3d6c3b6f5f61fa2.jpg"
+      },
+      "board": {
+        "nama": "aessth",
+        "id": "27162472691862399",
+        "url": "https://www.pinterest.com/juwybrownies/aessth/",
+        "jumlah_pin": 1934
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 1034,
+        "komentar": 0
+      },
+      "urutan": 1,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Sailor Moon 1992",
+      "pin_id": "e1_AfqPShwA6rZSfcoDIAbB2FmXZBh7xPp-cw_QGMe44tDjujK1_30v",
+      "judul": "SAILOR MOON",
+      "deskripsi": "anime poster 1992",
+      "alt_text": "sailor moon from the animated movie sailor moon",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwA6rZSfcoDIAbB2FmXZBh7xPp-cw_QGMe44tDjujK1_30v/",
+      "url_thumbnail": "https://i.pinimg.com/236x/1b/e5/d7/1be5d7aa89436108172176a10402519a.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 354
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/1b/e5/d7/1be5d7aa89436108172176a10402519a.jpg",
+      "resolusi": {
+        "lebar": 750,
+        "tinggi": 1125
+      },
+      "rasio": 0.6667,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "vasw",
+        "username": "vasilikibifsha",
+        "url_profil": "https://www.pinterest.com/vasilikibifsha/",
+        "avatar": "https://i.pinimg.com/75x75_RS/de/98/49/de9849508933a1464767a663507ba9bf.jpg"
+      },
+      "board": {
+        "nama": "anime posters",
+        "id": "600878843973248871",
+        "url": "https://www.pinterest.com/vasilikibifsha/anime-posters/",
+        "jumlah_pin": 165
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 8,
+        "komentar": 0
+      },
+      "urutan": 2,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Sailor Moon 1992",
+      "pin_id": "e1_AfqPShwN89N-UxqjAYp2OCJ5ayjaPYeNy9HNBmPKTTqxAfynW0Jr",
+      "judul": "",
+      "deskripsi": " ",
+      "alt_text": "an anime character with long blonde hair and blue eyes holding her hands up in the air",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwN89N-UxqjAYp2OCJ5ayjaPYeNy9HNBmPKTTqxAfynW0Jr/",
+      "url_thumbnail": "https://i.pinimg.com/236x/3c/dd/13/3cdd137a77a8cbab8103b369c6ef1cd2.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 177
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/3c/dd/13/3cdd137a77a8cbab8103b369c6ef1cd2.jpg",
+      "resolusi": {
+        "lebar": 1280,
+        "tinggi": 960
+      },
+      "rasio": 1.3333,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "KILLUA ZOLDYCK",
+        "username": "GON2011KURAPIKA",
+        "url_profil": "https://www.pinterest.com/GON2011KURAPIKA/",
+        "avatar": "https://i.pinimg.com/75x75_RS/6c/4e/d7/6c4ed77cfc5a6652d8a4e5665d600f98.jpg"
+      },
+      "board": {
+        "nama": "SAILOR MOON 1992",
+        "id": "780459879113979757",
+        "url": "https://www.pinterest.com/GON2011KURAPIKA/sailor-moon-1992/",
+        "jumlah_pin": 138
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 4,
+        "komentar": 0
+      },
+      "urutan": 3,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    },
+    {
+      "kata_kunci": "Sailor Moon 1992",
+      "pin_id": "e1_AfqPShwAy_nY2PszBiiEfYDjswZdhK7htf9uBGddS5ZyTrmWpa-x",
+      "judul": "",
+      "deskripsi": "Sailor Moon (1992)",
+      "alt_text": "an animated image of a woman sitting on a pole in the middle of a city",
+      "jenis_media": "foto",
+      "is_story_pin": false,
+      "url_pin": "https://www.pinterest.com/pin/e1_AfqPShwAy_nY2PszBiiEfYDjswZdhK7htf9uBGddS5ZyTrmWpa-x/",
+      "url_thumbnail": "https://i.pinimg.com/236x/64/4c/8d/644c8d73891c01540b1fa10f39cfa3e2.jpg",
+      "thumbnail_resolusi": {
+        "lebar": 236,
+        "tinggi": 177
+      },
+      "url_media_asli": "https://i.pinimg.com/originals/64/4c/8d/644c8d73891c01540b1fa10f39cfa3e2.jpg",
+      "resolusi": {
+        "lebar": 480,
+        "tinggi": 360
+      },
+      "rasio": 1.3333,
+      "durasi_video_ms": null,
+      "durasi_video_detik": null,
+      "format_media": "jpg",
+      "gif_format": null,
+      "gif_animasi": null,
+      "video_variants": null,
+      "kreator": {
+        "nama": "Hadmade Tapsetry",
+        "username": "stonislaw",
+        "url_profil": "https://www.pinterest.com/stonislaw/",
+        "avatar": "https://i.pinimg.com/75x75_RS/0d/64/b9/0d64b95c4e6f81672d8d02d7086757ed.jpg"
+      },
+      "board": {
+        "nama": "Anime VHS Aesthetics",
+        "id": "639018703317788470",
+        "url": "https://www.pinterest.com/stonislaw/anime-vhs-aesthetics/",
+        "jumlah_pin": 158
+      },
+      "domain_sumber": "Uploaded by user",
+      "url_sumber_asli": null,
+      "interaksi": {
+        "simpan": 2,
+        "komentar": 0
+      },
+      "urutan": 4,
+      "halaman": 1,
+      "cursor_bookmark": null,
+      "duplikat": false
+    }
+  ]
+}

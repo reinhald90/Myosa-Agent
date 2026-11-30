@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# MYOSACODE AGENT V1 The Beginning • V6.1.0
+# MYOSACODE AGENT V1 The Beginning • V6.2.0
 import os, sys, re, io, json, glob, time, base64, shlex, difflib, atexit, subprocess, select
 try:
     import readline
@@ -28,9 +28,9 @@ try:
 except Exception:
     HAS_PIL = False
 
-VERSION = "6.1.0"
+VERSION = "6.2.0"
 ERA = "V1 The Beginning"
-VERSION_LABEL = "V1 The Beginning • V6.1.0"
+VERSION_LABEL = "V1 The Beginning • V6.2.0"
 console = Console()
 CFG_DIR = os.path.expanduser("~/.myosa")
 CFG_FILE = os.path.join(CFG_DIR, "config.json")
@@ -9701,6 +9701,229 @@ def handle_cmd(q, msgs):
     r = _handle_v66(q, msgs)
     if cmd == "help":
         console.print("[bold #00e0ff]/telegram[/] [dim]jembatan ke Telegram: setup, kirim, foto, notif · /gambar --tg kirim hasil gambar ke Telegram[/]")
+    return r
+
+
+# ---------- V6.2 ----------
+# AUDIT KEAMANAN LANJUTAN (defensif, non-eksploitasi): nmap (versi/port), nikto (info-level), cek header & TLS web.
+# HANYA untuk host /host atau domain /domain yang sudah dikonfirmasi milik/berizin user. Tidak ada SQLmap/Burp/ZAP/Nuclei/eksploitasi otomatis.
+import datetime as _dt
+DOMAINS_FILE = os.path.join(CFG_DIR, "domains.json")
+AUDIT_DIR = os.path.join(CFG_DIR, "audit")
+CMDS.extend(["/domain", "/nmap", "/nikto", "/webaudit"])
+_IZIN_FRASE = "SAYA PUNYA IZIN"
+_DOM_RX = re.compile(r"^(?!-)[A-Za-z0-9-]{1,63}(?<!-)(\.(?!-)[A-Za-z0-9-]{1,63}(?<!-))+$")
+_SEC_HEADERS = ["Strict-Transport-Security", "Content-Security-Policy", "X-Frame-Options", "X-Content-Type-Options", "Referrer-Policy", "Permissions-Policy"]
+
+
+def load_domains():
+    try:
+        return json.load(open(DOMAINS_FILE, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+DOMAINS = load_domains()
+
+
+def save_domains():
+    os.makedirs(CFG_DIR, exist_ok=True)
+    json.dump(DOMAINS, open(DOMAINS_FILE, "w", encoding="utf-8"), indent=2)
+    os.chmod(DOMAINS_FILE, 0o600)
+
+
+def _domain_norm(d):
+    return re.sub(r"^https?://", "", str(d or "").strip(), flags=re.I).split("/")[0].split(":")[0].lower()
+
+
+def domain_cmd(arg):
+    p = arg.strip().split(None, 1)
+    sub = p[0].lower() if p else "list"
+    if sub == "list":
+        if not DOMAINS:
+            console.print("[yellow]Belum ada domain terdaftar.[/] [bold]/domain add <domain>[/]")
+            return
+        t = Table(title="🌐 Domain berizin untuk audit", border_style="#6a8cff")
+        for c in ("domain", "ditambahkan"):
+            t.add_column(c)
+        for d, v in sorted(DOMAINS.items()):
+            t.add_row(d, time.strftime("%Y-%m-%d", time.localtime(v.get("t", 0))))
+        console.print(t)
+    elif sub == "add" and len(p) > 1:
+        d = _domain_norm(p[1])
+        if not _DOM_RX.match(d):
+            console.print("[red]domain tidak valid[/] [dim](contoh: example.com)[/]")
+            return
+        console.print(Panel(
+            "Kamu akan menandai [bold]%s[/] sebagai domain yang boleh diaudit (nmap/nikto/header web).\n"
+            "Ini HANYA untuk sistem milikmu sendiri, atau yang sudah kamu punya izin tertulis untuk diuji.\n"
+            "Menjalankan pemindaian ke sistem orang lain tanpa izin bisa melanggar hukum." % escape(d),
+            title="⚠ konfirmasi kepemilikan / izin", border_style="red"))
+        txt = console.input("Ketik persis '%s' untuk konfirmasi: " % _IZIN_FRASE).strip()
+        if txt != _IZIN_FRASE:
+            console.print("[yellow]dibatalkan[/]")
+            return
+        DOMAINS[d] = {"t": time.time()}
+        save_domains()
+        console.print("[green]✓ domain '%s' terdaftar.[/] Coba [bold]/webaudit %s[/]" % (escape(d), escape(d)))
+    elif sub == "del" and len(p) > 1:
+        if DOMAINS.pop(_domain_norm(p[1]), None) is not None:
+            save_domains()
+            console.print("[green]✓ dihapus[/]")
+        else:
+            console.print("[red]domain tidak terdaftar[/]")
+    else:
+        console.print("[dim]/domain list · /domain add <domain> · /domain del <domain>[/]")
+
+
+def _target_ok(host):
+    h = str(host or "").strip()
+    if h.lower() in ("ini", "local", "localhost", "127.0.0.1"):
+        return "127.0.0.1", "lokal (mesin ini)"
+    if h in HOSTS:
+        return HOSTS[h]["target"].split("@")[-1], "host terdaftar '%s'" % h
+    d = _domain_norm(h)
+    if d in DOMAINS:
+        return d, "domain terdaftar '%s'" % d
+    return None, None
+
+
+def _aud_run(cmd, timeout=180):
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, stdin=subprocess.DEVNULL)
+        return r.returncode, (r.stdout + r.stderr).strip()
+    except subprocess.TimeoutExpired:
+        return 124, "ERROR: timeout %ds" % timeout
+    except FileNotFoundError:
+        return 127, "alat tidak ditemukan"
+
+
+def _aud_simpan(nama, target, teks):
+    os.makedirs(AUDIT_DIR, mode=0o700, exist_ok=True)
+    p = os.path.join(AUDIT_DIR, "%s-%s-%s.md" % (time.strftime("%Y%m%d-%H%M%S"), nama, re.sub(r"[^a-z0-9.]+", "-", str(target).lower())[:40]))
+    open(p, "w", encoding="utf-8").write(teks)
+    return p
+
+
+def nmap_scan(host, cepat=True):
+    ip, ket = _target_ok(host)
+    if not ip:
+        return False, "ERROR: '%s' bukan host/domain terdaftar. Daftarkan dulu lewat /host add atau /domain add." % host
+    if not shutil.which("nmap"):
+        return False, "nmap belum terpasang. Minta user: apt install -y nmap"
+    if not ask("Jalankan nmap (pindai port & versi layanan, TIDAK menyerang) ke %s (%s)?" % (ip, ket)):
+        return False, "DITOLAK: user tidak menyetujui"
+    args = ["nmap", "-Pn", "-sV", "--top-ports", "100" if cepat else "1000", ip]
+    with console.status("[#ff5c8a]nmap %s...[/]" % escape(ip), spinner="dots2"):
+        rc, out = _aud_run(args, 180)
+    p = _aud_simpan("nmap", ip, "# nmap %s\n\n```\n%s\n```" % (ip, out))
+    return True, "nmap selesai (exit %d). Laporan: %s\n\n%s" % (rc, p, clip(out, 4000))
+
+
+def nikto_scan(host):
+    ip, ket = _target_ok(host)
+    if not ip:
+        return False, "ERROR: '%s' bukan host/domain terdaftar." % host
+    if not shutil.which("nikto"):
+        return False, "nikto belum terpasang. Minta user: apt install -y nikto"
+    url = host if re.match(r"^https?://", host, re.I) else ("http://%s" % ip)
+    if not ask("Jalankan nikto (pindai konfigurasi web, info-level, TIDAK menyerang) ke %s (%s)?" % (url, ket)):
+        return False, "DITOLAK: user tidak menyetujui"
+    with console.status("[#ff5c8a]nikto %s...[/]" % escape(url), spinner="dots2"):
+        rc, out = _aud_run(["nikto", "-h", url, "-timeout", "8", "-maxtime", "180s"], 240)
+    p = _aud_simpan("nikto", ip, "# nikto %s\n\n```\n%s\n```" % (url, out))
+    return True, "nikto selesai (exit %d). Laporan: %s\n\n%s" % (rc, p, clip(out, 4000))
+
+
+def web_audit(host):
+    d, ket = _target_ok(host)
+    if not d:
+        return False, "ERROR: '%s' bukan host/domain terdaftar." % host
+    url = host if re.match(r"^https?://", host, re.I) else ("https://%s" % d)
+    try:
+        rq = urllib.request.Request(url, headers={"User-Agent": _WUA}, method="GET")
+        with urllib.request.urlopen(rq, timeout=20) as r:
+            hdr = dict(r.headers)
+    except Exception as e:
+        return False, "gagal menghubungi %s: %s" % (url, type(e).__name__)
+    server = hdr.get("Server", "-")
+    missing = [h for h in _SEC_HEADERS if h not in hdr]
+    sertifikat = "tidak diperiksa (bukan https)"
+    if url.lower().startswith("https://"):
+        try:
+            ctx = ssl.create_default_context()
+            with socket.create_connection((d, 443), timeout=10) as sock:
+                with ctx.wrap_socket(sock, server_hostname=d) as ss:
+                    c = ss.getpeercert()
+            exp = _dt.datetime.strptime(c["notAfter"], "%b %d %H:%M:%S %Y %Z")
+            sisa = (exp - _dt.datetime.utcnow()).days
+            sertifikat = "kedaluwarsa dalam %d hari (%s)" % (sisa, c["notAfter"])
+        except Exception as e:
+            sertifikat = "tidak bisa diperiksa: %s" % type(e).__name__
+    teks = "# Audit web %s\n\nServer: %s\nHeader keamanan hilang: %s\nTLS: %s\n" % (
+        url, server, (", ".join(missing) or "tidak ada, semua ada"), sertifikat)
+    p = _aud_simpan("web", d, teks)
+    return True, "Audit web selesai. Laporan: %s\n\nServer: %s\nHeader hilang: %s\nTLS: %s" % (
+        p, server, (", ".join(missing) or "-"), sertifikat)
+
+
+def t_nmap(a):
+    return nmap_scan(a.get("host", ""), bool(a.get("cepat", True)))[1]
+
+
+def t_nikto(a):
+    return nikto_scan(a.get("host", ""))[1]
+
+
+def t_webaudit(a):
+    return web_audit(a.get("host", ""))[1]
+
+
+TOOLS.extend([
+    T("nmap_scan", "Pindai port & versi layanan (nmap -sV, non-destruktif) pada host/domain yang SUDAH terdaftar via /host atau /domain. Tidak mengeksploitasi.",
+      {"host": ("string", "nama host terdaftar, domain terdaftar, atau 'ini' untuk mesin ini"), "cepat": ("boolean", "True=100 port (default), False=1000 port")}, ["host"]),
+    T("nikto_scan", "Pindai konfigurasi web level-info (nikto) pada host/domain yang SUDAH terdaftar. Tidak mengeksploitasi.",
+      {"host": ("string", "nama host/domain terdaftar")}, ["host"]),
+    T("web_audit", "Cek header keamanan HTTP dan masa berlaku sertifikat TLS pada host/domain yang SUDAH terdaftar.",
+      {"host": ("string", "nama host/domain terdaftar, atau URL https://...")}, ["host"]),
+])
+DISPATCH.update({"nmap_scan": t_nmap, "nikto_scan": t_nikto, "web_audit": t_webaudit})
+READ_TOOLS.update({"nmap_scan", "nikto_scan", "web_audit"})
+
+
+def _cmd_audit_lanjut(nama, fn, arg):
+    if not arg.strip():
+        console.print("[dim]/%s <host|domain terdaftar>  ·  lihat /host list, /domain list[/]" % nama)
+        return
+    ok, msg = fn(arg.strip())
+    console.print(Panel(escape(msg), title=("✅ " if ok else "✖ ") + nama, border_style="green" if ok else "red"))
+    if ok:
+        return "SEND:Analisis hasil %s berikut untuk %s. Kelompokkan temuan per tingkat (Kritis/Tinggi/Sedang/Rendah) dengan bukti dan saran perbaikan DEFENSIF saja. Jangan sarankan atau lakukan eksploitasi.\n\n%s" % (
+            nama, escape(arg.strip()), msg[:6000])
+
+
+MODE_PROMPTS["cyber"] += (
+    "- Alat tambahan (hanya untuk host/domain yang SUDAH terdaftar via /host atau /domain, user sudah konfirmasi kepemilikan/izin): "
+    "nmap_scan (port & versi layanan), nikto_scan (konfigurasi web info-level), web_audit (header keamanan + TLS). "
+    "Semua read-only/non-destruktif dan tetap minta persetujuan tiap kali. "
+    "TETAP DILARANG: SQLmap, Burp/ZAP mode serang, Nuclei/exploit template, Kiterunner, brute force, atau target di luar daftar.\n")
+
+CMDS_HELP_V62 = True
+_handle_v62 = handle_cmd
+def handle_cmd(q, msgs):
+    cmd, _, arg = q[1:].partition(" ")
+    if cmd == "domain":
+        domain_cmd(arg.strip())
+        return None
+    if cmd == "nmap":
+        return _cmd_audit_lanjut("nmap", nmap_scan, arg)
+    if cmd == "nikto":
+        return _cmd_audit_lanjut("nikto", nikto_scan, arg)
+    if cmd == "webaudit":
+        return _cmd_audit_lanjut("webaudit", web_audit, arg)
+    r = _handle_v62(q, msgs)
+    if cmd == "help":
+        console.print("[bold #00e0ff]/domain[/] [dim]daftar domain berizin · /nmap /nikto /webaudit <host|domain> · audit lanjutan defensif, non-eksploitasi[/]")
     return r
 
 
