@@ -28,9 +28,9 @@ try:
 except Exception:
     HAS_PIL = False
 
-VERSION = "6.2.0"
+VERSION = "6.4.0"
 ERA = "V1 The Beginning"
-VERSION_LABEL = "V1 The Beginning • V6.2.0"
+VERSION_LABEL = "V1 The Beginning • V6.4.0"
 console = Console()
 CFG_DIR = os.path.expanduser("~/.myosa")
 CFG_FILE = os.path.join(CFG_DIR, "config.json")
@@ -9925,6 +9925,255 @@ def handle_cmd(q, msgs):
     if cmd == "help":
         console.print("[bold #00e0ff]/domain[/] [dim]daftar domain berizin · /nmap /nikto /webaudit <host|domain> · audit lanjutan defensif, non-eksploitasi[/]")
     return r
+
+
+# ---------- V6.3 ----------
+# Bracketed paste: cegah paste multi-paragraf (ada baris kosong) dianggap Enter.
+_setup_readline_v63 = setup_readline
+def setup_readline():
+    r = _setup_readline_v63()
+    try:
+        if readline:
+            readline.parse_and_bind("set enable-bracketed-paste on")
+    except Exception:
+        pass
+    return r
+
+
+# Dashboard papan ketik: disusun ke bawah (vertikal) biar gak kepotong di layar sempit.
+def _read_input_v63():
+    if not sys.stdin.isatty():
+        return input("› ")
+    start_shield()
+    show_alerts()
+    w = max(34, console.width)
+    mc = mode_color()
+    cwd = short_cwd()
+    model = MODEL.split("/")[-1]
+    shield_txt = "♦ shield aktif" if SHIELD_ON else "◇ shield off"
+    shield_c = "#50fa7b" if SHIELD_ON else "#ff6b6b"
+    rows = [("mode", MODE, "#a06bff"), ("folder", cwd, "#e6ebff"),
+            ("model", model, "#6a8cff"), ("shield", shield_txt, shield_c)]
+    label_w = max(len(r[0]) for r in rows)
+    out = [_fg(mc) + "╭─ myosa " + RST + _fg("#3a4468") + "─" * max(1, w - 11) + RST]
+    for k, v, c in rows:
+        ln = "%s  %s" % (k.ljust(label_w), v)
+        if len(ln) > w - 4:
+            ln = ln[: max(1, w - 7)] + "..."
+        out.append(_fg(mc) + "│ " + RST + _fg(c) + ln + RST)
+    out.append(_fg(mc) + "╰" + RST + _fg("#3a4468") + "─" * max(1, w - 1) + RST)
+    hint = (" AUTO ·" if AUTO else "") + " /help · !shell · /shield · /model · @file "
+    hint = hint[: max(5, w - 2)]
+    sys.stdout.write("\n" + "\n".join(out) + "\n")
+    sys.stdout.flush()
+    prompt = "\001" + _fg(mc) + "\002›\001" + RST + "\002 "
+    q = input(prompt)
+    sys.stdout.write(_fg("#7a86a8") + hint + RST + "\n")
+    sys.stdout.flush()
+    q = q.strip()
+    if q.startswith("!"):
+        user_shell(q[1:])
+        return ""
+    return q
+
+
+_read_input_v3 = _read_input_v63
+
+_OUTLINE_PAT = {
+    "python": r'^\s*(?:async\s+)?def\s+(\w+)|^\s*class\s+(\w+)',
+    "javascript": r'^\s*(?:export\s+)?(?:async\s+)?function\s+(\w+)|^\s*class\s+(\w+)|^\s*(?:const|let|var)\s+(\w+)\s*=\s*(?:async\s*)?\(',
+    "typescript": r'^\s*(?:export\s+)?(?:async\s+)?function\s+(\w+)|^\s*class\s+(\w+)|^\s*(?:const|let|var)\s+(\w+)\s*=\s*(?:async\s*)?\(',
+    "java": r'^\s*(?:public|private|protected|static|\s)*\w[\w<>\[\]]*\s+(\w+)\s*\(',
+    "go": r'^\s*func\s+(?:\([^)]*\)\s*)?(\w+)',
+    "rust": r'^\s*(?:pub\s+)?fn\s+(\w+)|^\s*(?:pub\s+)?struct\s+(\w+)',
+    "c": r'^\s*\w[\w\s\*]*\s+(\w+)\s*\(',
+}
+
+
+def _outline_dari(content, lex, maks=8):
+    pat = _OUTLINE_PAT.get(lex)
+    if not pat or not content:
+        return []
+    out = []
+    for i, ln in enumerate(content.split("\n"), 1):
+        m = re.search(pat, ln)
+        if m:
+            nama = next((g for g in m.groups() if g), None)
+            if nama:
+                out.append((nama, i))
+    return out[-maks:]
+
+
+_render_v63 = render
+def render(think, text, calls, t0):
+    p = _render_v63(think, text, calls, t0)
+    if console.width < 96:
+        return p
+    call = list(calls.values())[-1] if calls else None
+    if not call or call.get("name") not in ("write_file", "edit_file"):
+        return p
+    args = call.get("args") or ""
+    path = pj_field(args, "path")
+    content = pj_field(args, "content") if call["name"] == "write_file" else (pj_field(args, "new") or "")
+    lex = ext_lexer(path)
+    outline = _outline_dari(content or "", lex)
+    el = time.time() - t0
+    chars = len(content or "")
+    baris = (content or "").count("\n") + 1 if content else 0
+    kps = chars / el if el > 0 else 0
+    info = Table.grid(padding=(0, 1))
+    info.add_column()
+    info.add_row(Text("LIVE INFO", style="bold #50fa7b"))
+    info.add_row(Text("📄 " + (os.path.basename(path) if path else "…"), style="#e6ebff"))
+    info.add_row(Text(""))
+    info.add_row(Text("OUTLINE (%d)" % len(outline), style="bold #6a8cff"))
+    if outline:
+        for nama, ln in outline:
+            info.add_row(Text("ƒ %s  :%d" % (nama, ln), style="dim #a6b0d8"))
+    else:
+        info.add_row(Text("(belum ada fungsi)", style="dim"))
+    info.add_row(Text(""))
+    info.add_row(Text("STATS", style="bold #6a8cff"))
+    info.add_row(Text("baris %d · char %d · ~%.0f char/s" % (baris, chars, kps), style="dim"))
+    g = Table.grid(expand=True)
+    g.add_column(ratio=3)
+    g.add_column(ratio=1, width=max(22, console.width // 4))
+    g.add_row(p, Panel(info, border_style="#2f6b4f", padding=(0, 1)))
+    return g
+
+
+# ---------- V6.4 ----------
+# Revert panel LIVE INFO/OUTLINE dari V6.3 (dirasa kurang pas) -- balik ke render sebelumnya.
+def render(think, text, calls, t0):
+    return _render_v63(think, text, calls, t0)
+
+
+# Tampilan "Enterprise": konsisten & rapi buat bash/shell/edit/tulis kode + outputnya.
+_ENT = {"accent": "#3b82f6", "ok": "#2ea043", "warn": "#d29922", "danger": "#f85149",
+        "muted": "#8b949e", "dim": "#656d76", "edit": "#58a6ff"}
+
+
+def preview(out, lines=10):
+    ls = out.splitlines()
+    n = len(ls)
+    body = "\n".join(ls[:lines]) + ("\n… (+%d baris lagi)" % (n - lines) if n > lines else "")
+    console.print(Panel(Text(body or "(tidak ada output)", style=_ENT["dim"]),
+                        title=Text(" output · %d baris " % n, style="bold %s" % _ENT["muted"]),
+                        title_align="left", border_style=_ENT["muted"], padding=(0, 1)))
+
+
+def t_bash(a):
+    cmd = a.get("cmd", "").strip()
+    if not cmd:
+        return "ERROR: cmd kosong"
+    m = re.fullmatch(r"cd\s+(.+)", cmd)
+    if m:
+        return t_cd({"path": m.group(1).strip().strip("'\"")})
+    risky = bool(DANGER.search(cmd))
+    console.print(Panel(Text(cmd, style="bold " + _ENT["muted"]),
+                        title=Text(" ⚡ bash ", style="bold " + (_ENT["danger"] if risky else _ENT["accent"])),
+                        title_align="left", border_style=_ENT["danger"] if risky else _ENT["accent"], padding=(0, 1)))
+    if risky:
+        if not ask_force("⚠ PERINTAH BERBAHAYA. Tetap jalankan?"):
+            return "User MENOLAK perintah ini."
+    elif not is_safe(cmd) and not ask("Jalankan perintah ini?"):
+        return "User menolak perintah ini."
+    t0 = time.time()
+    try:
+        with console.status("[%s]menjalankan perintah...[/]" % _ENT["accent"], spinner="dots2"):
+            r = subprocess.run(cmd, shell=True, cwd=os.getcwd(), capture_output=True, text=True,
+                               timeout=120, stdin=subprocess.DEVNULL)
+    except subprocess.TimeoutExpired:
+        return "ERROR: timeout 120 detik"
+    out = (r.stdout + r.stderr).strip()
+    preview(out)
+    el = time.time() - t0
+    badge = _ENT["ok"] if r.returncode == 0 else _ENT["danger"]
+    console.print(Text("✓ selesai" if r.returncode == 0 else "✗ gagal", style="bold " + badge) +
+                  Text("  exit %d · %.1fs" % (r.returncode, el), style=_ENT["dim"]))
+    return f"[exit {r.returncode}]\n" + clip(out)
+
+
+def t_shell(a):
+    cmd = a.get("cmd", "").strip()
+    if not cmd:
+        return "ERROR: cmd kosong"
+    risky = bool(DANGER.search(cmd))
+    console.print(Panel(Text(cmd, style="bold " + _ENT["muted"]),
+                        title=Text(" ⌘ shell (sesi menetap) ", style="bold " + (_ENT["danger"] if risky else _ENT["accent"])),
+                        title_align="left", border_style=_ENT["danger"] if risky else _ENT["accent"], padding=(0, 1)))
+    if risky:
+        if not ask_force("⚠ PERINTAH BERBAHAYA. Tetap jalankan?"):
+            return "User MENOLAK perintah ini."
+    elif not is_safe(cmd) and not ask("Jalankan di shell?"):
+        return "User menolak perintah ini."
+    t0 = time.time()
+    with console.status("[%s]shell bekerja...[/]" % _ENT["accent"], spinner="dots2"):
+        rc, out = PSHELL.run(cmd)
+    preview(out)
+    el = time.time() - t0
+    badge = _ENT["ok"] if rc == 0 else _ENT["danger"]
+    console.print(Text("✓ selesai" if rc == 0 else "✗ gagal", style="bold " + badge) +
+                  Text("  exit %d · %.1fs" % (rc, el), style=_ENT["dim"]))
+    return f"[exit {rc}] cwd={os.getcwd()}\n" + clip(out)
+
+
+def t_write(a):
+    path, content = P(a["path"]), a.get("content", "")
+    exists = os.path.exists(path)
+    try:
+        lex = Syntax.guess_lexer(path, content)
+    except Exception:
+        lex = "text"
+    n_lines = content.count("\n") + 1
+    console.print(Panel(Syntax(content[:1500], lex, theme="monokai", line_numbers=True, background_color="default"),
+                        title=Text(" ✎ %s %s · %d baris, %d byte " % ("timpa" if exists else "buat", path, n_lines, len(content)),
+                                   style="bold " + _ENT["edit"]),
+                        title_align="left", border_style=_ENT["edit"], padding=(0, 1)))
+    if exists and not ask("File sudah ada, timpa?"):
+        return "User menolak menimpa file."
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, "w").write(content)
+    console.print(Text("✓ tersimpan", style="bold " + _ENT["ok"]) + Text("  %d byte · %s" % (len(content), path), style=_ENT["dim"]))
+    return f"OK: {len(content)} byte ditulis ke {path}"
+
+
+def t_edit(a):
+    path, old, new = P(a["path"]), a["old"], a["new"]
+    if not os.path.isfile(path):
+        return "ERROR: file tidak ada"
+    src = open(path).read()
+    n = src.count(old)
+    if n == 0:
+        return "ERROR: teks 'old' tidak ditemukan. Baca ulang file dengan read_file."
+    if n > 1:
+        return f"ERROR: 'old' muncul {n}x. Tambahkan konteks agar unik."
+    dst = src.replace(old, new)
+    t = Text()
+    tambah = hapus = 0
+    for line in difflib.unified_diff(src.splitlines(), dst.splitlines(), "lama", "baru", lineterm="", n=2):
+        if line.startswith("+") and not line.startswith("+++"):
+            st, tambah = _ENT["ok"], tambah + 1
+        elif line.startswith("-") and not line.startswith("---"):
+            st, hapus = _ENT["danger"], hapus + 1
+        elif line.startswith("@@"):
+            st = _ENT["accent"]
+        else:
+            st = _ENT["dim"]
+        t.append(line + "\n", style=st)
+    console.print(Panel(t, title=Text(" ✎ edit %s · +%d -%d " % (path, tambah, hapus), style="bold " + _ENT["edit"]),
+                        title_align="left", border_style=_ENT["edit"], padding=(0, 1)))
+    if not ask("Terapkan perubahan?"):
+        return "User menolak perubahan."
+    open(path, "w").write(dst)
+    console.print(Text("✓ diterapkan", style="bold " + _ENT["ok"]) + Text("  +%d -%d baris" % (tambah, hapus), style=_ENT["dim"]))
+    return "OK: perubahan diterapkan"
+
+
+DISPATCH["bash"] = t_bash
+DISPATCH["shell"] = t_shell
+DISPATCH["write_file"] = t_write
+DISPATCH["edit_file"] = t_edit
 
 
 def main():
