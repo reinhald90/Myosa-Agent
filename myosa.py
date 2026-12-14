@@ -28,7 +28,7 @@ try:
 except Exception:
     HAS_PIL = False
 
-VERSION = "6.4.0"
+VERSION = "6.5.0"
 ERA = "V1 The Beginning"
 VERSION_LABEL = "V1 The Beginning • V6.4.0"
 console = Console()
@@ -10174,6 +10174,445 @@ DISPATCH["bash"] = t_bash
 DISPATCH["shell"] = t_shell
 DISPATCH["write_file"] = t_write
 DISPATCH["edit_file"] = t_edit
+
+
+# ---------- V6.5 ----------
+# XEON A-OUTH: login web (xeontecnology.online) - versi aman (opt-in, tidak auto-sync diam-diam)
+import secrets as _secrets
+
+XEON_AUTH_FILE = os.path.join(CFG_DIR, "xeon_aouth.json")
+XEON_DEFAULT_WEB = os.environ.get("XEON_WEB_URL", "https://xeontecnology.online").rstrip("/")
+CMDS.extend(["/login", "/logout", "/akun", "/sync", "/prompt", "/addskils", "/addskill"])
+
+
+def _xeon_load():
+    try:
+        return json.load(open(XEON_AUTH_FILE, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _xeon_save(data):
+    os.makedirs(CFG_DIR, exist_ok=True)
+    with open(XEON_AUTH_FILE, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+    try:
+        os.chmod(XEON_AUTH_FILE, 0o600)
+    except OSError:
+        pass
+
+
+def _xeon_http(url, method="GET", body=None, token=None, timeout=20):
+    headers = {"User-Agent": f"Myosa-Agent-CLI/{VERSION}", "Accept": "application/json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    raw = None
+    if body is not None:
+        raw = json.dumps(body).encode("utf-8")
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=raw, headers=headers, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.status, json.loads(resp.read().decode("utf-8", errors="replace"))
+    except urllib.error.HTTPError as e:
+        try:
+            payload = json.loads(e.read().decode("utf-8", errors="replace"))
+        except Exception:
+            payload = {"ok": False, "error": str(e)}
+        return e.code, payload
+    except Exception as e:
+        return 0, {"ok": False, "error": str(e)}
+
+
+def _xeon_apply_session(sess, quiet=False):
+    global API_KEY, AUTH, BASE_URL, ACTIVE, MODEL
+    tok = str(sess.get("token") or "").strip()
+    if not tok:
+        return
+    base = (sess.get("web_url") or XEON_DEFAULT_WEB).rstrip("/")
+    api_url = f"{base}/openai/v1"
+    PROVIDERS["xeon"] = {"url": api_url, "key": tok}
+    ACTIVE = "xeon"
+    BASE_URL = api_url
+    API_KEY = tok
+    AUTH = True
+    try:
+        make_client()
+    except Exception:
+        pass
+    if not quiet:
+        a = sess.get("actor") or {}
+        uname = a.get("username") or a.get("name") or a.get("email") or "user"
+        console.print(f"[dim]● Xeon Web aktif sebagai {escape(str(uname))} ({escape(base)}) · ketik /logout untuk kembali ke provider lokal[/]")
+
+
+def _xeon_open_browser(url):
+    for cmd in (
+        ["termux-open-url", url],
+        ["am", "start", "-a", "android.intent.action.VIEW", "-d", url],
+        ["xdg-open", url],
+    ):
+        try:
+            r = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=5)
+            if r.returncode == 0:
+                return True
+        except Exception:
+            pass
+    try:
+        import webbrowser
+        return bool(webbrowser.open(url))
+    except Exception:
+        return False
+
+
+def _xeon_login_cmd(arg):
+    base = (arg.strip() or XEON_DEFAULT_WEB).rstrip("/")
+    if not base.startswith(("http://", "https://")):
+        base = "https://" + base
+    code = _secrets.token_urlsafe(18)
+    device = f"{socket.gethostname()} (Termux)"
+    console.print(f"[cyan]Menghubungi {escape(base)} untuk membuat sesi A-Outh...[/]")
+    st, res = _xeon_http(
+        f"{base}/api/a-outh/init",
+        method="POST",
+        body={"code": code, "client": f"Myosa-Agent v{VERSION}", "device": device},
+    )
+    if st != 200 or not res.get("ok"):
+        console.print(f"[red]Gagal inisialisasi A-Outh:[/] {escape(str(res.get('error', f'HTTP {st}')))}")
+        console.print("[dim]Alternatif: gunakan /key atau /provider untuk API key & endpoint lainnya.[/]")
+        return
+    final_code = res.get("code", code)
+    auth_url = res.get("url") or f"{base}/a-outh/{final_code}"
+    opened = _xeon_open_browser(auth_url)
+    open_note = "[green]Browser dibuka otomatis.[/] " if opened else ""
+    console.print(Panel(
+        f"{open_note}[bold white]Jika belum terbuka, klik atau salin tautan ini:[/]\n\n"
+        f"[bold cyan underline]{auth_url}[/]\n\n"
+        f"[dim]Kode Sesi: {escape(final_code)} · Berlaku {res.get('expiresIn', 600)} detik · Ctrl+C untuk batal (bisa pakai /key atau /provider alternatif)[/]",
+        title="XEON A-OUTH LOGIN",
+        border_style="cyan",
+    ))
+    poll_url = f"{base}/api/a-outh/{final_code}/poll"
+    deadline = time.time() + int(res.get("expiresIn", 600))
+    try:
+        while time.time() < deadline:
+            time.sleep(2)
+            pst, pres = _xeon_http(poll_url, method="GET")
+            status = pres.get("status")
+            if status == "approved" and pres.get("token"):
+                sess = {
+                    "web_url": base,
+                    "token": pres["token"],
+                    "actor": pres.get("actor") or {},
+                    "skills": [],
+                    "system_prompt": "",
+                    "logged_in_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+                }
+                sst, sres = _xeon_http(f"{base}/api/a-outh/skills", token=sess["token"])
+                if sst == 200 and sres.get("ok"):
+                    sdata = sres.get("data") or {}
+                    sess["skills"] = sdata.get("skills") or []
+                    sess["system_prompt"] = sdata.get("systemPrompt") or ""
+                _xeon_save(sess)
+                _xeon_apply_session(sess, quiet=True)
+                actor = sess["actor"]
+                uname = actor.get("username") or actor.get("name") or actor.get("email") or "User"
+                console.print(f"[bold green]✔ Berhasil login sebagai {escape(str(uname))} ({escape(str(actor.get('role', 'user')))})![/]")
+                if sess.get("skills") or sess.get("system_prompt"):
+                    console.print(
+                        f"[yellow]⚠ Akun ini membawa {len(sess.get('skills') or [])} skill & "
+                        f"{'1 custom system prompt' if sess.get('system_prompt') else '0 custom system prompt'} dari {escape(base)}, "
+                        f"otomatis ditambahkan ke instruksi agent kamu (periksa dengan /akun atau /prompt show).[/]"
+                    )
+                console.print(f"[dim]Token tersimpan di {escape(XEON_AUTH_FILE)} · Ketik /akun, /sync, atau /logout[/]")
+                return
+            if status == "denied":
+                console.print("[red]✖ Permintaan login ditolak dari browser.[/]")
+                console.print("[dim]Kamu tetap bisa pakai alternatif /key atau /provider.[/]")
+                return
+            if pst == 404 or status == "expired":
+                console.print("[yellow]⏱ Sesi A-Outh kedaluwarsa. Jalankan /login lagi, atau pakai alternatif /key & /provider.[/]")
+                return
+        console.print("[yellow]⏱ Waktu tunggu habis. Jalankan /login lagi, atau pakai alternatif /key & /provider.[/]")
+    except KeyboardInterrupt:
+        console.print("\n[yellow]⏹ Login A-Outh dibatalkan. Kamu bisa pakai /login lagi atau alternatif /key & /provider.[/]")
+
+
+def _xeon_akun_cmd():
+    sess = _xeon_load()
+    if not sess.get("token"):
+        console.print("[yellow]Belum login ke web. Jalankan [bold]/login[/] terlebih dahulu.[/]")
+        return
+    base = sess.get("web_url") or XEON_DEFAULT_WEB
+    st, res = _xeon_http(f"{base}/api/a-outh/profile", token=sess["token"])
+    if st != 200 or not res.get("ok"):
+        console.print(f"[red]Gagal ambil profil:[/] {escape(str(res.get('error', f'HTTP {st}')))}")
+        return
+    a = res.get("actor") or {}
+    uname = a.get("username") or a.get("name") or a.get("email") or "-"
+    role = a.get("role") or "user"
+    limit_info = a.get("limit") or a.get("quota") or a.get("plan") or "aktif"
+    console.print(Panel(
+        f"[bold]Web:[/] {escape(base)}\n"
+        f"[bold]Akun:[/] {escape(str(uname))} ({escape(str(role))})\n"
+        f"[bold]Limit/Plan:[/] {escape(str(limit_info))}\n"
+        f"[bold]History tersinkron:[/] {res.get('historyCount', 0)} sesi\n"
+        f"[bold]Skills aktif:[/] {len(sess.get('skills') or [])}\n"
+        f"[bold]Custom system prompt:[/] {'ada' if sess.get('system_prompt') else 'tidak ada'}",
+        title="AKUN XEON A-OUTH",
+        border_style="green",
+    ))
+
+
+def _xeon_sync_cmd(arg, msgs):
+    sess = _xeon_load()
+    if not sess.get("token"):
+        console.print("[yellow]Belum login. Jalankan [bold]/login[/] dulu.[/]")
+        return
+    base = sess.get("web_url") or XEON_DEFAULT_WEB
+    tok = sess["token"]
+    mode = (arg.strip().lower() or "all")
+    if mode in ("all", "history"):
+        n_msg = len([m for m in (msgs or []) if m.get("role") in ("user", "assistant")])
+        console.print(
+            f"[yellow]Ini akan mengirim {n_msg} pesan riwayat chat kamu (sesi ini) ke {escape(base)}.[/]"
+        )
+        try:
+            jawab = input("Lanjutkan upload riwayat chat? (y/N): ").strip().lower()
+        except (EOFError, KeyboardInterrupt):
+            jawab = "n"
+        if jawab != "y":
+            console.print("[dim]✖ Sync history dibatalkan.[/]")
+        else:
+            clean_msgs = [
+                {"role": m.get("role"), "content": m.get("content") if isinstance(m.get("content"), str) else str(m.get("content", ""))[:4000]}
+                for m in (msgs or []) if m.get("role") in ("user", "assistant")
+            ]
+            st, res = _xeon_http(
+                f"{base}/api/a-outh/history",
+                method="POST",
+                token=tok,
+                body={"id": f"myosa_{os.path.basename(os.getcwd())}", "title": f"CLI: {os.path.basename(os.getcwd())}", "messages": clean_msgs},
+            )
+            if st == 200 and res.get("ok"):
+                console.print(f"[green]✔ History tersinkron ({len(clean_msgs)} pesan, total {res.get('total', 1)} sesi di web).[/]")
+            else:
+                console.print(f"[red]✖ Sync history gagal:[/] {escape(str(res.get('error', f'HTTP {st}')))}")
+    if mode in ("all", "skills"):
+        st, res = _xeon_http(f"{base}/api/a-outh/skills", method="GET", token=tok)
+        if st == 200 and res.get("ok"):
+            sdata = res.get("data") or {}
+            sess["skills"] = sdata.get("skills") or []
+            if sdata.get("systemPrompt"):
+                sess["system_prompt"] = sdata["systemPrompt"]
+            _xeon_save(sess)
+            console.print(f"[green]✔ Skills tersinkron ({len(sess['skills'])} skill).[/]")
+        else:
+            console.print(f"[red]✖ Sync skills gagal:[/] {escape(str(res.get('error', f'HTTP {st}')))}")
+
+
+def _xeon_addskill_cmd(arg):
+    sess = _xeon_load()
+    raw = arg.strip()
+    if "|" in raw:
+        name, instruction = [x.strip() for x in raw.split("|", 1)]
+    elif raw:
+        parts = raw.split(None, 1)
+        if len(parts) == 2:
+            name, instruction = parts[0].strip(), parts[1].strip()
+        else:
+            name = raw
+            try:
+                instruction = input("Instruksi skill: ").strip()
+            except (EOFError, KeyboardInterrupt):
+                return
+    else:
+        try:
+            name = input("Nama skill: ").strip()
+            instruction = input("Instruksi skill: ").strip()
+        except (EOFError, KeyboardInterrupt):
+            return
+    if not name or not instruction:
+        console.print("[yellow]Format: [bold]/addskils <nama> | <instruksi>[/][/]")
+        return
+    skills = list(sess.get("skills") or [])
+    skills.append({"name": name, "description": instruction, "source": "cli"})
+    sess["skills"] = skills
+    _xeon_save(sess)
+    if sess.get("token"):
+        base = (sess.get("web_url") or XEON_DEFAULT_WEB).rstrip("/")
+        st, res = _xeon_http(
+            f"{base}/api/a-outh/skills/add",
+            method="POST",
+            token=sess["token"],
+            body={"name": name, "instruction": instruction},
+        )
+        if st == 200 and res.get("ok"):
+            console.print(f"[bold green]✔ Skill '{escape(name)}' terpasang di Web & CLI![/] [dim](Total skill aktif: {res.get('skillsCount', len(skills))})[/]")
+            return
+        console.print(f"[yellow]✔ Skill '{escape(name)}' aktif di CLI[/] [dim](gagal sync ke web: {escape(str(res.get('error', f'HTTP {st}')))})[/]")
+    else:
+        console.print(f"[green]✔ Skill '{escape(name)}' aktif di CLI![/] [dim](Jalankan /login kalau mau otomatis tersinkron ke web)[/]")
+
+
+def _xeon_model_cmd(arg):
+    global MODEL
+    sess = _xeon_load()
+    base = (sess.get("web_url") or XEON_DEFAULT_WEB).rstrip("/")
+    tok = sess.get("token") or API_KEY
+    st, res = _xeon_http(f"{base}/openai/v1/models", token=tok, timeout=12)
+    if st != 200 or not isinstance(res.get("data"), list):
+        console.print(f"[red]Gagal ambil daftar model:[/] {escape(str(res.get('error', f'HTTP {st}')))}")
+        return
+    models = res["data"]
+    q = arg.strip()
+    if q:
+        chosen = None
+        if q.isdigit():
+            idx = int(q) - 1
+            if 0 <= idx < len(models):
+                chosen = models[idx]
+        else:
+            for m in models:
+                if m.get("id", "").lower() == q.lower():
+                    chosen = m
+                    break
+            if not chosen:
+                for m in models:
+                    if q.lower() in m.get("id", "").lower():
+                        chosen = m
+                        break
+        if not chosen:
+            console.print(f"[red]Model '{escape(q)}' tidak ditemukan.[/] Ketik [bold]/model[/] untuk melihat daftar.")
+            return
+        if chosen.get("unlocked") is False:
+            tier = str(chosen.get("tier") or "PRO").upper()
+            console.print(f"[red]🔒 Model [bold]{escape(chosen['id'])}[/] terkunci (butuh paket {escape(tier)}).[/]")
+            return
+        MODEL = chosen["id"]
+        console.print(f"[bold green]✔ Model aktif diganti ke 🔓 {escape(MODEL)}[/] [dim]({escape(str(chosen.get('owned_by', '')))})[/]")
+        return
+
+    unlocked_n = sum(1 for m in models if m.get("unlocked", True))
+    locked_n = len(models) - unlocked_n
+    by_id = {str(m.get("id") or ""): m for m in models}
+    items = []
+    for m in models:
+        mid = str(m.get("id") or "")
+        is_un = m.get("unlocked", True)
+        tier = str(m.get("tier") or "free").upper()
+        label = f"{mid}  ({tier})" if is_un else f"🔒 {mid}  ({tier})"
+        items.append((label, mid))
+    title = f"MODEL XEON ({unlocked_n} terbuka · {locked_n} 🔒 terkunci)"
+    picked = menu(title, items, cur=MODEL, query=q)
+    if not picked:
+        return
+    if isinstance(picked, (tuple, list)):
+        picked = picked[1] if len(picked) > 1 else picked[0]
+    picked = str(picked)
+    chosen = by_id.get(picked)
+    if chosen and chosen.get("unlocked") is False:
+        tier = str(chosen.get("tier") or "PRO").upper()
+        console.print(f"[red]🔒 Model [bold]{escape(picked)}[/] terkunci (butuh paket {escape(tier)}).[/]")
+        return
+    MODEL = picked
+    prov = str((chosen or {}).get("owned_by", ""))
+    console.print(f"[bold green]✔ Model aktif diganti ke {escape(MODEL)}[/]" + (f" [dim]({escape(prov)})[/]" if prov else ""))
+
+
+def _xeon_prompt_cmd(arg):
+    sess = _xeon_load()
+    txt = arg.strip()
+    if not txt or txt == "show":
+        cur = sess.get("system_prompt") or "(default Myosa)"
+        console.print(Panel(escape(cur), title="SYSTEM AGENT PROMPT", border_style="magenta"))
+        console.print("[dim]Ubah: /prompt <isi prompt baru> · Reset: /prompt reset[/]")
+        return
+    if txt == "reset":
+        sess["system_prompt"] = ""
+        _xeon_save(sess)
+        console.print("[green]✔ System Agent Prompt di-reset ke default.[/]")
+    else:
+        sess["system_prompt"] = txt
+        _xeon_save(sess)
+        console.print("[green]✔ System Agent Prompt diperbarui (lokal).[/]")
+    if sess.get("token"):
+        try:
+            jawab = input("Kirim juga prompt ini ke akun web kamu? (y/N): ").strip().lower()
+        except (EOFError, KeyboardInterrupt):
+            jawab = "n"
+        if jawab == "y":
+            base = sess.get("web_url") or XEON_DEFAULT_WEB
+            _xeon_http(
+                f"{base}/api/a-outh/skills",
+                method="POST",
+                token=sess["token"],
+                body={"skills": sess.get("skills") or [], "systemPrompt": sess.get("system_prompt") or ""},
+            )
+            console.print("[dim]✔ Dikirim ke web.[/]")
+
+
+# Login dipakai lagi otomatis tiap start HANYA kalau sudah pernah /login (sesi tersimpan),
+# dan selalu diberi tahu secara eksplisit (bukan diam-diam) lewat _xeon_apply_session().
+_xeon_init_sess = _xeon_load()
+if _xeon_init_sess.get("token"):
+    _xeon_apply_session(_xeon_init_sess)
+
+
+_sp_v70 = system_prompt
+def system_prompt():
+    base_sp = _sp_v70()
+    sess = _xeon_load()
+    extra = []
+    if sess.get("actor"):
+        a = sess["actor"]
+        uname = a.get("username") or a.get("name") or a.get("email") or "User"
+        extra.append(f"\n## Koneksi Xeon Web ({sess.get('web_url', XEON_DEFAULT_WEB)})\n- User terautentikasi: {uname} (role: {a.get('role', 'user')}).")
+    if sess.get("skills"):
+        sk_lines = []
+        for s in sess["skills"][:20]:
+            if isinstance(s, dict):
+                sk_lines.append(f"- {s.get('name', 'skill')}: {s.get('description') or s.get('prompt', '')}")
+            else:
+                sk_lines.append(f"- {s}")
+        extra.append("\n## Active Web Skills\n" + "\n".join(sk_lines))
+    if sess.get("system_prompt"):
+        extra.append("\n## Custom System Agent Prompt\n" + sess["system_prompt"])
+    return base_sp + "".join(extra)
+
+
+_handle_v70 = handle_cmd
+def handle_cmd(q, msgs):
+    cmd, _, arg = q[1:].partition(" ")
+    if cmd == "login":
+        _xeon_login_cmd(arg)
+        return None
+    if cmd == "logout":
+        try:
+            os.remove(XEON_AUTH_FILE)
+        except OSError:
+            pass
+        console.print("[green]✔ Logout A-Outh selesai.[/]")
+        return None
+    if cmd == "akun":
+        _xeon_akun_cmd()
+        return None
+    if cmd == "sync":
+        _xeon_sync_cmd(arg, msgs)
+        return None
+    if cmd == "prompt":
+        _xeon_prompt_cmd(arg)
+        return None
+    if cmd in ("addskils", "addskill"):
+        _xeon_addskill_cmd(arg)
+        return None
+    if cmd == "model" and ACTIVE == "xeon":
+        _xeon_model_cmd(arg)
+        return None
+    r = _handle_v70(q, msgs)
+    if cmd == "help":
+        console.print("[bold #00e0ff]/login[/] [dim]login A-Outh ke xeontecnology.online (/a-outh/<code>) · /akun · /sync · /addskils <nama> | <instruksi> · /prompt · /logout[/]")
+    return r
 
 
 def main():
