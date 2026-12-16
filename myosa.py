@@ -28,7 +28,7 @@ try:
 except Exception:
     HAS_PIL = False
 
-VERSION = "6.7.0"
+VERSION = "6.8.0"
 ERA = "V1 The Beginning"
 VERSION_LABEL = "V1 The Beginning • V6.4.0"
 console = Console()
@@ -11015,6 +11015,77 @@ def _tok_tampil(msgs, sub=""):
             lines.append("[red]⚠ Kuota API key hampir habis.[/]")
     if lines:
         console.print(Panel("\n".join(lines), title="📊 Pemakaian", border_style="#6a8cff", padding=(0, 1)))
+
+
+# ---------- V6.8 ----------
+# (1) Xeon TIDAK lagi otomatis jadi provider aktif tiap start myosa dijalankan - provider tetap
+#     pilihan user sendiri (CFG tersimpan). Sesi login Xeon tetap ada di disk untuk dipakai manual
+#     lagi lewat /login kalau servernya hidup lagi, tapi tidak dipaksakan diam-diam.
+# (2) Konteks yang diingat dilonggarkan jauh (CTX_LIMIT 90.000 -> 400.000 karakter, ~4-5x lebih
+#     banyak riwayat sebelum Myosa mulai memadatkan), dan pemadatannya dibuat lebih halus.
+
+_saved_provider_v74 = CFG.get("provider", "zyvor")
+if ACTIVE == "xeon" and _saved_provider_v74 != "xeon":
+    if _saved_provider_v74 == "zyvor" or _saved_provider_v74 in PROVIDERS:
+        apply_provider(_saved_provider_v74, net=False)
+
+
+def system_prompt():
+    base_sp = _sp_v70()
+    extra = []
+    if ACTIVE == "xeon":
+        sess = _xeon_load()
+        if sess.get("actor"):
+            a = sess["actor"]
+            uname = a.get("username") or a.get("name") or a.get("email") or "User"
+            extra.append(
+                "\n## Koneksi Xeon Web (%s)\n- User terautentikasi: %s (role: %s)."
+                % (sess.get("web_url", XEON_DEFAULT_WEB), uname, a.get("role", "user"))
+            )
+        if sess.get("skills"):
+            sk_lines = []
+            for s in sess["skills"][:20]:
+                if isinstance(s, dict):
+                    sk_lines.append("- %s: %s" % (s.get("name", "skill"), s.get("description") or s.get("prompt", "")))
+                else:
+                    sk_lines.append("- %s" % s)
+            extra.append("\n## Active Web Skills\n" + "\n".join(sk_lines))
+        if sess.get("system_prompt"):
+            extra.append("\n## Custom System Agent Prompt\n" + sess["system_prompt"])
+    data = _lskill_load()
+    on = [it for it in data["items"] if it.get("enabled", True)]
+    if on:
+        parts = ["\n## Skill Lokal (dari GitHub, via /addskill)"]
+        for it in on[:10]:
+            try:
+                content = open(it["path"], encoding="utf-8").read()
+            except OSError:
+                continue
+            parts.append("\n### %s\n%s" % (it.get("name", it["slug"]), clip(content, 4000)))
+        extra.append("".join(parts))
+    return base_sp + "".join(extra)
+
+
+CTX_LIMIT = 400000
+
+_compact_v74 = compact
+def compact(msgs):
+    total = sum(_mlen(m) for m in msgs)
+    if total <= CTX_LIMIT:
+        return
+    for m in msgs[1:max(1, len(msgs) - 8)]:
+        c = m.get("content")
+        if isinstance(c, list):
+            for p in c:
+                if p.get("type") == "image_url":
+                    p.clear()
+                    p.update({"type": "text", "text": "[gambar lama dibuang]"})
+        elif isinstance(c, str) and len(c) > 4000:
+            m["content"] = c[:2500] + "\n...[dipadatkan]...\n" + c[-1000:]
+        total = sum(_mlen(x) for x in msgs)
+        if total <= CTX_LIMIT:
+            break
+    console.print("[dim]↯ konteks lama dipadatkan agar tetap cepat[/]")
 
 
 def main():
