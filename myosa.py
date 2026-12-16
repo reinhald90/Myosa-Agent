@@ -28,7 +28,7 @@ try:
 except Exception:
     HAS_PIL = False
 
-VERSION = "6.6.0"
+VERSION = "6.7.0"
 ERA = "V1 The Beginning"
 VERSION_LABEL = "V1 The Beginning • V6.4.0"
 console = Console()
@@ -10948,6 +10948,73 @@ def t_download(a):
 DISPATCH["web_get"] = t_web_get2
 DISPATCH["download_file"] = t_download
 DISPATCH["dns_lookup"] = t_dns_lookup
+
+
+# ---------- V6.7 ----------
+# /tokens: tampilan lebih mantap - panel, bar blok padat (█/▒), + kuota API key kalau provider aktif = xeon
+
+def _tok_bar(pct, width=22):
+    pct = max(0, min(100, int(pct)))
+    filled = int(width * pct / 100)
+    color = "#5af78e" if pct < 60 else ("#ffd866" if pct < 85 else "#ff5c57")
+    bar = "█" * filled + "▒" * (width - filled)
+    return "[%s]%s[/] [bold %s]%3d%%[/]" % (color, bar, color, pct)
+
+
+def _tok_xeon_kuota():
+    try:
+        if ACTIVE != "xeon":
+            return None
+        sess = _xeon_load()
+        tok = sess.get("token")
+        if not tok:
+            return None
+        base = sess.get("web_url") or XEON_DEFAULT_WEB
+        st, res = _xeon_http("%s/api/a-outh/profile" % base, token=tok, timeout=8)
+        if st != 200 or not res.get("ok"):
+            return None
+        used = int(res.get("tokenUsed") or 0)
+        total = int(res.get("tokenTotal") or 0)
+        if total <= 0:
+            return None
+        pct = int(used * 100 / total)
+        return used, total, pct
+    except Exception:
+        return None
+
+
+_tok_tampil_v73 = _tok_tampil
+def _tok_tampil(msgs, sub=""):
+    _tok_tampil_v72(msgs, sub)
+    if sub.strip().lower() not in ("",):
+        return
+    lines = []
+    try:
+        ctx = (len(json.dumps(msgs or [], default=str, ensure_ascii=False)) + len(json.dumps(TOOLS, default=str))) // 4
+    except (TypeError, ValueError):
+        ctx = None
+    if ctx is not None:
+        limit = CTX_LIMIT or 1
+        pct = int(ctx * 100 / limit)
+        lines.append(
+            "[bold]Konteks percakapan[/]  %s  [dim](≈%s / %s token)[/]"
+            % (_tok_bar(pct), _tok_fmt(ctx), _tok_fmt(limit))
+        )
+        if pct >= 85:
+            lines.append("[yellow]⚠ Hampir penuh — Myosa akan meringkas otomatis, atau /tokens reset / mulai sesi baru.[/]")
+    kuota = _tok_xeon_kuota()
+    if kuota:
+        used, total, pct = kuota
+        if lines:
+            lines.append("")
+        lines.append(
+            "[bold]Kuota API Key[/] [dim](xeon)[/]  %s  [dim](%s / %s token)[/]"
+            % (_tok_bar(pct), _tok_fmt(used), _tok_fmt(total))
+        )
+        if pct >= 90:
+            lines.append("[red]⚠ Kuota API key hampir habis.[/]")
+    if lines:
+        console.print(Panel("\n".join(lines), title="📊 Pemakaian", border_style="#6a8cff", padding=(0, 1)))
 
 
 def main():
