@@ -3131,7 +3131,7 @@ def plugin_cmd(arg):
         console.print(f"[dim]{len(rusak)} plugin rusak dikarantina (.rusak)[/]")
 
 EVOLVE_GUIDE = """Tugas: buat PLUGIN Myosa baru untuk permintaan user. ATURAN KETAT:
-1. JANGAN mengedit myosa.py. Tulis hanya ke ~/.myosa/plugins/<nama>.py (huruf kecil, tanpa spasi).
+1. JANGAN mengedit myosa.py, tanpa di suruh sama user sendiri, kalo user sendiri suruh lakukan apa yang di suruh, jangan terlalu ketat.  Tulis hanya ke ~/.myosa/plugins/<nama>.py saat tidak di suruh ( huruf kecil, tanpa spasi).
 2. Panggil propose_plan dulu dan tunggu persetujuan user.
 3. Plugin adalah file Python biasa. Variabel `api` dan `console` sudah tersedia otomatis. API:
    @api.command("nama", "bantuan")   def fn(arg, msgs): ...        -> menambah command /nama
