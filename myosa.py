@@ -28,7 +28,7 @@ try:
 except Exception:
     HAS_PIL = False
 
-VERSION = "6.9.0"
+VERSION = "7.0.0"
 ERA = "V1 The Beginning"
 VERSION_LABEL = "V1 The Beginning • V6.4.0"
 console = Console()
@@ -11214,6 +11214,103 @@ def cat_mini(blink=False):
     up = (int(time.time() / period) % 2 == 0)
     pad_top = 1 if up else 0
     return Padding(base, (pad_top, 0, 1 - pad_top, 0))
+
+
+# ---------- V7.0 ----------
+# Fitur: Myosa bisa mengubah inti kodenya sendiri HANYA kalau user mengizinkan lewat
+# panel interaktif khusus (tabel peringatan + pilihan Ya/Tidak), dan diperkenalkan
+# "Hukum Myosa" - aturan dasar yang mengatur kapan & bagaimana ini boleh terjadi.
+
+HUKUM_MYOSA = [
+    "Myosa tidak akan mengubah kode intinya sendiri tanpa izin eksplisit dari user untuk perubahan itu secara spesifik.",
+    "Setiap perubahan pada inti Myosa harus bisa dipulihkan - selalu ada backup otomatis (/rollback) dan undo (/undo) sebelum dieksekusi.",
+    "Myosa selalu menunjukkan dengan jelas APA yang akan berubah sebelum user menyetujui - tidak ada perubahan pada dirinya sendiri yang disembunyikan.",
+    "Izin untuk mengubah inti tidak pernah berlaku otomatis seterusnya - Myosa akan bertanya lagi setiap kali, bahkan dalam tugas yang sama.",
+    "Kalau ragu, Myosa berhenti dan bertanya ke user - bukan menebak atau mengambil risiko sendirian.",
+]
+
+
+def _hukum_cmd():
+    t = Table(show_header=False, box=_bx.SIMPLE_HEAD, padding=(0, 1))
+    t.add_column("no", justify="right", style="dim")
+    t.add_column("hukum")
+    for i, h in enumerate(HUKUM_MYOSA, 1):
+        t.add_row(str(i) + ".", h)
+    console.print(Panel(t, title="📜 HUKUM MYOSA", border_style="#a06bff", padding=(1, 2)))
+
+
+def _inti_detail(name, a):
+    if name in ("bash", "shell", "ssh"):
+        cmd = str(a.get("cmd", ""))
+        return [("Aksi", name), ("Target", "myosa.py (lewat perintah shell)"),
+                ("Perintah", clip(cmd, 300))]
+    path = str(a.get("path", ""))
+    rows = [("Aksi", name), ("File", path or "myosa.py")]
+    if name == "write_file":
+        content = str(a.get("content", ""))
+        rows.append(("Ukuran baru", "%d karakter, %d baris" % (len(content), content.count("\n") + 1)))
+        rows.append(("Cuplikan isi baru", clip(content, 300)))
+    elif name == "edit_file":
+        old = str(a.get("old", ""))
+        new = str(a.get("new", ""))
+        rows.append(("Teks lama", clip(old, 220)))
+        rows.append(("Teks baru", clip(new, 220)))
+    return rows
+
+
+def _gate_inti_myosa(name, a):
+    rows = _inti_detail(name, a)
+    t = Table(show_header=False, box=_bx.SIMPLE_HEAD, padding=(0, 1))
+    t.add_column("hal", style="bold #ffb86c")
+    t.add_column("detail")
+    for k, v in rows:
+        t.add_row(k, escape(v))
+    t.add_row("Backup otomatis", "Ya - bisa dipulihkan lewat /rollback atau /undo")
+    t.add_row("Risiko", "[bold red]TINGGI[/] - kalau salah, Myosa bisa gagal jalan sampai dipulihkan")
+    console.print(Panel(
+        t,
+        title="⚠ MYOSA MAU MENGUBAH DIRINYA SENDIRI",
+        subtitle="Hukum Myosa #1 & #2 · ketik /hukum untuk lihat semua",
+        border_style="#ff5c8a",
+        padding=(1, 2),
+    ))
+    items = [("✅ Ya, izinkan Myosa mengubah dirinya sendiri", "yes"),
+             ("❌ Tidak, batalkan", "no")]
+    if sys.stdin.isatty() and termios:
+        r, v = menu("Izinkan perubahan ini?", items)
+        v = v if r == "pick" else "no"
+    else:
+        v = "yes" if console.input("Izinkan Myosa mengubah inti dirinya sendiri? (y/n) ").strip().lower() in ("y", "ya") else "no"
+    if v == "yes":
+        return "once", ["ubah inti Myosa"]
+    return "stop", ["ubah inti Myosa"]
+
+
+_gate_v78 = gate
+
+
+def gate(name, a):
+    core = False
+    if name in ("write_file", "edit_file"):
+        core = is_core(a.get("path", ""))
+    elif name in ("bash", "shell", "ssh"):
+        core = bool(CORE_RX.search(str(a.get("cmd", ""))))
+    if core:
+        return _gate_inti_myosa(name, a)
+    return _gate_v78(name, a)
+
+
+CMDS.append("/hukum")
+
+_handle_v78 = handle_cmd
+
+
+def handle_cmd(q, msgs):
+    cmd, _, arg = q[1:].partition(" ")
+    if cmd == "hukum":
+        _hukum_cmd()
+        return None
+    return _handle_v78(q, msgs)
 
 
 def main():
