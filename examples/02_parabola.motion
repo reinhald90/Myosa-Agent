@@ -1,0 +1,60 @@
+// contoh 2 — lintasan parabola dengan fungsi bertipe (gaya Rust/TypeScript)
+// Jalankan: python3 -m motion gif examples/02_parabola.motion --fps 20
+
+let W = 800
+let H = 450
+
+adegan(W, H, latar = gradien_radial(["#132043", "#070b16"], 0.5, 0.3, 0.95))
+
+// rumus tinggi bola pada sumbu x
+fn tinggi(x: num, vx: num, vy: num, g: num) -> num {
+  let t = (x - 60) / vx
+  return 60 + vy * t + 0.5 * g * t * t
+}
+
+let vx = 260
+let vy = -230
+let g = 420
+
+// hitung titik lintasan sampai menyentuh tanah
+let titik = []
+let x = 60
+while x <= 760 {
+  let y = tinggi(x, vx, vy, g)
+  if y > H - 80 {
+    break
+  }
+  titik.tambah([x, y])
+  x += 20
+}
+tulis("titik lintasan:", titik.panjang)
+
+// lantai
+kotak(0, H - 78, W, 78, {isi: "#0d1730"})
+
+// jejak lintasan
+garis_ganda(titik, {warna: "#475569", tebal: 2, putus: [5, 7]})
+
+// bola bergerak menyusuri setiap titik
+let bola = lingkaran(60, 60, 16, {
+  isi: gradien_linear(["#fef08a", "#f97316"], 90),
+  cahaya: 16,
+  warnaCahaya: "#fbbf24",
+  bayangan: {x: 0, y: 6, blur: 10, alpha: 0.5}
+})
+
+for p in titik {
+  bola.pindah(p[0], p[1], 0.045, "linear")
+}
+
+// pantulan kecil saat mendarat
+let akhir = titik[titik.panjang - 1]
+bola.pindah(akhir[0], akhir[1] + 10, 0.12, "easeIn")
+bola.pindah(akhir[0], akhir[1] - 26, 0.14, "easeOut")
+bola.pindah(akhir[0], H - 78 - 16, 0.18, "easeOutBounce")
+
+// keterangan
+let label = teks(400, 40, "gerak parabola", {ukuran: 22, tebal: 700, isi: "#94a3b8", alpha: 0})
+label.muncul(0.4)
+
+tulis("durasi total:", total())

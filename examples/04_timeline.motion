@@ -1,0 +1,33 @@
+// Timeline paralel/seri + match + enum (Motion Script v1.1)
+adegan(720, 480, latar = "#0b1020")
+
+enum Fase { Mulai, Tengah, Selesai }
+
+let bola = lingkaran(120, 240, 34, {isi: "#38bdf8", cahaya: 18})
+let kubus = kotak(560, 240, 64, 64, {isi: "#facc15", sudut: 12})
+
+fn label(f) {
+  match f {
+    Fase.Mulai -> "fase: mulai"
+    Fase.Tengah -> "fase: tengah"
+    Fase.Selesai -> "fase: selesai"
+    _ -> "fase: tak dikenal"
+  }
+}
+
+let judul = teks(360, 70, label(Fase.Mulai), {ukuran: 26})
+let catatan = teks(360, 430, "", {ukuran: 18, isi: "#94a3b8"})
+
+// Semua animasi di blok ini jalan BERSAMAAN
+paralel {
+  judul.tulis_ulang("fase: tengah", cps = 26)
+  bola.pindah(360, 240, 1.2, "easeInOut")
+  kubus.pindah(360, 240, 1.2, "easeInOut").putar(180, 1.2)
+}
+
+// Blok ini berurutan: tiap pernyataan menunggu animasinya selesai
+seri {
+  bola.pindah(600, 240, 0.9, "easeOutBack")
+  kubus.pindah(120, 240, 0.9, "easeOutBack")
+  catatan.tulis_ulang(label(Fase.Selesai), cps = 30)
+}

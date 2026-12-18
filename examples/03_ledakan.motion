@@ -1,0 +1,75 @@
+// contoh 3 — "efek wow": ledakan partikel + teks kinetik
+// Jalankan: python3 -m motion gif examples/03_ledakan.motion --fps 18 --colors 96
+
+import math
+import warna
+
+let W = 800
+let H = 800
+adegan(W, H, latar = gradien_radial(["#1b1035", "#05060c"], 0.5, 0.45, 0.85))
+
+let cx = 400
+let cy = 380
+
+// --- inti yang berdenyut ---
+let inti = lingkaran(cx, cy, 26, {
+  isi: gradien_radial(["#ffffff", "#f472b6", "#7c3aed"], 0.5, 0.5, 0.65),
+  cahaya: 30,
+  warnaCahaya: "#f472b6"
+})
+inti.besar(1.0, 0.01)
+
+// --- gelombang cincin ---
+for i in 0..3 {
+  let cincin = lingkaran(cx, cy, 30, {
+    isi: "none",
+    garis: "#a78bfa",
+    tebal: 3,
+    alpha: 0.9
+  })
+  cincin.tunda(i * 0.18)
+  cincin.animasi({r: 300, alpha: 0.0}, 1.1, "easeOutCubic")
+}
+
+// --- partikel menyebar ---
+acak_benih(42)
+let daftar = []
+for i in 0..40 {
+  let sudut = i * (360 / 40) + acak(-6, 6)
+  let jarak = acak(180, 330)
+  let rad = math.radians(sudut)
+  let tx = cx + jarak * math.cos(rad)
+  let ty = cy + jarak * math.sin(rad)
+  let warna_p = warna.hsl(sudut, 0.85, 0.65)
+  let p = lingkaran(cx, cy, acak(3, 8), {
+    isi: warna_p,
+    cahaya: 10,
+    warnaCahaya: warna_p
+  })
+  p.tunda(0.05 + acak(0, 0.12))
+  p.animasi({x: tx, y: ty, r: 1.2, alpha: 0.0}, acak(0.9, 1.4), "easeOutQuart")
+  daftar.tambah(p)
+}
+
+// --- teks kinetik ---
+let kata = "MOTION"
+let huruf = []
+for i in 0..kata.panjang {
+  let ch = kata[i]
+  let t = teks(cx - 150 + i * 62, 640, ch, {
+    ukuran: 64,
+    tebal: 900,
+    isi: "#f8fafc",
+    alpha: 0,
+    alpha: 0
+  })
+  t.tunda(0.25 + i * 0.07)
+  t.animasi({alpha: 1, y: 620, scale: 1.0}, 0.5, "easeOutBack")
+  huruf.tambah(t)
+}
+
+let garis_bawah = kotak(cx - 150, 700, 0, 4, {isi: "#38bdf8", sudut: 2})
+garis_bawah.tunda(0.75)
+garis_bawah.animasi({w: 310}, 0.7, "easeInOut")
+
+tulis("durasi:", total(), "partikel:", daftar.panjang)

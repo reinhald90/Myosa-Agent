@@ -1,0 +1,25 @@
+// contoh 1 — halo dunia
+// Jalankan: python3 -m motion gif examples/01_halo.motion
+
+adegan(720, 420, latar = gradien_linear(["#0b1020", "#16233f"], 135))
+
+let judul = teks(360, 190, "Halo, Motion Script!", {
+  ukuran: 44,
+  tebal: 800,
+  isi: "#e6f1ff",
+  alpha: 0
+})
+judul.muncul(0.5)
+
+let sub = teks(360, 250, "bahasa animasi buatan kita sendiri", {
+  ukuran: 20,
+  tebal: 500,
+  isi: "#7dd3fc",
+  alpha: 0
+})
+sub.muncul(0.6)
+
+let titik = lingkaran(120, 330, 8, {isi: "#38bdf8"})
+titik.pindah(600, 330, 1.2, "easeInOut")
+
+tulis("durasi total:", total())
