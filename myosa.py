@@ -28,7 +28,7 @@ try:
 except Exception:
     HAS_PIL = False
 
-VERSION = "6.8.0"
+VERSION = "6.9.0"
 ERA = "V1 The Beginning"
 VERSION_LABEL = "V1 The Beginning • V6.4.0"
 console = Console()
@@ -11086,6 +11086,134 @@ def compact(msgs):
         if total <= CTX_LIMIT:
             break
     console.print("[dim]↯ konteks lama dipadatkan agar tetap cepat[/]")
+
+
+# ---------- V6.9 ----------
+# (1) Fix: VERSION_LABEL ketinggalan di "V6.4.0" sejak V6.5 (installer lupa update dia) -
+#     sekarang dihitung otomatis dari VERSION supaya tidak pernah ketinggalan lagi.
+# (2) Rebranding tampilan: "MYOSACODE" -> "MYOSA AGENT" di layar awal, /version, dan system prompt.
+# (3) Maskot kucing jadi hidup: melompat-lompat & ekspresi beda saat mikir / nulis kode / nunggu.
+
+VERSION_LABEL = "V1 The Beginning • V" + VERSION
+
+SUB_PROMPT = SUB_PROMPT.replace("MYOSACODE AGENT", "MYOSA AGENT")
+
+_sp_v77 = system_prompt
+def system_prompt():
+    return _sp_v77().replace("MYOSACODE AGENT", "MYOSA AGENT").replace("MYOSACODE", "MYOSA AGENT")
+
+
+def banner(animated=False):
+    if animated and sys.stdout.isatty():
+        logo_intro()
+    cat = Padding(cat_text(cat_grid(False)), (0, 0, 0, 0))
+    title = Text()
+    word = "MYOSA AGENT"
+    for i, ch in enumerate(word):
+        title.append(ch + " ", style="bold " + _mix("#00ffd5", "#a06bff", i / (len(word) - 1)))
+    tag = Text(VERSION_LABEL, style="bold #a06bff")
+    sub = Text("pixel coding agent · shell · shield", style="dim")
+    info = Table.grid(padding=(0, 2))
+    oc = shutil.which("opencode")
+    if ENGINE == "myosa":
+        eng = "[bold #00e0ff]MYOSA[/] [dim](API langsung)[/]"
+    else:
+        eng = "[bold #a06bff]OPENCODE[/]" + ("" if oc else " [red]tidak ditemukan[/]")
+    info.add_row("[dim]engine[/]", eng + " [dim]/engine[/]")
+    info.add_row("[dim]model[/]", f"[#00e0ff]{escape(MODEL)}[/] {mstat(MODEL)}")
+    info.add_row("[dim]folder[/]", escape(short_cwd()))
+    info.add_row("[dim]router[/]", ("[green]● terhubung[/]" if CONNECTED else "[red]● putus[/]") +
+                 (f" [dim]({len(MODELS)} model)[/]" if MODELS else ""))
+    if not API_KEY:
+        ks = "[red]● belum ada — /key[/]"
+    elif AUTH is True:
+        ks = f"[green]● valid[/] [dim]({escape(API_KEY[:6])}…{escape(API_KEY[-4:])})[/]"
+    elif AUTH is False:
+        ks = "[red]● ditolak — /key[/]"
+    else:
+        ks = "[yellow]● belum terverifikasi[/]"
+    info.add_row("[dim]api key[/]", ks)
+    mc = mode_color()
+    info.add_row("[dim]mode[/]", f"[bold {mc}]{MODE.upper()}[/] [dim]/mode[/]")
+    alive = bool(_shield_thr and _shield_thr.is_alive()) or SHIELD_ON
+    info.add_row("[dim]shield[/]", ("[green]● aktif[/]" if alive else "[red]● mati[/]") +
+                 f" [dim]{len(ALERTS)} peringatan · /shield[/]")
+    info.add_row("[dim]guard[/]", ("[green]ON[/]" if GUARD else "[red]OFF[/]") + " [dim]persetujuan sensitif[/]")
+    if HEALTH:
+        on = sum(1 for v in HEALTH.values() if v is True)
+        info.add_row("[dim]status[/]", f"[green]● {on} aktif[/] [dim]/{len(HEALTH)} dicek · /health[/]")
+    else:
+        info.add_row("[dim]status[/]", "[yellow]model belum dicek[/] [dim]/health[/]")
+    info.add_row("[dim]izin[/]", "[bold %s]L%d %s[/] [dim]/izin · /otonom[/]" % (PERM_COL[PERM], PERM, PERM_NAMES[PERM]))
+    right = Group(title, tag, sub, Text(""), info)
+    if console.width >= 74:
+        lay = Table.grid(padding=(0, 3))
+        lay.add_row(cat, right)
+        body = lay
+    else:
+        body = Group(cat, Text(""), right)
+    console.print(Panel(body, border_style=mc, padding=(1, 2), title=Text(" ◖ MYOSA ◗ ", style="bold " + mc),
+                        title_align="left"))
+
+
+_handle_v77 = handle_cmd
+def handle_cmd(q, msgs):
+    cmd, _, arg = q[1:].partition(" ")
+    if cmd == "version":
+        console.print(f"[bold #00e0ff]MYOSA AGENT[/] {VERSION_LABEL}")
+        return None
+    return _handle_v77(q, msgs)
+
+
+# ---- maskot hidup: mood + lompat-lompat ----
+_CAT_MOOD = "idle"
+
+
+def _infer_mood(think, text, calls):
+    try:
+        names = [
+            (c.get("name") if isinstance(c, dict) else getattr(c, "name", ""))
+            for c in (calls.values() if isinstance(calls, dict) else (calls or []))
+        ]
+        names = [n or "" for n in names]
+        if any(n in ("bash", "shell") for n in names):
+            return "code"
+        if any(n in ("write_file", "edit_file") for n in names):
+            return "write"
+        if names:
+            return "code"
+        if think and not text:
+            return "think"
+        if not text and not think:
+            return "wait"
+    except Exception:
+        pass
+    return "idle"
+
+
+_render_v77 = render
+def render(think, text, calls, t0):
+    global _CAT_MOOD
+    _CAT_MOOD = _infer_mood(think, text, calls)
+    return _render_v77(think, text, calls, t0)
+
+
+_cat_mini_v77 = cat_mini
+def cat_mini(blink=False):
+    mood = _CAT_MOOD
+    if mood == "wait":
+        base = _cat_mini_v77(True)
+    elif mood == "think":
+        g = [list(r) for r in MINI]
+        g[3] = list("BFFFFFFFEEFB")   # mata kiri merem (mikir, melirik)
+        g[4] = list("BFFFFFFFeeFB")
+        base = cat_text(g)
+    else:
+        base = _cat_mini_v77(blink)
+    period = {"code": 0.28, "write": 0.32, "think": 0.55, "wait": 1.3, "idle": 0.9}.get(mood, 0.9)
+    up = (int(time.time() / period) % 2 == 0)
+    pad_top = 1 if up else 0
+    return Padding(base, (pad_top, 0, 1 - pad_top, 0))
 
 
 def main():
