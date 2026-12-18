@@ -18,3 +18,12 @@ build/
 venv/
 o9js/
 wa-bridge/
+
+# Browser tooling (v3) - artefak besar, jangan masuk repo
+.venv-browser/
+shots/
+out/
+browser-agent/
+browser-agent-ext/
+100x-engineer-skill/
+*.pdf

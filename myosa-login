@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""
+myosa-login - buka Chromium TAMPIL di layar virtual VPS (:99).
+
+Kamu melihat dan mengendalikan jendela ini lewat noVNC, jadi sandi,
+captcha, dan 2FA kamu ketik sendiri. Myosa tidak pernah menerima sandimu.
+
+Pakai:
+    myosa-login                 # buka halaman awal blank
+    myosa-login https://...     # langsung buka URL tertentu
+
+Setelah selesai login, tutup jendela (atau Ctrl+C di terminal lain).
+Cookie & sesi tersimpan di ~/.myosa/browser/default sehingga perintah
+`browser.py` berikutnya otomatis memakai sesi yang sama.
+"""
+from __future__ import annotations
+
+import argparse
+import os
+import pathlib
+import signal
+import sys
+import time
+
+from playwright.sync_api import sync_playwright
+
+DISPLAY = os.environ.get("MYOSA_DISPLAY", ":99")
+PROFILE = pathlib.Path.home() / ".myosa" / "browser" / "default"
+UA = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36"
+)
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="Chromium tampil untuk login manual via noVNC")
+    ap.add_argument("url", nargs="?", default="about:blank")
+    ap.add_argument("--width", type=int, default=1440)
+    ap.add_argument("--height", type=int, default=900)
+    ap.add_argument("--profile", default="default")
+    ap.add_argument("--detik", type=float, default=0,
+                    help="tutup otomatis setelah N detik (0 = tunggu sampai ditutup)")
+    args = ap.parse_args()
+
+    os.environ["DISPLAY"] = DISPLAY
+    profile = pathlib.Path.home() / ".myosa" / "browser" / args.profile
+    profile.mkdir(parents=True, exist_ok=True)
+
+    print(f"layar     : {DISPLAY} ({args.width}x{args.height})")
+    print(f"profil    : {profile}")
+    print(f"aplikasi  : Chromium tampil (headless=False)")
+    print()
+    print("Buka noVNC di laptopmu:")
+    print("  ssh -L 6080:127.0.0.1:6080 root@<ip-vps-ini>")
+    print("  lalu buka http://127.0.0.1:6080/vnc.html")
+    print()
+
+    with sync_playwright() as pw:
+        ctx = pw.chromium.launch_persistent_context(
+            str(profile),
+            headless=False,
+            viewport=None,  # ikuti ukuran layar Xvfb
+            args=[
+                "--no-sandbox",
+                "--disable-dev-shm-usage",
+                "--start-maximized",
+                "--disable-blink-features=AutomationControlled",
+            ],
+        )
+        try:
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            if args.url and args.url != "about:blank":
+                try:
+                    page.goto(args.url, wait_until="domcontentloaded", timeout=60000)
+                except Exception as exc:  # noqa: BLE001
+                    print(f"peringatan: gagal buka {args.url}: {exc}", file=sys.stderr)
+            print("Chromium sudah tampil. Login sekarang lewat noVNC.")
+            print("Tekan Ctrl+C di sini (atau tutup jendela) bila selesai.")
+
+            batas = time.time() + args.detik if args.detik > 0 else None
+            berhenti = {"ya": False}
+
+            def tangkap(_sig, _frm):
+                berhenti["ya"] = True
+
+            signal.signal(signal.SIGINT, tangkap)
+            signal.signal(signal.SIGTERM, tangkap)
+
+            while not berhenti["ya"]:
+                if batas and time.time() > batas:
+                    break
+                if not ctx.pages:
+                    break
+                try:
+                    ctx.pages[0].wait_for_timeout(500)
+                except Exception:  # noqa: BLE001
+                    break
+        finally:
+            try:
+                cookies = len(ctx.cookies())
+            except Exception:  # noqa: BLE001
+                cookies = 0
+            ctx.close()
+            print(f"sesi disimpan: {cookies} cookie di {profile}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
